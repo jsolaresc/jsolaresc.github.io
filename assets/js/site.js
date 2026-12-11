@@ -155,6 +155,41 @@
     new ResizeObserver(layout).observe(track);
   });
 
+  // Image viewer: click any image in a case study to see it large
+  const zoomables = [...document.querySelectorAll(".case-body figure.media img, .case-body .grid .media img, .case-body .carousel .slide img")];
+  if (zoomables.length) {
+    const chev = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+    const dlg = document.createElement("dialog");
+    dlg.className = "viewer";
+    dlg.setAttribute("aria-label", "Image viewer");
+    dlg.innerHTML = `<span class="v-count"></span><button type="button" class="v-close" aria-label="Close">×</button><button type="button" class="v-prev" aria-label="Previous">${chev("M15 18l-6-6 6-6")}</button><img alt=""><button type="button" class="v-next" aria-label="Next">${chev("M9 18l6-6-6-6")}</button><p class="v-cap"></p>`;
+    document.body.append(dlg);
+    const big = dlg.querySelector("img"), cap = dlg.querySelector(".v-cap"), count = dlg.querySelector(".v-count");
+    const one = zoomables.length === 1;
+    dlg.querySelector(".v-prev").hidden = dlg.querySelector(".v-next").hidden = one;
+    let at = 0;
+    const open = (i) => {
+      at = (i + zoomables.length) % zoomables.length;
+      const im = zoomables[at];
+      big.src = im.currentSrc || im.src;
+      big.alt = im.alt;
+      cap.textContent = im.alt;
+      count.textContent = one ? "" : `${at + 1} / ${zoomables.length}`;
+      if (!dlg.open) dlg.showModal();
+    };
+    zoomables.forEach((im, i) => {
+      im.classList.add("zoomable");
+      im.tabIndex = 0;
+      im.addEventListener("click", () => open(i));
+      im.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(i); } });
+    });
+    dlg.querySelector(".v-close").addEventListener("click", () => dlg.close());
+    dlg.querySelector(".v-prev").addEventListener("click", () => open(at - 1));
+    dlg.querySelector(".v-next").addEventListener("click", () => open(at + 1));
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") open(at + 1); if (e.key === "ArrowLeft") open(at - 1); });
+  }
+
   // Before / after
   document.querySelectorAll(".compare").forEach((c) => {
     const input = c.querySelector("input");

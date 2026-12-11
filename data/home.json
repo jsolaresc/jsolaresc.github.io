@@ -156,7 +156,13 @@
           "dates": "Apr 2022 — now",
           "short": "2025 - now",
           "start": "2022-04",
-          "end": "now"
+          "end": "now",
+          "desc": [
+            "Design enterprise platforms for a leading global social media company, simplifying complex internal workflows for over 5,000 users.",
+            "Contribute to the evolution of the Design System, improving consistency across 6 products.",
+            "Customized a white-label banking platform for 50+ financial brands across web and mobile.",
+            "Lead initiatives from discovery to delivery, partnering with PMs, engineers and stakeholders in agile environments."
+          ]
         }
       ]
     },
@@ -168,14 +174,20 @@
           "dates": "Mar 2025 — Dec 2026",
           "short": "2025 - 2026",
           "start": "2025-03",
-          "end": "2026-12"
+          "end": "2026-12",
+          "desc": [
+            "Teach campaign planning, branding and creative strategy to third-year design students (Campaign Planning I & II).",
+            "Mentor 100+ students per year in developing integrated communication campaigns and professional presentations.",
+            "Bridge academic learning with industry practices and real-world project methodologies."
+          ]
         },
         {
           "title": "Assistant Professor",
           "dates": "Jul 2017 — Jun 2024",
           "short": "2017 - 2024",
           "start": "2017-07",
-          "end": "2024-06"
+          "end": "2024-06",
+          "desc": []
         }
       ]
     },
@@ -187,7 +199,12 @@
           "dates": "Jan 2015 — Mar 2022",
           "short": "2015 - 2022",
           "start": "2015-01",
-          "end": "2022-03"
+          "end": "2022-03",
+          "desc": [
+            "Led branding and visual communication projects for clients across multiple industries.",
+            "Designed identities, marketing materials, presentations and digital campaigns.",
+            "Managed projects from concept development through final delivery and implementation."
+          ]
         }
       ]
     }
@@ -201,7 +218,10 @@
           "dates": "2015 — 2019",
           "short": "2015 - 2019",
           "start": "2015-03",
-          "end": "2019-12"
+          "end": "2019-12",
+          "desc": [
+            "Graphic Designer degree (R.M. 2357/90)."
+          ]
         }
       ]
     },
@@ -213,7 +233,10 @@
           "dates": "2024",
           "short": "2024",
           "start": "2024-03",
-          "end": "2024-11"
+          "end": "2024-11",
+          "desc": [
+            "UX/UI Designer certification from Codo a Codo 4.0, a 208-hour program by the Buenos Aires City Government."
+          ]
         }
       ]
     }

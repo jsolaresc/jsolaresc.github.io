@@ -322,3 +322,41 @@ figure.media:hover img { transform: scale(1.025); }
 /* Name: letters take a color from the palette */
 .intro-text h1 .ch { transition: color 1.2s ease .4s; }
 .intro-text h1 .ch.lit { transition: color .15s; }
+
+/* Experience: description opens on hover / focus */
+.xp-item { align-items: start; }
+.xp-years { padding-top: 2px; }
+.xp-dates { padding-top: 6px; }
+.xp-desc { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s var(--ease); }
+.xp-desc ul { overflow: hidden; min-height: 0; margin: 0; padding: 0 0 0 18px; opacity: 0; transition: opacity .35s, padding .5s var(--ease); }
+.xp-desc li { font-size: 14px; line-height: 1.5; color: var(--text); margin: 4px 0; }
+.xp-desc li::marker { color: var(--accent); }
+.xp-item.has-desc { cursor: default; }
+.xp-item.has-desc:hover .xp-desc, .xp-item.has-desc:focus-within .xp-desc, .xp-item.has-desc:focus .xp-desc { grid-template-rows: 1fr; }
+.xp-item.has-desc:hover .xp-desc ul, .xp-item.has-desc:focus .xp-desc ul { opacity: 1; padding-top: 10px; transition-delay: 0s, 0s; }
+.xp-item.has-desc:hover .xp-main .xp-desc { translate: 0 0; }
+.xp-item:focus { outline: none; }
+.xp-item:focus-visible .xp-main h3 { text-decoration: underline; text-underline-offset: 4px; }
+.xp-item.has-desc .xp-main h3::after { content: "+"; display: inline-block; margin-left: 10px; font-weight: 400; color: var(--accent); transition: rotate .4s var(--ease); }
+.xp-item.has-desc:hover .xp-main h3::after, .xp-item.has-desc:focus .xp-main h3::after { rotate: 45deg; }
+@media (hover: none) {
+  .xp-desc { grid-template-rows: 1fr; }
+  .xp-desc ul { opacity: 1; padding-top: 8px; }
+  .xp-item.has-desc .xp-main h3::after { content: none; }
+}
+
+/* Image viewer (all case studies) */
+.zoomable { cursor: zoom-in; }
+.viewer { max-width: min(calc(100vw - 150px), 1400px); max-height: 94vh; padding: 0; border: 0; overflow: visible; background: transparent; }
+.viewer::backdrop { background: rgba(102,102,102,.86); backdrop-filter: blur(6px); }
+.viewer[open] img { animation: viewIn .35s var(--ease); }
+@keyframes viewIn { from { opacity: 0; scale: .96; } }
+.viewer img { display: block; max-width: min(calc(100vw - 150px), 1400px); max-height: 86vh; width: auto; height: auto; margin: 0 auto; border-radius: 12px; background: #fff; }
+.viewer .v-cap { margin: 10px 0 0; text-align: center; color: #fff; font-size: 14px; min-height: 1.4em; }
+.viewer button { position: absolute; width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255,255,255,.94); color: var(--text); display: grid; place-items: center; cursor: pointer; font-size: 22px; line-height: 1; }
+.viewer button svg { width: 18px; height: 18px; }
+.viewer .v-close { top: -16px; right: -16px; }
+.viewer .v-prev { left: -60px; top: calc(50% - 21px); }
+.viewer .v-next { right: -60px; top: calc(50% - 21px); }
+.viewer .v-count { position: absolute; top: -30px; left: 0; color: #fff; font-size: 13px; }
+@media (max-width: 900px) { .viewer, .viewer img { max-width: 94vw; } .viewer .v-prev { left: 8px; } .viewer .v-next { right: 8px; } .viewer .v-close { right: 8px; top: 8px; } .viewer .v-count { top: auto; bottom: -26px; } }

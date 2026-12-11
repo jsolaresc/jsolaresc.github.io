@@ -163,9 +163,11 @@ def build_home(home):
                 y0 = r["start"][:4]
                 y1 = "Now" if r["end"] == "now" else r["end"][:4]
                 years = y0 if y0 == y1 else f"{y0}<span>—</span>{y1}"
-                rows.append(f'''<li class="xp-item" data-reveal>
+                desc = f'<div class="xp-desc"><ul>{"".join(f"<li>{esc(x)}</li>" for x in r["desc"])}</ul></div>' if r.get("desc") else ""
+                has = " has-desc" if desc else ""
+                rows.append(f'''<li class="xp-item{has}" data-reveal{' tabindex="0"' if desc else ""}>
           <p class="xp-years" aria-hidden="true">{years}</p>
-          <div class="xp-main"><h3>{esc(r["title"])}</h3><p>{esc(e["org"])}</p></div>
+          <div class="xp-main"><h3>{esc(r["title"])}</h3><p>{esc(e["org"])}</p>{desc}</div>
           <p class="xp-dates">{esc(r["dates"])}</p>
         </li>''')
         return "".join(rows)
@@ -240,81 +242,6 @@ def build_home(home):
 
 
 # ---------- interactive pieces ----------
-BRANDS = [
-    {"id": "summit", "name": "Summit Bank", "bg": "#f7e3c4", "surface": "#fffaf2", "primary": "#5a3a22", "onp": "#fff7ec", "ink": "#3b2616", "field": "#ffffff", "radius": "10px", "btn": "10px", "font": "Georgia, 'Times New Roman', serif", "type": "Serif", "icon": "M4 20 L10 9 L14 15 L16 12 L20 20 Z"},
-    {"id": "harbor", "name": "Harbor Credit Union", "bg": "#12355b", "surface": "#f3f8fc", "primary": "#2fa3c7", "onp": "#ffffff", "ink": "#12355b", "field": "#ffffff", "radius": "16px", "btn": "999px", "font": "'Trebuchet MS', 'Segoe UI', sans-serif", "type": "Humanist sans", "icon": "M12 3 V18 M7 8 H17 M5 13 C5 18 19 18 19 13"},
-    {"id": "prairie", "name": "Prairie Bank", "bg": "#141414", "surface": "#1f1f1f", "primary": "#5dbb46", "onp": "#0f1a0b", "ink": "#f2f2f2", "field": "#2b2b2b", "radius": "4px", "btn": "4px", "font": "'Arial Narrow', 'Roboto Condensed', Arial, sans-serif", "type": "Condensed sans", "icon": "M12 3 L19 7 V17 L12 21 L5 17 V7 Z M12 3 V21"},
-    {"id": "crimson", "name": "Crimson Federal", "bg": "#e9e6e4", "surface": "#ffffff", "primary": "#c8324b", "onp": "#ffffff", "ink": "#2d2a2a", "field": "#f6f4f3", "radius": "8px", "btn": "8px", "font": "'Palatino Linotype', Palatino, 'Book Antiqua', serif", "type": "Classic serif", "icon": "M12 3 L20 6 V12 C20 17 16 20 12 21 C8 20 4 17 4 12 V6 Z"},
-    {"id": "lumen", "name": "Lumen Bank", "bg": "linear-gradient(160deg, #5b2a86, #b33a92)", "surface": "#ffffff", "primary": "#7a2f97", "onp": "#ffffff", "ink": "#3a1650", "field": "#f6f0fa", "radius": "20px", "btn": "14px", "font": "'Verdana', 'Segoe UI', sans-serif", "type": "Geometric sans", "icon": "M12 4 A8 8 0 1 0 12 20 A8 8 0 1 0 12 4 M12 1 V4 M12 20 V23 M1 12 H4 M20 12 H23"},
-]
-
-
-def brandkit():
-    chips = "".join(
-        f'<button type="button" class="bk-chip" data-i="{k}" aria-pressed="{str(k == 0).lower()}"><i style="background:{b["primary"]}"></i>{esc(b["name"])}</button>'
-        for k, b in enumerate(BRANDS)
-    )
-    data = esc(json.dumps(BRANDS))
-    return f'''<div class="brandkit" data-brandkit="{data}">
-  <div class="bk-stage">
-    <div class="bk-phone" aria-label="Demo login screen">
-      <div class="bk-screen">
-        <div class="bk-status"><span>9:41</span><span class="bk-sig"></span></div>
-        <div class="bk-hero">
-          <svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d=""/></svg>
-          <p class="bk-name"></p>
-        </div>
-        <div class="bk-card">
-          <p class="bk-hello">Welcome back</p>
-          <div class="bk-field">Username</div>
-          <div class="bk-field">Password</div>
-          <div class="bk-row"><span class="bk-check"></span>Remember me</div>
-          <div class="bk-btn">Log in</div>
-          <p class="bk-link">Forgot password?</p>
-        </div>
-        <div class="bk-nav"><i></i><i></i><i></i><i></i></div>
-      </div>
-    </div>
-  </div>
-  <div class="bk-side">
-    <p class="bk-kicker">Try it</p>
-    <h3>One app, 50+ brands</h3>
-    <p>Pick an institution: the same screen takes its logo, colors, type and shapes. Demo brands, not real clients.</p>
-    <div class="bk-chips" role="group" aria-label="Brands">{chips}</div>
-    <dl class="bk-tokens">
-      <div><dt>Primary</dt><dd data-t="primary"></dd></div>
-      <div><dt>Corner radius</dt><dd data-t="radius"></dd></div>
-      <div><dt>Button</dt><dd data-t="btn"></dd></div>
-      <div><dt>Typeface</dt><dd data-t="type"></dd></div>
-    </dl>
-  </div>
-</div>'''
-
-
-YETI = [  # (size, color, image)
-    ("27", "charcoal", "4bqgxQBy5Hj4IDSpzbLKP8xiYw"), ("27", "red", "wLZPGSh2DLHErUSCfxjIoPDRWuA"),
-    ("27", "navy", "PJjSj5AfRXjYWR8EOsRf1A2hhbE"), ("27", "clear", "ALB52PJdk1d0gP5eT3KsniSz70"),
-    ("20", "charcoal", "wsLkmgWor9fw0NmPo7RtB9Nyb8"),
-]
-
-
-def yeti_proto(images):
-    alts = {im["src"].rsplit("/", 1)[1].split(".")[0]: im.get("alt", "") for im in images}
-    imgs = "".join(
-        f'<img src="{media("/assets/media/" + f + ".png")[0]}" alt="{esc(alts.get(f, ""))}" data-v="{sz}-{c}" class="{"on" if k == 0 else ""}" loading="{"eager" if k == 0 else "lazy"}">'
-        for k, (sz, c, f) in enumerate(YETI)
-    )
-    spots = [("size", "20", 62.1, 56.6, "20 oz"), ("size", "27", 66.25, 56.6, "27 oz"),
-             ("color", "charcoal", 62.1, 66.3, "Charcoal"), ("color", "red", 66.25, 66.3, "Rescue Red"),
-             ("color", "navy", 70.4, 66.3, "Blue Navy"), ("color", "clear", 74.5, 66.3, "Clear")]
-    btns = "".join(f'<button type="button" class="ys" data-{kind}="{val}" style="left:{x}%;top:{y}%" aria-label="{label}"></button>' for kind, val, x, y, label in spots)
-    return f'''<div class="yeti" data-yeti>
-  <div class="yeti-bar"><span></span><span></span><span></span><p>yeti.com/yonder-shaker-bottle</p></div>
-  <div class="yeti-page">{imgs}{btns}</div>
-  <p class="yeti-hint">Live prototype: click the sizes and colors on the page.</p>
-</div>'''
-
-
 GOICO_BRANDS = {"zjszlX1ZtnVe38vN9R50hou4cbE", "FAtG5wKICCaN3fSRKhaXlDN6XY", "5kKCK6yHgtWmEJRzo4YaqyDRQ", "GipT5sbQJKuLnx868kYQX8Tzkkc", "YDy6kZH34WbtdSXbSWGnExrnRs", "kNWxYMBkXKMtnrBYvtF8LhIGdyM", "lCMH9t64AodpMiSacAJuOSh7Ws", "wSOEReKjVrFzFeQHpXmDUouvQA", "QKfzxdNLDaO1uJkiyuOBLVvTig"}
 
 
@@ -408,9 +335,6 @@ def build_case(c, home):
             if cols:
                 out.append(f'<div class="summary-cols">{"".join(cols)}</div>')
             continue
-        if t == "h" and c["slug"] == "banking-platform" and strip(b["html"]).lower().startswith("initial mockups"):
-            out.append(brandkit())
-            interactive = True
         if t == "h":
             lvl = 3 if b["level"] <= 3 else 4
             out.append(f'<h{lvl}>{b["html"]}</h{lvl}>')
@@ -453,9 +377,6 @@ def build_case(c, home):
             else:
                 cls = "cols-3" if len(run) == 3 else "cols-2"
                 out.append(f'<div class="grid {cls}">{"".join(f"<figure class=\"media\">{img_tag(x["src"], x.get("alt", ""))}</figure>" for x in run)}</div>')
-        elif t == "carousel" and c["slug"] == "yeti":
-            out.append(yeti_proto(b["images"]))
-            interactive = True
         elif t == "carousel" and c["slug"] == "goicoechea" and not interactive:
             out.append(goico_feed(b["images"]))
             interactive = True
