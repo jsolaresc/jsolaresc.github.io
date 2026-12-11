@@ -46,6 +46,27 @@
     if (para.length) { tick(); addEventListener("scroll", () => requestAnimationFrame(tick), { passive: true }); }
   }
 
+  // Role line: cycle the first word; the box takes the width of each word
+  const cycle = document.querySelector(".cycle");
+  if (cycle) {
+    const words = [...cycle.children];
+    let k = 0;
+    const fit = () => cycle.style.setProperty("--cw", words[k].offsetWidth + "px");
+    words[0].classList.add("on");
+    fit();
+    document.fonts && document.fonts.ready.then(fit);
+    if (!reduced) setInterval(() => {
+      const prev = words[k];
+      k = (k + 1) % words.length;
+      const next = words[k];
+      prev.classList.replace("on", "out");
+      next.classList.add("reset"); next.classList.remove("out"); void next.offsetWidth; next.classList.remove("reset");
+      next.classList.add("on");
+      fit();
+      setTimeout(() => { prev.classList.add("reset"); prev.classList.remove("out"); void prev.offsetWidth; prev.classList.remove("reset"); }, 650);
+    }, 3000);
+  }
+
   // Name: each letter jumps and takes a color from the site palette
   const palette = ["#666666", "#9f968d", "#b5afa8", "#847c74", "#c9c3bc", "#7a756f"];
   let pi = 0;

@@ -187,7 +187,7 @@ def build_home(home):
     <div class="lane rev"><div>{row(every[half:])}</div><div>{row(every[half:])}</div></div>
   </div>'''
 
-    orbit_text = " · ".join(["PRODUCT", "CONTENT", "VISUAL", "DESIGNER"] * 2) + " · "
+    orbit_text = " · ".join(["UX/UI", "PRODUCT", "CONTENT", "VISUAL", "DESIGNER"] * 2) + " · "
     first, last = home["name"].split(" ", 1)
     split = lambda w, off: "".join(f'<span class="ch" style="--i:{off + k}">{esc(c)}</span>' for k, c in enumerate(w))
     name_html = f'<span class="word">{split(first, 0)}</span> <span class="word">{split(last.split(" ")[0], len(first))}</span> <span class="word">{split(last.split(" ")[1], len(first) + 8)}</span>'
@@ -199,7 +199,7 @@ def build_home(home):
       <div class="portrait">{img_tag(home["portrait"], home["portraitAlt"], lazy=False)}</div>
     </div>
     <div class="intro-text">
-      <p class="role"><span class="cycle" aria-hidden="true"><span>Product</span><span>Content</span><span>Visual</span><span>Product</span></span><span class="sr-only">Product</span> Designer</p>
+      <p class="role"><span class="cycle" aria-hidden="true"><span>Product</span><span>UX/UI</span><span>Content</span><span>Visual</span></span><span class="sr-only">Product</span> Designer</p>
       <h1 aria-label="{esc(home["name"])}"><span aria-hidden="true">{name_html}</span></h1>
       <p class="bio" data-reveal>{esc(home["bio"])}</p>
       <p class="open" data-reveal>{esc(home["availability"])}</p>
