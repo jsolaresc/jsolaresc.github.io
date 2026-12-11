@@ -156,34 +156,24 @@ def build_home(home):
     counts = {"all": len(cards), "product": sum(c["product"] for c in cards), "graphic": sum(c["graphic"] for c in cards)}
     tabs = "".join(f'<button type="button" class="tab" data-tab="{k}" aria-pressed="{str(k == "all").lower()}">{esc(v)} <span>{counts[k]}</span></button>' for k, v in home["tabs"].items())
 
-    Y0, Y1 = 2015, 2027
-
-    def year(v):
-        if v == "now":
-            return 2026 + 11.5 / 12
-        y, m = v.split("-")
-        return int(y) + (int(m) - 1) / 12
-
-    def chart_rows(entries):
+    def xp_rows(entries):
         rows = []
         for e in entries:
             for r in e["roles"]:
-                a, b = year(r["start"]), year(r["end"]) + (0 if r["end"] == "now" else 1 / 12)
-                left, width = (a - Y0) / (Y1 - Y0) * 100, (b - a) / (Y1 - Y0) * 100
-                now = (" now" if r["end"] == "now" else "") + (" outside" + (" before" if left + width > 75 else "") if width < 16 else "")
-                rows.append(f'''<li class="row" data-reveal>
-          <div class="row-label"><h3>{esc(r["title"])}</h3><p>{esc(e["org"])}<span class="row-dates"> · {esc(r["dates"])}</span></p></div>
-          <div class="row-track"><div class="bar{now}" style="--l:{left:.2f}%;--w:{width:.2f}%"><span class="bar-dates">{esc(r["dates"])}</span></div></div>
+                y0 = r["start"][:4]
+                y1 = "Now" if r["end"] == "now" else r["end"][:4]
+                years = y0 if y0 == y1 else f"{y0}<span>—</span>{y1}"
+                rows.append(f'''<li class="xp-item" data-reveal>
+          <p class="xp-years" aria-hidden="true">{years}</p>
+          <div class="xp-main"><h3>{esc(r["title"])}</h3><p>{esc(e["org"])}</p></div>
+          <p class="xp-dates">{esc(r["dates"])}</p>
         </li>''')
         return "".join(rows)
 
-    ticks = "".join(f'<span style="--l:{(y - Y0) / (Y1 - Y0) * 100:.2f}%"{" class=\"odd\"" if (y - Y0) % 2 else ""}>{y}</span>' for y in range(Y0, Y1))
-    chart = f'''<div class="chart">
-      <div class="axis" aria-hidden="true"><div></div><div class="ticks">{ticks}</div></div>
-      <p class="group">Work</p>
-      <ul>{chart_rows(home["experience"])}</ul>
-      <p class="group" id="education">Education</p>
-      <ul>{chart_rows(home["education"])}</ul>
+    chart = f'''<div class="xp">
+      <ol>{xp_rows(home["experience"])}</ol>
+      <h2 class="eyebrow xp-sub" id="education">Education</h2>
+      <ol>{xp_rows(home["education"])}</ol>
     </div>'''
 
     skills = "".join(f'''<li class="skill" data-reveal style="--d:{k * 70}ms"><span class="num">{k + 1:02d}</span><h3>{esc(sk["title"])}</h3><ul>{"".join(f"<li>{esc(i)}</li>" for i in sk["items"])}</ul></li>''' for k, sk in enumerate(home["skills"]))
@@ -202,7 +192,6 @@ def build_home(home):
     body = f"""
 <div class="wrap">
   <section class="intro" aria-label="About">
-    <div class="blob" aria-hidden="true"></div>
     <div class="portrait-wrap" data-tilt>
       <svg class="orbit" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="orbit-path" d="M150,150 m-138,0 a138,138 0 1,1 276,0 a138,138 0 1,1 -276,0"/></defs><text><textPath href="#orbit-path" textLength="862" lengthAdjust="spacing">{orbit_text}</textPath></text></svg>
       <div class="portrait">{img_tag(home["portrait"], home["portraitAlt"], lazy=False)}</div>
@@ -211,7 +200,7 @@ def build_home(home):
       <p class="role"><span class="cycle" aria-hidden="true"><span>Product</span><span>Content</span><span>Visual</span><span>Product</span></span><span class="sr-only">Product</span> Designer</p>
       <h1 aria-label="{esc(home["name"])}"><span aria-hidden="true">{name_html}</span></h1>
       <p class="bio" data-reveal>{esc(home["bio"])}</p>
-      <p class="open" data-reveal><span class="dot" aria-hidden="true"></span>{esc(home["availability"])}</p>
+      <p class="open" data-reveal>{esc(home["availability"])}</p>
       <p class="more" data-reveal>More about me</p>
       <div class="pills" data-reveal>{links}</div>
     </div>
@@ -227,7 +216,7 @@ def build_home(home):
   </section>
 
   <section class="section" id="experience" aria-labelledby="experience-title">
-    <h2 class="eyebrow" id="experience-title">Experience &amp; Education</h2>
+    <h2 class="eyebrow" id="experience-title">Experience</h2>
     {chart}
   </section>
 
@@ -247,6 +236,109 @@ def build_home(home):
     title = site.get("title") or f'{home["name"]} | UX/UI Designer'
     desc = site.get("description") or home["bio"]
     return page(title, desc, "/", body, home)
+
+
+
+# ---------- interactive pieces ----------
+BRANDS = [
+    {"id": "summit", "name": "Summit Bank", "bg": "#f7e3c4", "surface": "#fffaf2", "primary": "#5a3a22", "onp": "#fff7ec", "ink": "#3b2616", "field": "#ffffff", "radius": "10px", "btn": "10px", "font": "Georgia, 'Times New Roman', serif", "type": "Serif", "icon": "M4 20 L10 9 L14 15 L16 12 L20 20 Z"},
+    {"id": "harbor", "name": "Harbor Credit Union", "bg": "#12355b", "surface": "#f3f8fc", "primary": "#2fa3c7", "onp": "#ffffff", "ink": "#12355b", "field": "#ffffff", "radius": "16px", "btn": "999px", "font": "'Trebuchet MS', 'Segoe UI', sans-serif", "type": "Humanist sans", "icon": "M12 3 V18 M7 8 H17 M5 13 C5 18 19 18 19 13"},
+    {"id": "prairie", "name": "Prairie Bank", "bg": "#141414", "surface": "#1f1f1f", "primary": "#5dbb46", "onp": "#0f1a0b", "ink": "#f2f2f2", "field": "#2b2b2b", "radius": "4px", "btn": "4px", "font": "'Arial Narrow', 'Roboto Condensed', Arial, sans-serif", "type": "Condensed sans", "icon": "M12 3 L19 7 V17 L12 21 L5 17 V7 Z M12 3 V21"},
+    {"id": "crimson", "name": "Crimson Federal", "bg": "#e9e6e4", "surface": "#ffffff", "primary": "#c8324b", "onp": "#ffffff", "ink": "#2d2a2a", "field": "#f6f4f3", "radius": "8px", "btn": "8px", "font": "'Palatino Linotype', Palatino, 'Book Antiqua', serif", "type": "Classic serif", "icon": "M12 3 L20 6 V12 C20 17 16 20 12 21 C8 20 4 17 4 12 V6 Z"},
+    {"id": "lumen", "name": "Lumen Bank", "bg": "linear-gradient(160deg, #5b2a86, #b33a92)", "surface": "#ffffff", "primary": "#7a2f97", "onp": "#ffffff", "ink": "#3a1650", "field": "#f6f0fa", "radius": "20px", "btn": "14px", "font": "'Verdana', 'Segoe UI', sans-serif", "type": "Geometric sans", "icon": "M12 4 A8 8 0 1 0 12 20 A8 8 0 1 0 12 4 M12 1 V4 M12 20 V23 M1 12 H4 M20 12 H23"},
+]
+
+
+def brandkit():
+    chips = "".join(
+        f'<button type="button" class="bk-chip" data-i="{k}" aria-pressed="{str(k == 0).lower()}"><i style="background:{b["primary"]}"></i>{esc(b["name"])}</button>'
+        for k, b in enumerate(BRANDS)
+    )
+    data = esc(json.dumps(BRANDS))
+    return f'''<div class="brandkit" data-brandkit="{data}">
+  <div class="bk-stage">
+    <div class="bk-phone" aria-label="Demo login screen">
+      <div class="bk-screen">
+        <div class="bk-status"><span>9:41</span><span class="bk-sig"></span></div>
+        <div class="bk-hero">
+          <svg class="bk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d=""/></svg>
+          <p class="bk-name"></p>
+        </div>
+        <div class="bk-card">
+          <p class="bk-hello">Welcome back</p>
+          <div class="bk-field">Username</div>
+          <div class="bk-field">Password</div>
+          <div class="bk-row"><span class="bk-check"></span>Remember me</div>
+          <div class="bk-btn">Log in</div>
+          <p class="bk-link">Forgot password?</p>
+        </div>
+        <div class="bk-nav"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+  <div class="bk-side">
+    <p class="bk-kicker">Try it</p>
+    <h3>One app, 50+ brands</h3>
+    <p>Pick an institution: the same screen takes its logo, colors, type and shapes. Demo brands, not real clients.</p>
+    <div class="bk-chips" role="group" aria-label="Brands">{chips}</div>
+    <dl class="bk-tokens">
+      <div><dt>Primary</dt><dd data-t="primary"></dd></div>
+      <div><dt>Corner radius</dt><dd data-t="radius"></dd></div>
+      <div><dt>Button</dt><dd data-t="btn"></dd></div>
+      <div><dt>Typeface</dt><dd data-t="type"></dd></div>
+    </dl>
+  </div>
+</div>'''
+
+
+YETI = [  # (size, color, image)
+    ("27", "charcoal", "4bqgxQBy5Hj4IDSpzbLKP8xiYw"), ("27", "red", "wLZPGSh2DLHErUSCfxjIoPDRWuA"),
+    ("27", "navy", "PJjSj5AfRXjYWR8EOsRf1A2hhbE"), ("27", "clear", "ALB52PJdk1d0gP5eT3KsniSz70"),
+    ("20", "charcoal", "wsLkmgWor9fw0NmPo7RtB9Nyb8"),
+]
+
+
+def yeti_proto(images):
+    alts = {im["src"].rsplit("/", 1)[1].split(".")[0]: im.get("alt", "") for im in images}
+    imgs = "".join(
+        f'<img src="{media("/assets/media/" + f + ".png")[0]}" alt="{esc(alts.get(f, ""))}" data-v="{sz}-{c}" class="{"on" if k == 0 else ""}" loading="{"eager" if k == 0 else "lazy"}">'
+        for k, (sz, c, f) in enumerate(YETI)
+    )
+    spots = [("size", "20", 62.1, 56.6, "20 oz"), ("size", "27", 66.25, 56.6, "27 oz"),
+             ("color", "charcoal", 62.1, 66.3, "Charcoal"), ("color", "red", 66.25, 66.3, "Rescue Red"),
+             ("color", "navy", 70.4, 66.3, "Blue Navy"), ("color", "clear", 74.5, 66.3, "Clear")]
+    btns = "".join(f'<button type="button" class="ys" data-{kind}="{val}" style="left:{x}%;top:{y}%" aria-label="{label}"></button>' for kind, val, x, y, label in spots)
+    return f'''<div class="yeti" data-yeti>
+  <div class="yeti-bar"><span></span><span></span><span></span><p>yeti.com/yonder-shaker-bottle</p></div>
+  <div class="yeti-page">{imgs}{btns}</div>
+  <p class="yeti-hint">Live prototype: click the sizes and colors on the page.</p>
+</div>'''
+
+
+GOICO_BRANDS = {"zjszlX1ZtnVe38vN9R50hou4cbE", "FAtG5wKICCaN3fSRKhaXlDN6XY", "5kKCK6yHgtWmEJRzo4YaqyDRQ", "GipT5sbQJKuLnx868kYQX8Tzkkc", "YDy6kZH34WbtdSXbSWGnExrnRs", "kNWxYMBkXKMtnrBYvtF8LhIGdyM", "lCMH9t64AodpMiSacAJuOSh7Ws", "wSOEReKjVrFzFeQHpXmDUouvQA", "QKfzxdNLDaO1uJkiyuOBLVvTig"}
+
+
+def goico_feed(images):
+    items, counts = [], {"brand": 0, "category": 0}
+    for k, im in enumerate(images):
+        key = im["src"].rsplit("/", 1)[1].split(".")[0]
+        kind = "brand" if key in GOICO_BRANDS else "other" if "logo" in im.get("alt", "").lower() else "category"
+        if kind in counts:
+            counts[kind] += 1
+        label = im.get("alt", "").replace(" post", "")
+        items.append(f'<li class="post" data-kind="{kind}" style="--k:{k}"><button type="button" aria-label="Open: {esc(label)}">{img_tag(im["src"], im.get("alt", ""))}<span>{esc(label)}</span></button></li>')
+    tabs = f'<button type="button" class="feed-tab" data-f="all" aria-pressed="true">All <span>{len(images)}</span></button><button type="button" class="feed-tab" data-f="brand" aria-pressed="false">Brand posts <span>{counts["brand"]}</span></button><button type="button" class="feed-tab" data-f="category" aria-pressed="false">Category posts <span>{counts["category"]}</span></button>'
+    return f'''<div class="feed" data-feed>
+  <div class="feed-tabs" role="group" aria-label="Filter posts">{tabs}</div>
+  <ul class="feed-grid">{"".join(items)}</ul>
+  <dialog class="lightbox" aria-label="Post">
+    <button type="button" class="lb-close" aria-label="Close">×</button>
+    <button type="button" class="lb-prev" aria-label="Previous">{CHEV("M15 18l-6-6 6-6")}</button>
+    <img alt="">
+    <button type="button" class="lb-next" aria-label="Next">{CHEV("M9 18l6-6-6-6")}</button>
+    <p class="lb-cap"></p>
+  </dialog>
+</div>'''
 
 
 # ---------- case studies ----------
@@ -296,6 +388,7 @@ def build_case(c, home):
 
     out = []
     jarvis_done = False
+    interactive = False
     n = len(blocks)
     while i < n:
         b = blocks[i]
@@ -315,6 +408,9 @@ def build_case(c, home):
             if cols:
                 out.append(f'<div class="summary-cols">{"".join(cols)}</div>')
             continue
+        if t == "h" and c["slug"] == "banking-platform" and strip(b["html"]).lower().startswith("initial mockups"):
+            out.append(brandkit())
+            interactive = True
         if t == "h":
             lvl = 3 if b["level"] <= 3 else 4
             out.append(f'<h{lvl}>{b["html"]}</h{lvl}>')
@@ -357,6 +453,14 @@ def build_case(c, home):
             else:
                 cls = "cols-3" if len(run) == 3 else "cols-2"
                 out.append(f'<div class="grid {cls}">{"".join(f"<figure class=\"media\">{img_tag(x["src"], x.get("alt", ""))}</figure>" for x in run)}</div>')
+        elif t == "carousel" and c["slug"] == "yeti":
+            out.append(yeti_proto(b["images"]))
+            interactive = True
+        elif t == "carousel" and c["slug"] == "goicoechea" and not interactive:
+            out.append(goico_feed(b["images"]))
+            interactive = True
+        elif t == "carousel" and c["slug"] == "goicoechea":
+            pass
         elif t == "carousel":
             srcs = {x["src"] for x in b["images"]}
             prev_srcs = {x["src"] for x in blocks[i - 1]["images"]} if i and blocks[i - 1]["t"] == "carousel" else set()
@@ -384,6 +488,9 @@ def build_case(c, home):
 </div>"""
     extra_head = '<link rel="stylesheet" href="/assets/css/jarvis.css">' if jarvis_done else ""
     extra_js = '<script src="/assets/js/jarvis.js" defer></script>' if jarvis_done else ""
+    if interactive:
+        extra_head += '<link rel="stylesheet" href="/assets/css/interactive.css">'
+        extra_js += '<script src="/assets/js/interactive.js" defer></script>'
     desc = c.get("description") or (strip(intro[0]) if intro else "")
     return page(c.get("title") or title, desc, f'/project/{c["slug"]}/', body, home, c.get("ogImage") or None, extra_head, extra_js)
 

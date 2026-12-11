@@ -19,7 +19,7 @@
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
-
+<link rel="stylesheet" href="/assets/css/interactive.css">
 </head>
 <body>
 <a class="sr-only" href="#content">Skip to content</a>
@@ -52,11 +52,10 @@
 <div class="embed"><iframe src="https://embed.figma.com/proto/leSxnfyMkzi5qZ39XWFJ14/Yeti?page-id=5018-2&amp;node-id=5022-7&amp;starting-point-node-id=5022-7&amp;scaling=scale-down-width&amp;content-scaling=fixed&amp;hide-ui=1&amp;footer=false&amp;viewport-controls=false&amp;device-frame=false&amp;hotspot-hints=false&amp;embed-host=framer" title="Interactive prototype" loading="lazy" allowfullscreen></iframe></div>
 <p>Interactive prototype: hover over the colors, sizes and buttons.</p>
 <p><span class="accent"><strong>Product variants: </strong></span>Each color has its own main image and thumbnails, and the selected option is always outlined and named. Changing the size also updates the product name and the price.</p>
-<div class="carousel media plain" role="region" aria-roledescription="carousel" aria-label="Gallery">
-  <div class="track"><div class="slide" data-ratio="1.4060"><img src="/assets/img/4bqgxQBy5Hj4IDSpzbLKP8xiYw.webp" alt="YETI product page, 27 oz Charcoal variant" width="2400" height="1707" loading="lazy" decoding="async"></div><div class="slide" data-ratio="1.4060"><img src="/assets/img/wLZPGSh2DLHErUSCfxjIoPDRWuA.webp" alt="YETI product page, 27 oz Rescue Red variant" width="2400" height="1707" loading="lazy" decoding="async"></div><div class="slide" data-ratio="1.4060"><img src="/assets/img/PJjSj5AfRXjYWR8EOsRf1A2hhbE.webp" alt="YETI product page, 27 oz Blue Navy variant" width="2400" height="1707" loading="lazy" decoding="async"></div><div class="slide" data-ratio="1.4060"><img src="/assets/img/ALB52PJdk1d0gP5eT3KsniSz70.webp" alt="YETI product page, 27 oz Clear variant" width="2400" height="1707" loading="lazy" decoding="async"></div><div class="slide" data-ratio="1.4060"><img src="/assets/img/wsLkmgWor9fw0NmPo7RtB9Nyb8.webp" alt="YETI product page, 20 oz Charcoal variant" width="2400" height="1707" loading="lazy" decoding="async"></div></div>
-  <button type="button" class="arrow prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-  <button type="button" class="arrow next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
-  <div class="dots" hidden><button type="button" aria-label="Slide 1"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button><button type="button" aria-label="Slide 5"></button></div>
+<div class="yeti" data-yeti>
+  <div class="yeti-bar"><span></span><span></span><span></span><p>yeti.com/yonder-shaker-bottle</p></div>
+  <div class="yeti-page"><img src="/assets/img/4bqgxQBy5Hj4IDSpzbLKP8xiYw.webp" alt="YETI product page, 27 oz Charcoal variant" data-v="27-charcoal" class="on" loading="eager"><img src="/assets/img/wLZPGSh2DLHErUSCfxjIoPDRWuA.webp" alt="YETI product page, 27 oz Rescue Red variant" data-v="27-red" class="" loading="lazy"><img src="/assets/img/PJjSj5AfRXjYWR8EOsRf1A2hhbE.webp" alt="YETI product page, 27 oz Blue Navy variant" data-v="27-navy" class="" loading="lazy"><img src="/assets/img/ALB52PJdk1d0gP5eT3KsniSz70.webp" alt="YETI product page, 27 oz Clear variant" data-v="27-clear" class="" loading="lazy"><img src="/assets/img/wsLkmgWor9fw0NmPo7RtB9Nyb8.webp" alt="YETI product page, 20 oz Charcoal variant" data-v="20-charcoal" class="" loading="lazy"><button type="button" class="ys" data-size="20" style="left:62.1%;top:56.6%" aria-label="20 oz"></button><button type="button" class="ys" data-size="27" style="left:66.25%;top:56.6%" aria-label="27 oz"></button><button type="button" class="ys" data-color="charcoal" style="left:62.1%;top:66.3%" aria-label="Charcoal"></button><button type="button" class="ys" data-color="red" style="left:66.25%;top:66.3%" aria-label="Rescue Red"></button><button type="button" class="ys" data-color="navy" style="left:70.4%;top:66.3%" aria-label="Blue Navy"></button><button type="button" class="ys" data-color="clear" style="left:74.5%;top:66.3%" aria-label="Clear"></button></div>
+  <p class="yeti-hint">Live prototype: click the sizes and colors on the page.</p>
 </div>
 <p><span class="accent"><strong>Mobile: </strong></span>The same content moves to a single column. The name and rating come first, the thumbnails become a gallery with dots, and the size and color options keep a comfortable touch size.</p>
 <figure class="media tall"><img src="/assets/img/uOpmoFA2yHl9EfuY6LFbPgFZ3Dg.webp" alt="Mobile version of the YETI product page" width="786" height="1704" loading="lazy" decoding="async"></figure>
@@ -77,6 +76,6 @@
   </div>
 </footer>
 <script src="/assets/js/site.js" defer></script>
-
+<script src="/assets/js/interactive.js" defer></script>
 </body>
 </html>

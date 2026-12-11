@@ -47,27 +47,39 @@
     if (para.length) { tick(); addEventListener("scroll", () => requestAnimationFrame(tick), { passive: true }); }
   }
 
-  // Intro: tilt the portrait and pull the blob toward the pointer
+  // Intro: tilt the portrait in 3D
   const tilt = document.querySelector("[data-tilt]");
-  const blob = document.querySelector(".blob");
   if (tilt && fine && !reduced) {
-    tilt.addEventListener("pointermove", (e) => {
+    const area = tilt.closest(".intro") || tilt;
+    const clampN = (v) => Math.max(-1, Math.min(1, v));
+    area.addEventListener("pointermove", (e) => {
       const r = tilt.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - 0.5;
-      const y = (e.clientY - r.top) / r.height - 0.5;
-      tilt.style.setProperty("--ry", (x * 16).toFixed(2) + "deg");
-      tilt.style.setProperty("--rx", (-y * 16).toFixed(2) + "deg");
+      const x = clampN((e.clientX - (r.left + r.width / 2)) / (r.width * 0.9));
+      const y = clampN((e.clientY - (r.top + r.height / 2)) / (r.height * 0.9));
+      tilt.classList.add("tilting");
+      tilt.style.setProperty("--ry", (x * 22).toFixed(2) + "deg");
+      tilt.style.setProperty("--rx", (-y * 22).toFixed(2) + "deg");
     });
-    tilt.addEventListener("pointerleave", () => { tilt.style.setProperty("--rx", "0deg"); tilt.style.setProperty("--ry", "0deg"); });
-  }
-  if (blob && fine && !reduced) {
-    const intro = blob.parentElement;
-    intro.addEventListener("pointermove", (e) => {
-      const r = intro.getBoundingClientRect();
-      blob.style.setProperty("--bx", (e.clientX - r.left - 140) * 0.35 + "px");
-      blob.style.setProperty("--by", (e.clientY - r.top - 100) * 0.35 + "px");
+    area.addEventListener("pointerleave", () => {
+      tilt.classList.remove("tilting");
+      tilt.style.setProperty("--rx", "0deg");
+      tilt.style.setProperty("--ry", "0deg");
     });
   }
+
+  // Name: each letter jumps and takes a color from the site palette
+  const palette = ["#666666", "#9f968d", "#b5afa8", "#847c74", "#c9c3bc", "#7a756f"];
+  let pi = 0;
+  document.querySelectorAll(".intro-text h1 .ch").forEach((ch) => {
+    let t;
+    ch.addEventListener("pointerenter", () => {
+      clearTimeout(t);
+      ch.classList.add("lit");
+      ch.style.color = palette[pi++ % palette.length];
+      if (!reduced) ch.animate([{ translate: "0 0", scale: 1 }, { translate: "0 -12px", scale: 1.18, offset: 0.35 }, { translate: "0 0", scale: 1 }], { duration: 520, easing: "cubic-bezier(.22,1,.36,1)" });
+      t = setTimeout(() => { ch.classList.remove("lit"); ch.style.color = ""; }, 900);
+    });
+  });
 
   // Skills: the fill grows from where the pointer enters
   document.querySelectorAll(".skill").forEach((s) => {
