@@ -3,11 +3,10 @@
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = matchMedia("(pointer: fine)").matches;
 
-  // Header slides in after the first screenful; reading progress on case studies
+  // Reading progress on case studies
   const header = document.querySelector(".site-header");
   const progress = document.querySelector(".progress");
   const onScroll = () => {
-    header && header.classList.toggle("show", scrollY > 240);
     if (progress) {
       const max = document.documentElement.scrollHeight - innerHeight;
       progress.style.setProperty("--p", max > 0 ? (scrollY / max).toFixed(4) : 0);

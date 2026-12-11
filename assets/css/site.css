@@ -34,8 +34,7 @@ strong { color: var(--text); font-weight: 700; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
 /* Header: slides in once the page scrolls */
-.site-header { position: fixed; inset: 0 0 auto; z-index: 50; background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: #fff; transform: translateY(-100%); transition: transform .35s cubic-bezier(.3,.9,.3,1); }
-.site-header.show, .site-header:focus-within { transform: none; }
+.site-header { position: fixed; inset: 0 0 auto; z-index: 50; background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: #fff; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
 .site-header .logo img { height: 30px; width: auto; }
 .site-header nav { display: flex; gap: 32px; }
@@ -43,7 +42,7 @@ strong { color: var(--text); font-weight: 700; }
 .site-header nav a:hover { opacity: .6; }
 @media (max-width: 767px) { .site-header nav { display: none; } }
 
-main { padding-top: 112px; }
+main { padding-top: 136px; }
 .section { margin-top: 112px; }
 .eyebrow { font: 500 18px/1.4 var(--display); color: var(--muted); margin-bottom: 24px; }
 
@@ -61,7 +60,7 @@ main { padding-top: 112px; }
 .pill { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; font: 500 15px/1 var(--display); transition: background .2s, transform .2s; }
 .pill:hover { background: var(--text); }
 @media (max-width: 767px) {
-  main { padding-top: 48px; }
+  main { padding-top: 104px; }
   .intro { flex-direction: column; align-items: stretch; gap: 20px; }
   .portrait { width: min(248px, 70vw); align-self: center; }
   .section { margin-top: 88px; }
@@ -187,7 +186,7 @@ main { padding-top: 112px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .card .pic img, .site-header { transition: none; }
+  .card .pic img { transition: none; }
   .carousel .track { scroll-behavior: auto; }
 }
 
