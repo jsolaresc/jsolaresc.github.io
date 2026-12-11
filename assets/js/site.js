@@ -47,26 +47,6 @@
     if (para.length) { tick(); addEventListener("scroll", () => requestAnimationFrame(tick), { passive: true }); }
   }
 
-  // Intro: tilt the portrait in 3D
-  const tilt = document.querySelector("[data-tilt]");
-  if (tilt && fine && !reduced) {
-    const area = tilt.closest(".intro") || tilt;
-    const clampN = (v) => Math.max(-1, Math.min(1, v));
-    area.addEventListener("pointermove", (e) => {
-      const r = tilt.getBoundingClientRect();
-      const x = clampN((e.clientX - (r.left + r.width / 2)) / (r.width * 0.9));
-      const y = clampN((e.clientY - (r.top + r.height / 2)) / (r.height * 0.9));
-      tilt.classList.add("tilting");
-      tilt.style.setProperty("--ry", (x * 22).toFixed(2) + "deg");
-      tilt.style.setProperty("--rx", (-y * 22).toFixed(2) + "deg");
-    });
-    area.addEventListener("pointerleave", () => {
-      tilt.classList.remove("tilting");
-      tilt.style.setProperty("--rx", "0deg");
-      tilt.style.setProperty("--ry", "0deg");
-    });
-  }
-
   // Name: each letter jumps and takes a color from the site palette
   const palette = ["#666666", "#9f968d", "#b5afa8", "#847c74", "#c9c3bc", "#7a756f"];
   let pi = 0;

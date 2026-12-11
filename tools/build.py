@@ -176,7 +176,7 @@ def build_home(home):
       <ol>{xp_rows(home["education"])}</ol>
     </div>'''
 
-    skills = "".join(f'''<li class="skill" data-reveal style="--d:{k * 70}ms"><span class="num">{k + 1:02d}</span><h3>{esc(sk["title"])}</h3><ul>{"".join(f"<li>{esc(i)}</li>" for i in sk["items"])}</ul></li>''' for k, sk in enumerate(home["skills"]))
+    skills = "".join(f'''<li class="skill" data-reveal style="--d:{k * 70}ms"><h3>{esc(sk["title"])}</h3><ul>{"".join(f"<li>{esc(i)}</li>" for i in sk["items"])}</ul></li>''' for k, sk in enumerate(home["skills"]))
     every = [i for sk in home["skills"] for i in sk["items"]]
     half = len(every) // 2
     row = lambda items: "".join(f"<span>{esc(i)}</span>" for i in items)
@@ -192,7 +192,7 @@ def build_home(home):
     body = f"""
 <div class="wrap">
   <section class="intro" aria-label="About">
-    <div class="portrait-wrap" data-tilt>
+    <div class="portrait-wrap">
       <svg class="orbit" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="orbit-path" d="M150,150 m-138,0 a138,138 0 1,1 276,0 a138,138 0 1,1 -276,0"/></defs><text><textPath href="#orbit-path" textLength="862" lengthAdjust="spacing">{orbit_text}</textPath></text></svg>
       <div class="portrait">{img_tag(home["portrait"], home["portraitAlt"], lazy=False)}</div>
     </div>
