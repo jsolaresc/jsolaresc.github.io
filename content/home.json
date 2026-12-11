@@ -1,0 +1,755 @@
+[
+  {
+    "t": "img",
+    "src": "/assets/media/mbT4uw90Y24dqwqmCOn0sznh50.svg",
+    "alt": "Logo"
+  },
+  {
+    "t": "link",
+    "href": "./",
+    "text": ""
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Projects"
+  },
+  {
+    "t": "link",
+    "href": "./#projects",
+    "text": ""
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Experience"
+  },
+  {
+    "t": "link",
+    "href": "./#experience",
+    "text": ""
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Contact"
+  },
+  {
+    "t": "link",
+    "href": "./#contact",
+    "text": ""
+  },
+  {
+    "t": "bg",
+    "src": "/assets/media/o8xVQJioD0MBi8ujQbyyTXihc.png"
+  },
+  {
+    "t": "p",
+    "html": "Product Designer"
+  },
+  {
+    "t": "h",
+    "level": 2,
+    "html": "<strong>Joaquín Solares Costa</strong>"
+  },
+  {
+    "t": "h",
+    "level": 2,
+    "html": "Product Designer with 10+ years in design, including 4+ in UX/UI for fintech and enterprise products for U.S.-based clients. A background in graphic design and branding keeps my work clear, consistent and visually polished."
+  },
+  {
+    "t": "h",
+    "level": 2,
+    "html": "<span class=\"accent\"><strong>Open to Product, Content and Visual Design roles · Buenos Aires / Remote</strong></span>"
+  },
+  {
+    "t": "p",
+    "html": "More about me"
+  },
+  {
+    "t": "p",
+    "html": "LinkedIn"
+  },
+  {
+    "t": "link",
+    "href": "https://www.linkedin.com/in/jsolaresc/",
+    "text": ""
+  },
+  {
+    "t": "p",
+    "html": "Resume"
+  },
+  {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/14H2BFhM2ZBiDhmSybKOGnKCtviK_xQRc/view",
+    "text": ""
+  },
+  {
+    "t": "p",
+    "html": "Email"
+  },
+  {
+    "t": "link",
+    "href": "mailto:jsolaresc@hotmail.com",
+    "text": ""
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Projects"
+  },
+  {
+    "t": "text",
+    "text": "All 10"
+  },
+  {
+    "t": "text",
+    "text": "Product Design 6"
+  },
+  {
+    "t": "text",
+    "text": "Graphic Design 6"
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/bJuXsGu8ru2AevPbgBxYWa8is.png",
+    "alt": ""
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Banking Platform"
+  },
+  {
+    "t": "p",
+    "html": "Fintech · White-label"
+  },
+  {
+    "t": "link",
+    "href": "/project/banking-platform",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/r4r9PHWrSWmBBxAZdbGrNlESoWU.png",
+    "alt": "Jarvis notch panel open on a Windows desktop"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Personal AI Assistant"
+  },
+  {
+    "t": "p",
+    "html": "End-to-end Product Design · AI"
+  },
+  {
+    "t": "link",
+    "href": "/project/jarvis",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/oVsIVVKSFz4nK73OBViRzS7wE.png",
+    "alt": "Artume login screen on a phone"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Pet Care Mobile App"
+  },
+  {
+    "t": "p",
+    "html": "End-to-end Product Design"
+  },
+  {
+    "t": "link",
+    "href": "/project/artume",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/vgOV1ZAk8QUySYyIVmmgL0QTBk.png",
+    "alt": ""
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "From Spreadsheet to App"
+  },
+  {
+    "t": "p",
+    "html": "Internal Tool"
+  },
+  {
+    "t": "link",
+    "href": "/project/up",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/DpjB6sM5heiQmquIcS4Eou3oUWU.png",
+    "alt": "Text Field component from the app’s Design System"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Workflow App Features"
+  },
+  {
+    "t": "p",
+    "html": "Navigation · What’s New · Design System"
+  },
+  {
+    "t": "link",
+    "href": "/project/workflow-app-features",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/NMfPYWGlRxmxzRn3QNITrVibJU.png",
+    "alt": "YETI product page on a laptop"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Yeti Product Page"
+  },
+  {
+    "t": "p",
+    "html": "E-commerce UI · Social Media"
+  },
+  {
+    "t": "link",
+    "href": "/project/yeti",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/K65RxJEyi12bhSUB7NSSjHeIAWE.png",
+    "alt": ""
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "CUI Cronos"
+  },
+  {
+    "t": "p",
+    "html": "Brand Identity"
+  },
+  {
+    "t": "link",
+    "href": "/project/cui-cronos",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/TDprvMkGUwbo91v0e1VbyKeY8iY.jpg",
+    "alt": "Lineartec stand with the HIWIN, Lineartec and THK banners"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Lineartec"
+  },
+  {
+    "t": "p",
+    "html": "Trade Show · Print"
+  },
+  {
+    "t": "link",
+    "href": "/project/lineartec",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/V0K8RoJKTGAWv9WbhAoshAl34.jpg",
+    "alt": "Goicoechea Instagram posts laid out diagonally"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Goicoechea"
+  },
+  {
+    "t": "p",
+    "html": "Social Media · Content"
+  },
+  {
+    "t": "link",
+    "href": "/project/goicoechea",
+    "text": ""
+  },
+  {
+    "t": "img",
+    "src": "/assets/media/MvHHukNDxsSiIR35dAxn1NvZJZg.jpg",
+    "alt": "Tatuajes Neurón wordmark"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "Tatuajes Neurón"
+  },
+  {
+    "t": "p",
+    "html": "Branding · Web"
+  },
+  {
+    "t": "link",
+    "href": "/project/tatuajes-neuron",
+    "text": ""
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Experience"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Hitachi Digital (GlobalLogic)</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>UX/UI Designer</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Apr 2022 — now"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Universidad de Palermo</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Professor</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Mar 2025 — Dec 2026"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Assistant Professor</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Jul 2017 — Jun 2024"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Solares Consultores</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Graphic Designer</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Jan 2015 — Mar 2022"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Education"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Universidad de Palermo</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Graphic Design</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "2015 — 2019"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Buenos Aires Aprende</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>UX/UI Design</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "2024"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Skills"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>UX / UI Skills</strong>"
+  },
+  {
+    "t": "p",
+    "html": "<span class=\"accent\">Wireframing, Prototyping, User Research, Responsive Design, Design Systems, Accessibility</span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Wireframing</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Prototyping</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>User Research</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Responsive Design</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>Design Systems</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Accessibility</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<span class=\"accent\"><strong>Content Skills</strong></span>"
+  },
+  {
+    "t": "p",
+    "html": "<span class=\"accent\">UX Writing, Content Strategy, Social Media Content</span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>UX Writing</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>Content Strategy</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>Social Media Content</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<span class=\"accent\"><strong>Visual Skills</strong></span>"
+  },
+  {
+    "t": "p",
+    "html": "<span class=\"accent\">Branding, Visual Communication, Print Design, Social Media Design</span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>Branding</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>Visual Communication</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>Print Design</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<span class=\"accent\"><strong>Social Media Design</strong></span>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Technical Skills</strong>"
+  },
+  {
+    "t": "p",
+    "html": "Figma, Adobe Creative Suite, HTML/CSS, UI Animation, Framer"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Figma</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Adobe Creative Suite</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>HTML / CSS</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>UI Animation</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Framer</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>AI Skills</strong>"
+  },
+  {
+    "t": "p",
+    "html": "<span class=\"accent\">AI-Assisted Design, Claude, Google Gemini, Prompting, AI Prototyping</span>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>AI-Assisted Design</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Claude</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Google Gemini</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Prompting</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>AI Prototyping</strong>"
+  },
+  {
+    "t": "h",
+    "level": 3,
+    "html": "<strong>Soft Skills</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Design Thinking</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Problem Solving</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Teamwork</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "·"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "<strong>Time Management</strong>"
+  },
+  {
+    "t": "p",
+    "html": "<span class=\"accent\">Design Thinking, Problem Solving, Teamwork, Time Management</span>"
+  },
+  {
+    "t": "h",
+    "level": 2,
+    "html": "“A user interface is like a joke. If you have to explain it, it's not that good.”"
+  },
+  {
+    "t": "p",
+    "html": "Martin LeBlanc"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Contact"
+  },
+  {
+    "t": "h",
+    "level": 1,
+    "html": "<strong>Looking for a Designer?</strong>"
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "LinkedIn"
+  },
+  {
+    "t": "link",
+    "href": "https://www.linkedin.com/in/jsolaresc/",
+    "text": ""
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Resume"
+  },
+  {
+    "t": "link",
+    "href": "https://drive.google.com/file/d/14H2BFhM2ZBiDhmSybKOGnKCtviK_xQRc/view",
+    "text": ""
+  },
+  {
+    "t": "h",
+    "level": 4,
+    "html": "Email"
+  },
+  {
+    "t": "link",
+    "href": "mailto:jsolaresc@hotmail.com",
+    "text": ""
+  },
+  {
+    "t": "p",
+    "html": "Create a free website with Framer, the website builder loved by startups, designers and agencies."
+  },
+  {
+    "t": "link",
+    "href": "https://www.framer.com",
+    "text": ""
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "slug": "tatuajes-neuron",
+  "title": "Tatuajes Neurón | Joaquín Solares Costa",
+  "description": "Brand identity, print, social media and website for Tatuajes Neurón, a tattoo studio.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">Tatuajes Neurón</span>"
+    },
+    {
+      "t": "p",
+      "html": "Branding · Print · Social Media · Web"
+    },
+    {
+      "t": "p",
+      "html": "Brand identity, print, social media and a website for Tatuajes Neurón, a tattoo studio founded in 2017. I designed its logo and, over the years, its business cards, flyers, signage and social media pieces. In 2026 I designed and built its website, where people can see the latest work and book by WhatsApp."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/MvHHukNDxsSiIR35dAxn1NvZJZg.jpg",
+      "alt": "Tatuajes Neurón wordmark"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "2017 – 2026"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>My contribution:</strong></span>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Designed the logo, from the first sketch to the final wordmark.",
+        "Designed business cards, flyers and signage for the studio.",
+        "Created profile images and retouched photos for Instagram.",
+        "Designed and built the website."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "A tattoo studio lives on its artist’s style. The brand had to feel handmade and raw, like the work itself."
+    },
+    {
+      "t": "p",
+      "html": "It also had to stay recognizable across very different pieces: a business card, a storefront sign, an Instagram profile and, later, a website."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Logo: </strong></span>It started as a hand-drawn sketch: the name in rough, brush-like letters around a brain. The 2017 logo kept that handmade lettering, and in 2021 the wordmark became the main logo, without the brain, so it works at any size and on any background."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/efXeh3vNWkFLYjAvQV50JDsEE.jpg",
+      "alt": "Logo evolution: first sketch, 2017 logo and 2021 wordmark"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Website: </strong></span>A one-page site that turns the brand into a booking tool. The wordmark sits over a black and white tattoo photo, a gallery shows the latest work from Instagram, the artist’s story appears next to the first sketch of the logo, and a WhatsApp button stays on screen to book an appointment. It keeps the brand’s black and white with a violet accent and works on desktop and mobile. I designed and built it."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/ZfhETY57x2r4XKMKz4nSX4lu47w.jpg",
+      "alt": "Tatuajes Neurón website on desktop"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/c80J3C4kOFcHwUVzmvsjAkWYVVE.jpg",
+      "alt": "Tatuajes Neurón website on mobile: hero, gallery and the artist’s story"
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://jsolaresc.github.io/TatuajesNeuron/\">Visit the website ↗</a>"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Print and signage: </strong></span>Business cards, flyers and banners changed with each season, from cosmic and psychedelic backgrounds to a stripped-back black and white. The back of the business cards holds the appointment details and the aftercare instructions, so clients keep them after their session."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/B96N6b326cYI6Z6tm5wbhvnIGs.jpg",
+      "alt": "Business cards, front and back"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/Bzfs8RZYVttBeEtFqtnFsKzfnw.jpg",
+      "alt": "Flyers from 2017 to 2021"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/Vb6lR33Ov87oXguDt5lEpBf24.jpg",
+      "alt": "Storefront banner"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Social media: </strong></span>Profile images in the same black and white system, and retouched photos of the studio’s tattoos for Instagram."
+    }
+  ]
+}

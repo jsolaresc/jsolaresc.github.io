@@ -1,0 +1,117 @@
+{
+  "slug": "lineartec",
+  "title": "Lineartec | Joaquín Solares Costa",
+  "description": "Brand-presence design for an industrial exhibition: roll-up banners and a brochure for Lineartec’s stand, plus digital flyers for HIWIN products.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">Lineartec</span>"
+    },
+    {
+      "t": "p",
+      "html": "Trade Show · Print · Digital Flyers"
+    },
+    {
+      "t": "p",
+      "html": "Print and digital pieces for Lineartec, a distributor of motion-control components from brands such as HIWIN, THK and Bosch Rexroth: brand-presence design for an industrial exhibition, with roll-up banners and a brochure for its stand, plus a series of digital flyers for HIWIN products."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/TDprvMkGUwbo91v0e1VbyKeY8iY.jpg",
+      "alt": "Lineartec stand with the HIWIN, Lineartec and THK banners"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "May – July 2026"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>My contribution:</strong></span>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Designed three roll-up banners for the stand: Lineartec, HIWIN and THK.",
+        "Designed a four-panel folding brochure with the full product range.",
+        "Designed four digital flyers for HIWIN product lines."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "Lineartec sells components from many manufacturers, and two of them, HIWIN and THK, are central to its business. The stand had to introduce the distributor and still give those brands their own presence."
+    },
+    {
+      "t": "p",
+      "html": "The brochure had to fit the full catalog into a piece visitors could take with them, without becoming a wall of text."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Roll-up banners: </strong></span>Three banners stand side by side. The center one presents Lineartec and the brands it distributes; the side ones give HIWIN and THK their own space, each in its brand color, with product photos and a short claim. The logo and website repeat on all three, so from the aisle the stand reads as three clear blocks of one set."
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/641JPAxY1SUSgp97jw4oHsSZ72s.jpg",
+          "alt": "The three roll-up banners together"
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/Zl6f4lpqQ5S5Ccoc40GhI1H8ydM.jpg",
+          "alt": "HIWIN roll-up banner"
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/GAfjAMOOD3wI9AI38BtmqxMAA0Y.jpg",
+          "alt": "Lineartec roll-up banner"
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/3xEOaliWb3GD2SHE0rzSKAEO83c.jpg",
+          "alt": "THK roll-up banner"
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Brochure: </strong></span>A four-panel folding brochure. The outside introduces the company, its partner brands and the industries it serves; the inside organizes more than a dozen product families into modules with a title, a short description and a photo, so each family is easy to find."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/iypV0WrZJeVKz4E7NVs17bGhD1Y.jpg",
+      "alt": "Brochure, outside panels"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/gjPoQ2cw6a70ddW7tGGkT7ftXU.jpg",
+      "alt": "Brochure, inside panels"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>HIWIN flyers: </strong></span>Four digital flyers, one per product line: stainless steel linear guides, Hicoating HCO, the Quiet Series and the E2 lubrication kit. They share one structure (hero photo, benefits, applications, technical data and a contact block), so the series reads as one family and new products can follow the same template."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/kwJmYWybIjkXGtGcYqDaAb9QAg.jpg",
+      "alt": "Four HIWIN digital flyers"
+    }
+  ]
+}

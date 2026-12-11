@@ -1,0 +1,234 @@
+{
+  "slug": "jarvis",
+  "title": "Personal AI Assistant | Joaquín Solares Costa",
+  "description": "Jarvis, a local voice assistant for Windows designed and built end to end with AI.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">Personal AI Assistant</span>"
+    },
+    {
+      "t": "p",
+      "html": "End-to-end Product Design · AI"
+    },
+    {
+      "t": "p",
+      "html": "Jarvis is a voice assistant for Windows that lives in a small notch at the top of the screen. I designed and built it from scratch, by and for myself, as a real product: it listens and talks locally, runs routines, plays music on any speaker, reads my notifications and saves game clips. There was no development team. I acted as the product designer and directed Claude, Anthropic’s AI, to write the code, until a personal tool became a public, installable app."
+    },
+    {
+      "t": "p",
+      "html": "<a href=\"https://github.com/jsolaresc/jarvis\">View on GitHub ↗</a>"
+    },
+    {
+      "t": "text",
+      "text": "Type or talk to Jarvis…"
+    },
+    {
+      "t": "text",
+      "text": "Quick actions"
+    },
+    {
+      "t": "text",
+      "text": "Play music"
+    },
+    {
+      "t": "text",
+      "text": "Send a photo"
+    },
+    {
+      "t": "text",
+      "text": "Save clip"
+    },
+    {
+      "t": "text",
+      "text": "Game mode"
+    },
+    {
+      "t": "text",
+      "text": "Nothing playing"
+    },
+    {
+      "t": "text",
+      "text": "Normal"
+    },
+    {
+      "t": "text",
+      "text": "Work"
+    },
+    {
+      "t": "text",
+      "text": "Game"
+    },
+    {
+      "t": "text",
+      "text": "Sleep"
+    },
+    {
+      "t": "text",
+      "text": "Hover the notch · click a quick action"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "Nov 2026"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Team composition:</strong></span>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Product Designer (me)",
+        "Claude, AI coding partner"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>My contribution:</strong></span>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Defined the product vision and its constraints: free to run, local first and private by default.",
+        "Prototyped the notch, its eye states, the hover panel and the Jarvis window in Figma, then handed the designs to Claude to build.",
+        "Wrote every requirement as a brief and directed Claude through more than 30 build iterations.",
+        "Tested each release on my own PC, logged real bugs and turned them into design and performance fixes.",
+        "Reviewed Jarvis B, a full alternative edition built by Claude, and chose which changes made it into the final version.",
+        "Prepared the public release: privacy cleanup, installer, automatic updates and GitHub repository."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">Impact</span>"
+    },
+    {
+      "t": "p",
+      "html": "Jarvis is already in use by several friends on their own PCs."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "I wanted an assistant that fit my actual day: one that could open my games, put music on the right speaker, tell me who wrote on WhatsApp and clip the last 30 seconds of a match, all by voice. Off-the-shelf assistants are closed, tied to the cloud and barely speak Rioplatense Spanish."
+    },
+    {
+      "t": "p",
+      "html": "Two constraints shaped every decision. It had to be free to run, with no paid APIs. And it had to feel like a polished product, not a script: something my nephew could install with a double click. As a designer without an engineering team, the real question was whether I could own the whole product, from concept to code, by working with AI."
+    },
+    {
+      "t": "video",
+      "src": "/assets/media/E4R4VnnnJAMI2DZVllgiZiLFU.mp4"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<br>"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Starting small, then pivoting:</strong></span> The first prototype ran on a Raspberry Pi with Home Assistant. Testing it against my real setup showed it was the wrong platform, so I moved to a Windows desktop app where the assistant could actually control my PC."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Prototyping in Figma:</strong></span> Before any code, I prototyped the notch states, the hover panel and the main screens in Figma. Those prototypes were the brief I handed to Claude, and the reference I checked every build against."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Personality through the notch:</strong></span> I designed Jarvis as a small black notch with two glowing eyes. The eyes are the interface: they follow the cursor, listen, think, nod when a task is done, frown on errors and dance to the music. Hovering opens a panel of widgets that each mode can rearrange."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Free by design:</strong></span> When the cloud voice API ran out of free quota after two requests, I redefined the architecture. Speech recognition and the voice run locally, common commands resolve instantly with rules, and only open questions go to free AI models, with automatic fallback between providers."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Designing with AI, not just prompting it:</strong></span> I worked with Claude the way I work with a development team: clear briefs, decisions documented in a shared project, and an honest list of what was and wasn’t verified on real hardware. Each round of my own testing became the next batch of fixes and features."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Testing in real life:</strong></span> I used Jarvis every day. Real bugs, like a status dot that never went away, song lyrics taken as commands or a mouse that froze at startup, became design and performance work: clearer states, listening only after a question, a staged startup and an audio gate that cut idle CPU from about 11% to 3.5%."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Validating with an A/B edition:</strong></span> To make it feel less like a personal tool, Claude built Jarvis B entirely on its own: a parallel edition with a redesigned window organized by tasks. I used both side by side and selected the changes that worked better to integrate into the final version."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>From personal tool to product:</strong></span> Finally, I made it shareable. I removed every personal detail, let each user pick the assistant’s name during installation, and added an installer with optional components, automatic updates through GitHub Releases and a privacy check before every release."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/4CARaYohGbxpdHGhD9RI8wNxTVo.png",
+      "alt": "Jarvis notch closed at the top of the Windows screen"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/5iOyIfLkSKDGDSWEcXD7wEPrSIg.png",
+      "alt": "Jarvis notch open with its hover panel"
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/6vP6PQJ5S5gRSkBHuOpGXZW8mYk.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/HAyqSkgPOh7nN6sYryritP8aE4.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/Ea6jW7DkowO2eLPe4mPUrEjXyMc.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/MDO35CNeXvktpvM5GT2Aeisw3yQ.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/fAMb4tWnKSVJR2WLIqK4DXkMD5A.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">What it does:</span>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Voice commands in Spanish, with a wake word you choose and speech recognition that runs on your PC.",
+        "Routines by voice or one click: open apps and Steam games, switch the audio output, change modes.",
+        "Music on the PC or any Chromecast or Nest speaker, and shows or football on the right streaming service.",
+        "WhatsApp, Gmail and Google Calendar alerts, with rules per person and custom sounds.",
+        "Webcam photos and voice messages sent through WhatsApp.",
+        "Instant replay clips with game audio, a trimming editor and one-click sharing.",
+        "Notes, reminders and voice notes, including “save what I’m looking at”.",
+        "Video and audio downloads, an offline mode and custom voices trained on your own GPU.",
+        "A companion phone app to trigger routines from anywhere."
+      ]
+    }
+  ]
+}

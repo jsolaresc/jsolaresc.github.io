@@ -1,0 +1,182 @@
+{
+  "slug": "artume",
+  "title": "Pet Care Mobile App | Joaquín Solares Costa",
+  "description": "Artume, a mobile app that connects pet owners with trusted caregivers: research, architecture, branding and high-fidelity design.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">Pet Care Mobile App</span>"
+    },
+    {
+      "t": "p",
+      "html": "End-to-end Product Design · Mobile"
+    },
+    {
+      "t": "p",
+      "html": "Artume is a mobile platform that connects pet owners with trusted caregivers."
+    },
+    {
+      "t": "p",
+      "html": "The project covers the full UX/UI process, from initial research to final high-fidelity designs, following Android design guidelines."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/oVsIVVKSFz4nK73OBViRzS7wE.png",
+      "alt": "Artume login screen on a phone"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "6 months"
+    },
+    {
+      "t": "p",
+      "html": "<strong>My contribution:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Created protopersonas, conducted user interviews, and built a storyboard to frame user needs and real scenarios.",
+        "Performed card sorting activities to define the optimal structure, then developed the site map, task flow, and user flow.",
+        "Designed low-fidelity sketches and digital wireframes to shape the core experience.",
+        "Applied Android Material Design patterns to ensure consistency and platform familiarity.",
+        "Conducted usability tests to validate interactions and improve the flow.",
+        "Built a UI kit aligned with Android guidelines and produced polished high-fidelity screens."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "Pet owners face a recurring and stressful dilemma every time they travel: finding someone trustworthy to care for their pet while they're away. Word of mouth recommendations are unreliable, traditional kennels can feel impersonal, and the lack of a dedicated platform in the local market left owners with no structured, transparent way to discover and vet caregivers."
+    },
+    {
+      "t": "p",
+      "html": "The challenge was to design a mobile experience that would give pet owners confidence in their choice, making it easy to find, evaluate, and connect with trusted caregivers, while ensuring the process felt safe, familiar, and stress-free from the very first interaction."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/vOBFa17yeW1MqLA9XCgaGph9w.png",
+      "alt": "Artume user research: protopersonas and storyboard"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Research &amp; Discovery: </strong></span>To build a strong foundation, I began with a thorough benchmarking analysis to understand how similar apps approached key features, navigation patterns, and visual styles. This helped identify opportunities, gaps, and best practices to apply or improve upon."
+    },
+    {
+      "t": "p",
+      "html": "I then created protopersonas and conducted user interviews to uncover motivations, pain points, and expectations. A storyboard was developed to illustrate a typical usage scenario and contextualize the user journey."
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/oGz5j0p26pdRuQbAldgnouKX9jw.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/mDm9TVdUE0sQETJ2fN3GJKBi34.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Structuring the Experience: </strong></span>I shaped the information architecture through card sorting, which validated how users grouped content intuitively. Based on these findings, I built a clear and scalable site map."
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/1uxInyxJFxOYmi2dvq0ofjn0QSA.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/ezOeUXJHmH2BEFQY0DZwbamRxw.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/MukqpOTxW31XLLuwOuXkITXQjqo.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Explorations &amp; Wireframing: </strong></span>With the structure defined, I sketched low-fidelity wireframes to explore different layouts and interaction ideas quickly. These concepts were later translated into digital wireframes, which served as the base for visual refinement and testing."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/HVuLuT6E27ir7JlJ4mIfwWos.png",
+      "alt": "Artume low-fidelity wireframes"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Platform Guidelines &amp; Systemization: </strong></span>To ensure platform consistency and intuitive interactions, I applied Android Material Design patterns across components, navigation, and spacing."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/GqwNQzbEDmBfmYnnL8hW4KUNBc.png",
+      "alt": "Artume screens following Material Design patterns"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Branding: </strong></span>I designed the logo, branding lineages and a UI kit aligned with Android guidelines to maintain visual consistency and streamline future iterations."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/m4UmL9mIkWRS2KAykQDHj5L0.png",
+      "alt": "Hand sketches of the Artume logo"
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/68Z49rXV3dLfmEPiwZvJ99cZy3I.png"
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/RU0AhsGrnVXQny8JhJBO6wiZ04.png"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/N8BmdnFmaXViQp5RdrhXTtsRSQ.png",
+      "alt": "Artume brand identity and UI kit"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Validation &amp; Refinement: </strong></span>I conducted usability tests on the digital prototype to validate design decisions and identify bottlenecks or confusion points. Insights from testing informed adjustments to navigation, clarity of actions, and overall flow."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/E7lLxG0FErICsKWSoQlEpnHgSeM.png",
+      "alt": "Artume usability testing findings"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>High-Fidelity Design: </strong></span>Finally, I created polished high-fidelity screens that combined validated UX decisions, Material Design principles, and the UI kit. The result was a cohesive, intuitive, and visually consistent mobile experience ready for presentation."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/xXItZ5iEOEwIsJTzCqnrjRaAXU4.png",
+      "alt": "Artume high-fidelity screens"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "slug": "yeti",
+  "title": "Yeti Product Page | Joaquín Solares Costa",
+  "description": "Product page with size and color variants, and social media posts for the YETI Yonder Shaker Bottle.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "Yeti Product Page"
+    },
+    {
+      "t": "p",
+      "html": "E-commerce UI · Social Media · Concept"
+    },
+    {
+      "t": "p",
+      "html": "A concept product page and social media launch for the YETI Yonder® Shaker Bottle."
+    },
+    {
+      "t": "p",
+      "html": "The project covers the product page with its color and size variants, on desktop and mobile, plus the posts and stories that promote the same bottle."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/NMfPYWGlRxmxzRn3QNITrVibJU.png",
+      "alt": "YETI product page on a laptop, on a wooden desk"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "December 2025"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>My contribution:</strong></span>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Designed the product page in Figma, for desktop and mobile.",
+        "Designed the product variants: four colors and two sizes.",
+        "Created the campaign visuals with Photoshop and Google Gemini.",
+        "Designed the social media posts and stories in Illustrator."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "The same bottle comes in four colors and two sizes. The page had to show each version clearly, updating the image, name and price, without changing the layout or making people search for what they need to buy it."
+    },
+    {
+      "t": "p",
+      "html": "The social media pieces had to announce the new page in square and vertical formats, keeping the website and the bottle as the focus."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Product page: </strong></span>The bottle takes the left side of the screen. Price, shipping, size, color, quantity and the purchase buttons sit together on the right. “Buy now” is the only filled button, so the main action stands out."
+    },
+    {
+      "t": "iframe",
+      "src": "https://embed.figma.com/proto/leSxnfyMkzi5qZ39XWFJ14/Yeti?page-id=5018-2&node-id=5022-7&starting-point-node-id=5022-7&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&footer=false&viewport-controls=false&device-frame=false&hotspot-hints=false&embed-host=framer"
+    },
+    {
+      "t": "p",
+      "html": "Interactive prototype: hover over the colors, sizes and buttons."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Product variants: </strong></span>Each color has its own main image and thumbnails, and the selected option is always outlined and named. Changing the size also updates the product name and the price."
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/4bqgxQBy5Hj4IDSpzbLKP8xiYw.png",
+          "alt": "YETI product page, 27 oz Charcoal variant"
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/wLZPGSh2DLHErUSCfxjIoPDRWuA.png",
+          "alt": "YETI product page, 27 oz Rescue Red variant"
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/PJjSj5AfRXjYWR8EOsRf1A2hhbE.png",
+          "alt": "YETI product page, 27 oz Blue Navy variant"
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/ALB52PJdk1d0gP5eT3KsniSz70.png",
+          "alt": "YETI product page, 27 oz Clear variant"
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/wsLkmgWor9fw0NmPo7RtB9Nyb8.png",
+          "alt": "YETI product page, 20 oz Charcoal variant"
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Mobile: </strong></span>The same content moves to a single column. The name and rating come first, the thumbnails become a gallery with dots, and the size and color options keep a comfortable touch size."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/uOpmoFA2yHl9EfuY6LFbPgFZ3Dg.png",
+      "alt": "Mobile version of the YETI product page"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Visual retouching: </strong></span>In Photoshop, I placed the product page on the laptop screen and made room for the bottle. I used Google Gemini to add the bottle and replace the desk with a snowy landscape, then went back to Photoshop to adjust the result and extend it to fit each format."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Social media: </strong></span>The concept pairs the new page with the bottle in an extreme environment, giving “Built to last” a double meaning. I added the text and logo in Illustrator and prepared a 1:1 post and a 9:16 story, also shown with a link sticker."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/CGu1lvOnoNG4DXNyw40Mjnzrqxk.png",
+      "alt": "Square social media post: YETI, Built to last"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/hh0klqjVq3OP02KBUfBvMlu7OWM.png",
+      "alt": "Vertical story: YETI, Built to last"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/6mQ3xIax1RAMD6npiB9rTTNtAeM.png",
+      "alt": "Vertical story: YETI, Built to last, with a link to yeti.com"
+    }
+  ]
+}

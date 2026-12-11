@@ -1,0 +1,132 @@
+{
+  "slug": "up",
+  "title": "From Spreadsheet to App | Joaquín Solares Costa",
+  "description": "UP, an internal web app that replaced a complex spreadsheet to filter, organize and visualize employee skills.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">From Spreadsheet to App</span>"
+    },
+    {
+      "t": "p",
+      "html": "Product Design · Internal Tool"
+    },
+    {
+      "t": "p",
+      "html": "UP is an internal web application designed to help teams filter, organize, and visualize employees’ skills in a more efficient and actionable way. The tool replaces the previous workflow, which relied on a complex Excel spreadsheet that was difficult to maintain and scale. The new interface was designed specifically for implementation in Outsystems, a no-code platform, ensuring feasibility while significantly improving usability and clarity."
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/SRF92l0eYwLkDGbRfARcVj0aNE4.png"
+    },
+    {
+      "t": "text",
+      "text": "After"
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/lNIAhCSazGrgVjXVZeKn8OfOPeM.png"
+    },
+    {
+      "t": "text",
+      "text": "Before"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "Jun 2024 — Oct 2024"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Team composition:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "UX Designer",
+        "Project Manager",
+        "QA",
+        "2x Developers"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>My contribution:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Analyzed the existing Excel workflow, identifying pain points.",
+        "Created the visual branding, including logo, color palette and typography.",
+        "Designed the end-to-end interface for the new web app in Figma, adapting layouts and interactions to the constraints and components available in Outsystems.",
+        "Created user flows to define how skill data would be filtered, compared, and visualized.",
+        "Collaborated with stakeholders and developers to refine features, confirm technical limitations, and ensure a smooth implementation in the no-code environment."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">Impact</span>"
+    },
+    {
+      "t": "p",
+      "html": "The app is used daily by 10 admins, plus around 300 secondary and occasional users."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "Managing employee skills across a growing organization had become an operational burden. Teams relied on a complex Excel spreadsheet to filter, organize, and match talent to projects, a workflow that was hard to maintain, difficult to scale, and prone to human error. As the organization grew, the limitations became impossible to ignore: no clear hierarchy, no filtering logic, and no way to visualize the data meaningfully."
+    },
+    {
+      "t": "p",
+      "html": "The challenge was to transform that spreadsheet into a purpose-built internal web application, one that would make skill tracking intuitive and actionable for team leads and managers. An additional constraint shaped every design decision: the solution had to be fully implementable in OutSystems, a no-code platform, requiring a constant balance between ideal UX and technical feasibility."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/vgOV1ZAk8QUySYyIVmmgL0QTBk.png",
+      "alt": "UP login screen"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Understanding theexisting Workflow:</strong> </span>The project began by reviewing the Excel spreadsheet previously used to track employee skills. It lacked structure, offered limited filtering, and made comparisons difficult. I identified key tasks and user goals to define what the web experience needed to support."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Establishing a Visual Identity:</strong> </span>Before moving into interface design, I developed the branding for UP that would support clarity while feeling modern and aligned with the company’s internal product ecosystem."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>High-Fidelity proposal using Outsystems Design System</strong>:</span> We skipped the low-fidelity stage and moved directly into high-fidelity design, since working with a no-code platform allowed for rapid iteration and immediate visual validation."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/SRF92l0eYwLkDGbRfARcVj0aNE4.png",
+      "alt": "UP home screen with skills filters"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/V0O7uhY2G9CWW2essRpbUFOa36E.png",
+      "alt": "UP upskilling detail screen"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/oVcgQbJrKZqIIlczWA8zybaKFYk.png",
+      "alt": "UP employee detail screen"
+    }
+  ]
+}

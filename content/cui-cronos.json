@@ -1,0 +1,93 @@
+{
+  "slug": "cui-cronos",
+  "title": "CUI Cronos | Joaquín Solares Costa",
+  "description": "A brand identity proposal for the online classes of a language institute, inspired by Cronos, the god of time.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">CUI Cronos</span>"
+    },
+    {
+      "t": "p",
+      "html": "Brand Identity · Concept"
+    },
+    {
+      "t": "p",
+      "html": "This project presents a branding lineage for the online classes of CUI (Centro Universitario de Idiomas), Argentina’s largest and most prestigious language institute. The concept is inspired by <em>Cronos</em>, the god of time, and builds on the idea that students can fully control their learning pace and schedule."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/yemjeuASmUwFfZJK341XfvhXwk.gif",
+      "alt": "Animated CUI Cronos logo"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "3 months"
+    },
+    {
+      "t": "p",
+      "html": "<strong>My contribution:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Concept creation and naming of CUI Cronos.",
+        "Development of the full visual identity proposal.",
+        "UI explorations and communication pieces for presentation.",
+        "Design of a cohesive brand system aligned with CUI’s values and digital evolution."
+      ]
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/K65RxJEyi12bhSUB7NSSjHeIAWE.png"
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/27HQdbzNZMnl6eQ5aPLgbyE5uY.png"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>The challenge:</strong></span> CUI sought a visual direction that could modernize its online class offering and communicate greater flexibility. The goal of this proposal was to explore a fresher and more conceptual identity, while keeping a strong connection to CUI’s academic credibility."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Concept Development:</strong> </span>The guiding concept “You control the time” shaped the entire proposal, turning time into the central metaphor of the learning experience."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Final design</strong>:</span> Brand Identity Proposal with logo, typography, colors, iconography and examples of use."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/zeXkSIOs5xHYVVc42BEcDbxgYs.png",
+      "alt": "CUI Cronos brand presentation"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/szpzfamb9iyKYdh4YnP7ksrs.png",
+      "alt": "CUI Cronos brand applications"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/OSgIb5Pqe4iw3CMqwn1ti8Sh20A.png",
+      "alt": "CUI Cronos color and typography"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/CoUAJg8FWf1QFikHObSdMYsWQ4.png",
+      "alt": "CUI Cronos communication pieces"
+    }
+  ]
+}

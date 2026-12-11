@@ -1,0 +1,353 @@
+{
+  "slug": "workflow-app-features",
+  "title": "Workflow App Features | Joaquín Solares Costa",
+  "description": "Three pieces of work for the same internal workflow app: a navigation component, a “What’s New” channel and a Text Field component for its Design System.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">Workflow App Features</span>"
+    },
+    {
+      "t": "p",
+      "html": "Product Design · Internal Tool"
+    },
+    {
+      "t": "p",
+      "html": "Three pieces of work for the same internal workflow app: a navigation component that lets people move through a task’s history without leaving their workspace, a “What’s New” channel that tells users about product updates and lets admins publish them, and a Text Field component for the app’s Design System, with more than 160 variants. All three follow the Design System, so they feel like part of the product."
+    },
+    {
+      "t": "p",
+      "html": "Feature 01"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">Navigation Component</span>"
+    },
+    {
+      "t": "p",
+      "html": "I designed a navigation component that enables users to browse a task’s historical records directly from the main workspace. It replaces the previous system of multiple collapsible cards, which made it difficult to scan and navigate past information. The new solution improves clarity, reduces context switching, and offers a smoother, more intuitive way to access historical entries."
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/rZLA2DsuWcdsqggQ7IDItZAYgCs.png"
+    },
+    {
+      "t": "text",
+      "text": "After"
+    },
+    {
+      "t": "bg",
+      "src": "/assets/media/GJGlbFHW6hQgoRlBbFEPzzsIwFg.png"
+    },
+    {
+      "t": "text",
+      "text": "Before"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "2 months"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Team composition:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "UX Designer",
+        "Project Manager",
+        "2x Developers"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>My contribution:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Analyzed existing patterns in the Design System to ensure the new component aligned with established horizontal tab interactions.",
+        "Produced low- and high-fidelity designs, iterating on structure, interactions, and edge cases.",
+        "Validated feasibility with developers and facilitated design reviews with product and engineering teams."
+      ]
+    },
+    {
+      "t": "video",
+      "src": "/assets/media/3wN0Mapuy4IpbJiweqYgtT35i8.mov"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Understanding the Problem:</strong> </span>Users needed a more intuitive way to access past task updates without stepping out of their workflow. The existing solution relied on multiple collapsible cards to display task’s history."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Benchmarking:</strong> </span>Similar tools revealed that a dedicated right-side sidebar would best support this behavior."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/FKlxYNvmVMQxRStitSNR7BjnXQ.png",
+      "alt": "Benchmark of history sidebars in similar tools"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Evaluating Existing Design System Patterns:</strong> </span>Before proposing changes, I reviewed the Design System to identify patterns that could replace the collapsible-card behavior. The horizontal tab bars already used across the product offered a strong foundation for consistency and familiarity."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/tYQS3VKHZVqviIXWl3TpT6vtNgM.png",
+      "alt": "Horizontal tabs from the existing Design System"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Lo-fi Proposal</strong>:</span> Low-fidelity designs were introduced early to validate the structure, confirm usability, and keep the focus on defining the right user experience."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/cnAW5kqaG7qNPFSc6kdyTF0OUZo.png",
+      "alt": "Low-fidelity proposal of the history sidebar"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Final design</strong>:</span> I conducted a series of design review sessions with product managers, engineers, and other designers to validate decisions."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/rZLA2DsuWcdsqggQ7IDItZAYgCs.png",
+      "alt": "Final design: Priorities screen with the history sidebar"
+    },
+    {
+      "t": "p",
+      "html": "Feature 02"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">What’s New</span>"
+    },
+    {
+      "t": "p",
+      "html": "I designed a “What’s New” announcements feature to help users stay informed about new functionalities, updates, and improvements across the platform. The project included both the user-facing experience and admin-facing tools for managing announcements."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/BJCnDjjw600Y8D5D4ZiEm4xeEt4.png",
+      "alt": "“What’s New” announcement modal"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "2 months"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Team composition:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "UX Designer",
+        "Project Manager",
+        "2x Developers"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>My contribution:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Translated the PRD into actionable UX flows.",
+        "Designed the complete end-to-end experience for two audiences: users and admins.",
+        "Facilitated and led multiple design reviews.",
+        "Ensured usability and consistency by aligning with the existing Design System."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">Impact</span>"
+    },
+    {
+      "t": "p",
+      "html": "After launch, the team received fewer reports about new features: users learned about updates inside the product."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "New features were being developed and shipped continuously, but users weren't noticing them. Without a structured way to communicate product updates in-app, valuable improvements went undiscovered, leading to low feature adoption, repeated support requests, and a growing gap between what the product could do and what users actually used."
+    },
+    {
+      "t": "p",
+      "html": "The challenge was to design a \"What's New\" experience that would surface updates at the right moment, in a way that felt helpful rather than intrusive, turning every release into an opportunity to re-engage users and drive adoption without disrupting their existing workflows."
+    },
+    {
+      "t": "video",
+      "src": "/assets/media/0C29WmZQBYd6VHCBNmQN46cZWSk.mov"
+    },
+    {
+      "t": "video",
+      "src": "/assets/media/7YhYLfMxD7BQm75TBx7Fzv4nSPI.mov"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Understanding the Requirements:</strong> </span>Started by reviewing the PRD to identify the functional needs for both user and admin experiences: how users would be notified of new updates, how announcements should be displayed, and what level of control admins needed to manage content efficiently."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Defining User Flows:</strong> </span>For both user and admin, this helped clarify edge cases (e.g., no announcements, multiple new updates, permission restrictions) early in the process."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Leading Design Reviews</strong>:</span> I conducted a series of design review sessions with product managers, engineers, and other designers to validate decisions."
+    },
+    {
+      "t": "p",
+      "html": "Feature 03"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">Text Field Component</span>"
+    },
+    {
+      "t": "p",
+      "html": "As part of the Design System, I designed and implemented a Text Field component in Figma built for scalability and consistency across multiple products. The component includes over 160 variants, covering different states to ensure full flexibility for designers and developers."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/dI4SkfP1buNayOkfYfDzZmIBf4.png",
+      "alt": "Text Field component in Figma"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "1 month"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Team composition:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "2x UX Designers",
+        "Project Manager",
+        "3x Developers"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>My contribution:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Defined all necessary states (default, hover, focus, error, disabled, success, etc.)",
+        "Componentized over 160 variants.",
+        "Led the Design Review Meetings.",
+        "Tested usability within real designs."
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "As the product scaled across multiple tools, the existing design system's input components were no longer flexible enough to support the growing variety of use cases. Teams were creating solutions independently, leading to visual inconsistencies, duplicated effort, and a fragmented user experience across the product."
+    },
+    {
+      "t": "p",
+      "html": "The challenge was to redesign the Field Input component from the ground up, introducing a structured set of variables that could cover every state, variant, and context, while remaining simple enough for any team to implement consistently at scale."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/d6s1wBcIVsj3BGMvwXOhKmfXM.gif",
+      "alt": "Text Field component in use"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "Defined all necessary states (default, hover, focus, error, disabled, success, etc.)"
+    },
+    {
+      "t": "p",
+      "html": "Accounted for variations such as labels, help text and validation messages."
+    },
+    {
+      "t": "p",
+      "html": "Built using Auto Layout, Variants, and Component Properties for efficient maintenance and reuse."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "+160 variants"
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/NDNmUgS32bDyCzy738dFDEdFXQ.gif",
+      "alt": "Grid of more than 160 Text Field variants"
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/S9DlCS2k541K5yRt7qrKEBnBKE.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/BLI8Vy7SgGQNH213MSB5B3DKIDM.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/5VEY5RNF9fpmzJTshZzn2zj3v5g.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/q4ZkJHVyyVpFj9ndPQ50umelTbE.png",
+          "alt": ""
+        }
+      ]
+    }
+  ]
+}

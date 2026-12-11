@@ -1,0 +1,297 @@
+{
+  "slug": "banking-platform",
+  "title": "Banking Platform | Joaquín Solares Costa",
+  "description": "Customizing a white-label banking app for more than 50 financial institutions, adapting layouts and components to each brand.",
+  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+  "blocks": [
+    {
+      "t": "h",
+      "level": 2,
+      "html": "<span class=\"accent\">Banking Platform</span>"
+    },
+    {
+      "t": "p",
+      "html": "Product Design · Fintech · 50+ clients"
+    },
+    {
+      "t": "p",
+      "html": "Customized a white-label banking app for <strong>over 50 financial institutions</strong> under a mobile-first approach, adapting layouts, components, and design systems to reflect each client’s visual identity."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/QQLbmbaQ1NRTpvAfBTkMCwqnE.png",
+      "alt": "White-label banking app screens customized for a client brand"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Project summary"
+    },
+    {
+      "t": "p",
+      "html": "Apr 2022 — May 2024"
+    },
+    {
+      "t": "p",
+      "html": "<strong>Team composition:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "UX Designer",
+        "Product Manager",
+        "Business Consultant",
+        "Quality Assurance",
+        "2x Developers"
+      ]
+    },
+    {
+      "t": "p",
+      "html": "<strong>My contribution:</strong>"
+    },
+    {
+      "t": "list",
+      "items": [
+        "Led meetings explaining the design process and the action items to take.",
+        "Brought mockup-proposals to discussion with clients.",
+        "Customized UI components and layouts to match each client’s visual identity.",
+        "Worked on improvements of internal applications.",
+        "Ensured design consistency across web, iOS, and Android, from scratch to hatch.",
+        "Provided post-implementation support"
+      ]
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "<span class=\"accent\">Impact</span>"
+    },
+    {
+      "t": "p",
+      "html": "Each client launch took around one month, from kick-off to final design, and the same process scaled to more than 50 financial institutions."
+    },
+    {
+      "t": "img",
+      "src": "/assets/media/w3zeE07hC9NAJmW5AOzyfZMiHLw.png",
+      "alt": "Banking app screens adapted to a second client’s visual identity"
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Challenge"
+    },
+    {
+      "t": "p",
+      "html": "Legacy banking systems are notoriously difficult to modernize. Financial institutions face mounting pressure to deliver seamless digital experiences while maintaining strict brand consistency, regulatory compliance, and compatibility with existing infrastructure. For many of these organizations, especially mid-sized banks and credit unions, building a custom app from scratch is not financially viable."
+    },
+    {
+      "t": "p",
+      "html": "The challenge was to deliver a fully branded, production-ready digital banking experience for each client, without compromising usability or visual quality."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "The Design Process"
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Kick-off meeting:</strong></span> Each project began with a presentation outlining the design process and gathering the client’s branding guidelines, assets, and lineage to ensure an accurate visual direction from the start."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Initial mockups:</strong> </span>Three iPhone design options were created and shared with the client, serving as a foundation for discussion in follow-up meetings and helping identify preferred styles, adjustments, and required refinements. 9 out of 10 clients approved the designs at this step."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Final design</strong>:</span> Once the selected proposal was approved, all design assets were prepared and uploaded to the CMS, enabling the team to begin testing across iOS, Android, and web applications."
+    },
+    {
+      "t": "p",
+      "html": "<span class=\"accent\"><strong>Delivery:</strong> </span>After QA reviews and final design adjustments, the assets were moved to the Production environment, and the fully branded applications were successfully published on the respective app stores."
+    },
+    {
+      "t": "h",
+      "level": 3,
+      "html": "Initial mockups presentation:"
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/ssSfcTQnXnRUVNiIvC3k5pZvJo.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/8ARqdqYCwWh4476EGx92ydDIs.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/0hKaNhayBFjVT461S5VTxJDUrs4.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/w6waer2aH1n2eUOUNRjWyfEvfQ.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/o5j7ljQ8mT2RigMPlOkbkk2niw.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/fhl5zfFUzlLZkXE9dE9mhftHsA.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/pveTdAUUxyvX78lCmr7XX7AXmFw.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/fUmT0Nxnr8C8705PjrrmuLf40Yo.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/xCT3tkCZb2EOgsXQPfiHR3dY6I.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/0xizV19TLhiLWy9zW3cvuaBenY8.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "level": 4,
+      "html": "<strong>App examples:</strong>"
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/WKY7cUobwZYgCP8swfeO0niqosI.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/66vX57qI3IVOcdVB77ACiJ47Y.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/0xWX0O73Iql34m9Io6I4J60Zc.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/gjIOXAvayLPs9V6vzSxnrP6hjQ.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/hKVQ1LN3fjJgkiyaM15ElRwNw.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/8PTVPCeSV4v7jXP1yCRzyCjUFY.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/Vp1U5gt4YSlGu1B6Q65cVWq9mck.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/xFzs0doKD4RV2oJSUnWJsdxvQPY.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/ievKlf7H1Xbjyk4bw4bRDE3G8.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/4hzpBY133rmY2AuShEECne88Ajs.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/jqaE3orgexmS77x4FZLkpsvp0.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "level": 4,
+      "html": "<strong>Web examples:</strong>"
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/GKpgvJmJLAcnIcdwj5X0wWG7k7I.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/MiSYof2ZxYUijRx7R03o9hZM.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/oTbHRacPp1NFbpU4DwSqldjwoZA.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/E0EiXIcLR8m0nhrUJXbMPbzB7Co.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "level": 4,
+      "html": "<strong>Stores examples:</strong>"
+    },
+    {
+      "t": "carousel",
+      "images": [
+        {
+          "t": "img",
+          "src": "/assets/media/EUSQByi5Ly3t6WxfM27xG4T9fQ.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/yFpEioCm9C5PSti5UN8CMNCPqgw.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/Wut3dqkN0WFm22X6x6hCxTTfMDk.png",
+          "alt": ""
+        },
+        {
+          "t": "img",
+          "src": "/assets/media/KqmwJ1ccSIQkRYNXsdLUdlyuLUk.png",
+          "alt": ""
+        }
+      ]
+    }
+  ]
+}
