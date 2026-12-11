@@ -1,0 +1,54 @@
+.jarvis-demo { position: relative; aspect-ratio: 860 / 520; min-height: 300px; border-radius: 16px; overflow: hidden; --s: .85; }
+.jd { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 0%, #1B2330 0%, #0B0E13 70%); font-family: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, sans-serif; color: #f4f5f7; user-select: none; -webkit-user-select: none; letter-spacing: 0; }
+.jd-glow { position: absolute; inset: 0; background: radial-gradient(40% 50% at 18% 85%, #8BE9FF14, transparent 70%), radial-gradient(35% 45% at 85% 70%, #6EA8FE14, transparent 70%); }
+.jd-icons { position: absolute; left: calc(18px * var(--s)); top: calc(18px * var(--s)); display: flex; flex-direction: column; gap: calc(16px * var(--s)); }
+.jd-icons div { display: flex; flex-direction: column; align-items: center; gap: calc(5px * var(--s)); }
+.jd-icons i { width: calc(30px * var(--s)); height: calc(30px * var(--s)); border-radius: calc(8px * var(--s)); box-shadow: 0 2px 6px rgba(0,0,0,.35); }
+.jd-icons b { width: calc(34px * var(--s)); height: calc(4px * var(--s)); border-radius: 4px; background: rgba(255,255,255,.28); }
+.jd-top { position: absolute; top: 0; left: 50%; transform: translateX(-50%) scale(var(--s)); transform-origin: 50% 0; z-index: 2; }
+.jd-notch { width: 165px; background: #000; border-radius: 0 0 20px 20px; overflow: hidden; box-shadow: 0 8px 28px rgba(0,0,0,.35); transition: width .3s cubic-bezier(.3,.9,.3,1), border-radius .3s cubic-bezier(.3,.9,.3,1); outline: none; }
+.jd-notch.open { border-radius: 0 0 26px 26px; }
+.jd-notch:focus-visible { box-shadow: 0 0 0 2px #8BE9FF; }
+.jd-bar { height: 40px; display: flex; align-items: center; justify-content: center; padding: 0 20px; position: relative; transition: height .3s cubic-bezier(.3,.9,.3,1); cursor: pointer; }
+.jd-notch.open .jd-bar { height: 52px; }
+.jd-eyes { display: flex; flex: none; transition: transform .14s ease-out, scale .3s; }
+.jd-notch.open .jd-eyes { scale: 1.25; }
+.jd-anim { display: flex; gap: 13px; }
+.jd-anim i { display: block; width: 12px; height: 19px; border-radius: 6px; background: #8BE9FF; transition: height .18s, width .18s, border-radius .18s, background .2s, transform .09s, rotate .18s; }
+.jd-legend { max-width: 0; opacity: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 13px; transition: max-width .3s cubic-bezier(.3,.9,.3,1), opacity .2s; }
+.jd-legend.on { opacity: 1; }
+.jd-gear { display: none; position: absolute; right: 8px; top: 50%; margin-top: -16px; width: 32px; height: 32px; place-items: center; color: #9ba1ac; }
+.jd-notch.open .jd-gear { display: grid; }
+.jd-drawer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s cubic-bezier(.3,.9,.3,1); }
+.jd-notch.open .jd-drawer { grid-template-rows: 1fr; }
+.jd-inner { overflow: hidden; min-height: 0; opacity: 0; transition: opacity .18s; }
+.jd-notch.open .jd-inner { opacity: 1; transition-delay: .08s; }
+.jd-panel { width: 360px; padding: 4px 12px 12px; display: flex; flex-direction: column; gap: 8px; }
+.jd-row { display: flex; gap: 8px; align-items: center; }
+.jd-input { flex: 1; height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.07); display: flex; align-items: center; font-size: 14px; color: #9ba1ac; }
+.jd-mic { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #8BE9FF; border: 0; display: grid; place-items: center; cursor: pointer; }
+.jd-small { font-size: 12px; color: #9ba1ac; margin-bottom: -4px; }
+.jd-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.jd-tile { background: rgba(255,255,255,.07); border-radius: 14px; border: 0; color: #f4f5f7; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 12px; font: 12.5px inherit; font-family: inherit; cursor: pointer; transition: background .15s, scale .12s; }
+.jd-tile:hover { background: rgba(255,255,255,.13); }
+.jd-tile:active { scale: .97; }
+.jd-player { background: rgba(255,255,255,.07); border-radius: 14px; display: flex; align-items: center; gap: 10px; padding: 8px; }
+.jd-art { width: 40px; height: 40px; border-radius: 10px; background: rgba(255,255,255,.13); flex: none; }
+.jd-art.on { background: linear-gradient(135deg, #8BE9FF, #6EA8FE); }
+.jd-song { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: 12.5px; }
+.jd-song b { font-weight: 600; color: #f4f5f7; }
+.jd-song small { color: #9ba1ac; font-size: 11px; }
+.jd-play { width: 32px; height: 32px; border-radius: 50%; border: 0; background: transparent; color: #8BE9FF; display: grid; place-items: center; cursor: pointer; }
+.jd-modes { display: flex; gap: 2px; background: rgba(255,255,255,.07); border-radius: 999px; padding: 3px; }
+.jd-modes button { flex: 1; height: 30px; border-radius: 999px; border: 0; font-size: 12px; font-family: inherit; cursor: pointer; background: transparent; color: #9ba1ac; }
+.jd-modes button.on { background: color-mix(in srgb, #8BE9FF 22%, rgba(255,255,255,.13)); color: #f4f5f7; font-weight: 600; box-shadow: inset 0 0 0 1px #8BE9FF73; }
+.jd-hint { position: absolute; left: 50%; top: calc(64px * var(--s)); transform: translateX(-50%); font-size: calc(11px * var(--s)); color: rgba(255,255,255,.45); white-space: nowrap; letter-spacing: .01em; pointer-events: none; }
+.jd-taskbar { position: absolute; left: 0; right: 0; bottom: 0; height: calc(40px * var(--s)); background: rgba(20,24,31,.72); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-top: 1px solid rgba(255,255,255,.06); display: flex; align-items: center; justify-content: center; }
+.jd-apps { display: flex; gap: calc(8px * var(--s)); }
+.jd-apps i { width: calc(22px * var(--s)); height: calc(22px * var(--s)); border-radius: calc(6px * var(--s)); box-sizing: border-box; }
+.jd-time { position: absolute; right: calc(14px * var(--s)); font-size: calc(10.5px * var(--s)); color: rgba(255,255,255,.8); font-variant-numeric: tabular-nums; }
+@keyframes jdThink { 0%,100% { transform: translate(-5px,-3px) } 50% { transform: translate(5px,-3px) } }
+@keyframes jdJump { 40% { transform: translateY(-4px) } }
+@keyframes jdNod { 0%,100% { transform: scaleY(1) } 22% { transform: scaleY(.22) } 44% { transform: scaleY(1) } 66% { transform: scaleY(.22) } 88% { transform: scaleY(1) } }
+@keyframes jdBreath { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(1.12) } }
+@keyframes jdPulse { 0%,100% { box-shadow: 0 0 0 0 #8BE9FF88 } 50% { box-shadow: 0 0 0 6px transparent } }

@@ -1,0 +1,27 @@
+name: Import from Framer
+
+# Runs once when the importer is pushed (or changed), and can be run by hand.
+on:
+  push:
+    paths: ["tools/import.mjs", "tools/extract.mjs", ".github/workflows/import.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/import.mjs
+      - name: Commit imported content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add content assets
+          git diff --cached --quiet || git commit -m "Import content and media from Framer"
+          git push
