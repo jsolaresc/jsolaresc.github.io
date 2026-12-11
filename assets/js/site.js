@@ -38,7 +38,7 @@
     const layout = () => {
       const w = track.clientWidth;
       const maxRatio = Math.max(...ratios);
-      const h = Math.min(+car.dataset.max || 460, w / maxRatio);
+      const h = maxRatio >= 1.2 ? w / maxRatio : Math.min(+car.dataset.max || 400, w / maxRatio);
       car.style.setProperty("--h", Math.round(h) + "px");
       const single = ratios.every((r) => r * h >= w * 0.9);
       car.classList.toggle("single", single);

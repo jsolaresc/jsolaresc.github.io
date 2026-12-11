@@ -25,7 +25,8 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-t
 body { margin: 0; background: #fff; color: var(--text); font: 400 15px/1.45 var(--body); letter-spacing: -0.01em; font-feature-settings: "cv01", "cv05", "cv09", "cv11", "ss03"; -webkit-font-smoothing: antialiased; }
 img, video { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
-h1, h2, h3, h4, p { margin: 0; }
+h1, h2, h3, h4, p, figure { margin: 0; }
+[hidden] { display: none !important; }
 h1, h2, h3, h4 { font-family: var(--display); line-height: 1.4; letter-spacing: 0; }
 strong { color: var(--ink); font-weight: 600; }
 .accent, .accent strong { color: var(--accent); }
@@ -212,4 +213,15 @@ main { padding-top: 112px; }
   html { scroll-behavior: auto; }
   .card .pic img, .site-header { transition: none; }
   .carousel .track { scroll-behavior: auto; }
+}
+
+.case-intro a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.case-intro a:hover { text-decoration: underline; }
+.case-intro + .case-body { margin-top: 32px; }
+.media.tall { width: min(100%, 520px); margin-inline: auto; }
+.grid { align-items: start; }
+@media (max-width: 767px) {
+  .skills li { font: 400 15px/1.5 var(--body); color: var(--muted); }
+  .skills li + li::before { content: none; }
+  .skills li:not(:last-child)::after { content: ","; margin-right: 5px; }
 }

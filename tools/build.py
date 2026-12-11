@@ -39,20 +39,16 @@ def media(src):
     source = ROOT / "assets/media" / name
     out_dir = ROOT / "assets/img"
     out_dir.mkdir(parents=True, exist_ok=True)
-    if ext in ("mp4", "mov", "webm"):
+    if ext in ("mp4", "mov", "webm", "gif"):
         out = out_dir / f"{stem}.mp4"
         if not out.exists() and source.exists():
             subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(source), "-vf", "scale='min(1600,iw)':-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "26", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-an", str(out)], check=True)
         return f"/assets/img/{out.name}", None, None, "video"
-    if ext in ("svg", "gif"):
+    if ext == "svg":
         out = out_dir / name
         if not out.exists() and source.exists():
             shutil.copy(source, out)
-        w = h = None
-        if ext == "gif" and out.exists():
-            with Image.open(out) as im:
-                w, h = im.size
-        return f"/assets/img/{out.name}", w, h, "img"
+        return f"/assets/img/{out.name}", None, None, "img"
     out = out_dir / f"{stem}.webp"
     if not out.exists() and source.exists():
         with Image.open(source) as im:
@@ -318,12 +314,16 @@ def build_case(c, home):
                 i += 1
                 run.append(blocks[i])
             if len(run) == 1:
-                out.append(f'<figure class="media">{img_tag(b["src"], b.get("alt", ""))}</figure>')
+                _, w, h, _k = media(b["src"])
+                tall = " tall" if w and h and h > w * 1.25 else ""
+                out.append(f'<figure class="media{tall}">{img_tag(b["src"], b.get("alt", ""))}</figure>')
             else:
                 cls = "cols-3" if len(run) == 3 else "cols-2"
                 out.append(f'<div class="grid {cls}">{"".join(f"<figure class=\"media\">{img_tag(x["src"], x.get("alt", ""))}</figure>" for x in run)}</div>')
         elif t == "carousel":
-            if b["images"]:
+            srcs = {x["src"] for x in b["images"]}
+            prev_srcs = {x["src"] for x in blocks[i - 1]["images"]} if i and blocks[i - 1]["t"] == "carousel" else set()
+            if b["images"] and not srcs <= prev_srcs:
                 out.append(carousel(b["images"]))
         elif t == "iframe":
             src = b.get("src") or ""
