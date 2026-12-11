@@ -187,7 +187,11 @@
           "short": "2017 - 2024",
           "start": "2017-07",
           "end": "2024-06",
-          "desc": []
+          "desc": [
+            "Assisted in teaching Campaign Planning I to third-year Graphic Design students.",
+            "Supported students in developing campaign strategies, branding and creative concepts through project reviews and feedback.",
+            "Helped prepare classes, course materials and evaluations alongside the head professor."
+          ]
         }
       ]
     },
@@ -211,16 +215,16 @@
   ],
   "education": [
     {
-      "org": "Universidad de Palermo",
+      "org": "Codo a Codo",
       "roles": [
         {
-          "title": "Graphic Design",
-          "dates": "2015 — 2019",
-          "short": "2015 - 2019",
-          "start": "2015-03",
-          "end": "2019-12",
+          "title": "Basic Programming with Python",
+          "dates": "2026",
+          "short": "2026",
+          "start": "2026-01",
+          "end": "2026-12",
           "desc": [
-            "Graphic Designer degree (R.M. 2357/90)."
+            "Introductory course on programming fundamentals with Python."
           ]
         }
       ]
@@ -236,6 +240,21 @@
           "end": "2024-11",
           "desc": [
             "UX/UI Designer certification from Codo a Codo 4.0, a 208-hour program by the Buenos Aires City Government."
+          ]
+        }
+      ]
+    },
+    {
+      "org": "Universidad de Palermo",
+      "roles": [
+        {
+          "title": "Graphic Design",
+          "dates": "2015 — 2019",
+          "short": "2015 - 2019",
+          "start": "2015-03",
+          "end": "2019-12",
+          "desc": [
+            "Graphic Designer degree (R.M. 2357/90)."
           ]
         }
       ]
