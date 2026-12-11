@@ -1,12 +1,87 @@
-// Header, project filter tabs, carousels and before/after sliders. No dependencies.
+// Header, motion, project filter tabs, carousels and before/after sliders. No dependencies.
 (() => {
-  // Header slides in after the first screenful
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fine = matchMedia("(pointer: fine)").matches;
+
+  // Header slides in after the first screenful; reading progress on case studies
   const header = document.querySelector(".site-header");
-  if (header) {
-    const onScroll = () => header.classList.toggle("show", window.scrollY > 240);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
+  const progress = document.querySelector(".progress");
+  const onScroll = () => {
+    header && header.classList.toggle("show", scrollY > 240);
+    if (progress) {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progress.style.setProperty("--p", max > 0 ? (scrollY / max).toFixed(4) : 0);
+    }
+  };
+  onScroll();
+  addEventListener("scroll", onScroll, { passive: true });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(
+    (entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }),
+    { rootMargin: "0px 0px -8% 0px" }
+  );
+  const watch = (root = document) => root.querySelectorAll("[data-reveal]:not(.in)").forEach((el) => io.observe(el));
+  watch();
+
+  // Case study: split the title into letters, reveal blocks, parallax on big images
+  const caseTitle = document.querySelector(".case-head h1");
+  if (caseTitle && !reduced) {
+    const text = caseTitle.textContent;
+    caseTitle.setAttribute("aria-label", text);
+    caseTitle.innerHTML = '<span aria-hidden="true">' + [...text].map((c, i) => (c === " " ? " " : `<span class="ch" style="--i:${i}">${c}</span>`)).join("") + "</span>";
   }
+  document.querySelectorAll(".case-intro > *, .case-body > *").forEach((el) => { el.setAttribute("data-reveal", ""); });
+  watch();
+  if (!reduced) {
+    const para = [...document.querySelectorAll(".case-body > figure.media:not(.tall)")];
+    para.forEach((m) => m.classList.add("parallax"));
+    const tick = () => {
+      for (const m of para) {
+        const r = m.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > innerHeight) continue;
+        const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; // -1..1
+        m.style.setProperty("--py", (k * -3).toFixed(2) + "%");
+      }
+    };
+    if (para.length) { tick(); addEventListener("scroll", () => requestAnimationFrame(tick), { passive: true }); }
+  }
+
+  // Intro: tilt the portrait and pull the blob toward the pointer
+  const tilt = document.querySelector("[data-tilt]");
+  const blob = document.querySelector(".blob");
+  if (tilt && fine && !reduced) {
+    tilt.addEventListener("pointermove", (e) => {
+      const r = tilt.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      tilt.style.setProperty("--ry", (x * 16).toFixed(2) + "deg");
+      tilt.style.setProperty("--rx", (-y * 16).toFixed(2) + "deg");
+    });
+    tilt.addEventListener("pointerleave", () => { tilt.style.setProperty("--rx", "0deg"); tilt.style.setProperty("--ry", "0deg"); });
+  }
+  if (blob && fine && !reduced) {
+    const intro = blob.parentElement;
+    intro.addEventListener("pointermove", (e) => {
+      const r = intro.getBoundingClientRect();
+      blob.style.setProperty("--bx", (e.clientX - r.left - 140) * 0.35 + "px");
+      blob.style.setProperty("--by", (e.clientY - r.top - 100) * 0.35 + "px");
+    });
+  }
+
+  // Skills: the fill grows from where the pointer enters
+  document.querySelectorAll(".skill").forEach((s) => {
+    s.addEventListener("pointerenter", (e) => {
+      const r = s.getBoundingClientRect();
+      s.style.setProperty("--mx", ((e.clientX - r.left) / r.width) * 100 + "%");
+      s.style.setProperty("--my", ((e.clientY - r.top) / r.height) * 100 + "%");
+    });
+    s.addEventListener("pointerleave", (e) => {
+      const r = s.getBoundingClientRect();
+      s.style.setProperty("--mx", ((e.clientX - r.left) / r.width) * 100 + "%");
+      s.style.setProperty("--my", ((e.clientY - r.top) / r.height) * 100 + "%");
+    });
+  });
 
   // Project tabs: the two featured projects of each tab show larger
   const box = document.querySelector("[data-cards]");
@@ -14,17 +89,38 @@
     const cards = [...box.querySelectorAll(".card")];
     const top = box.querySelector(".top");
     const rest = box.querySelector(".rest");
+    const tabs = [...document.querySelectorAll(".tab")];
+    const ink = document.querySelector(".tab-ink");
     const flags = { all: "featured", product: "featuredProduct", graphic: "featuredGraphic" };
+    const moveInk = (t) => {
+      if (!ink || !t) return;
+      ink.style.setProperty("--x", t.offsetLeft + "px");
+      ink.style.setProperty("--w", t.offsetWidth + "px");
+    };
     const show = (key) => {
       const list = cards.filter((c) => key === "all" || c.dataset[key] === "true");
       const big = list.filter((c) => c.dataset[flags[key]] === "true").slice(0, 2);
-      for (const c of cards) c.hidden = !list.includes(c);
-      top.replaceChildren(...big);
-      rest.replaceChildren(...list.filter((c) => !big.includes(c)), ...cards.filter((c) => !list.includes(c)));
-      for (const c of cards) c.classList.toggle("big", big.includes(c));
-      document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", String(t.dataset.tab === key)));
+      const apply = () => {
+        for (const c of cards) c.hidden = !list.includes(c);
+        top.replaceChildren(...big);
+        rest.replaceChildren(...list.filter((c) => !big.includes(c)), ...cards.filter((c) => !list.includes(c)));
+        cards.forEach((c, i) => {
+          c.classList.toggle("big", big.includes(c));
+          c.classList.remove("in");
+          c.style.setProperty("--d", list.indexOf(c) * 45 + "ms");
+        });
+        requestAnimationFrame(() => requestAnimationFrame(() => list.forEach((c) => c.classList.add("in"))));
+      };
+      if (reduced || !document.startViewTransition) apply();
+      else document.startViewTransition(apply);
+      tabs.forEach((t) => t.setAttribute("aria-pressed", String(t.dataset.tab === key)));
+      moveInk(tabs.find((t) => t.dataset.tab === key));
     };
-    document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => show(t.dataset.tab)));
+    tabs.forEach((t) => t.addEventListener("click", () => show(t.dataset.tab)));
+    const sync = () => moveInk(tabs.find((t) => t.getAttribute("aria-pressed") === "true"));
+    sync();
+    document.fonts && document.fonts.ready.then(sync);
+    addEventListener("resize", sync);
   }
 
   // Carousels: slides keep their aspect; the widest image fills the row

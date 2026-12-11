@@ -7,42 +7,278 @@
   "portraitAlt": "Your next designer, Joaquín",
   "logo": "/assets/media/mbT4uw90Y24dqwqmCOn0sznh50.svg",
   "links": [
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/jsolaresc/" },
-    { "label": "Resume", "href": "https://drive.google.com/file/d/14H2BFhM2ZBiDhmSybKOGnKCtviK_xQRc/view" },
-    { "label": "Email", "href": "mailto:jsolaresc@hotmail.com" }
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/jsolaresc/"
+    },
+    {
+      "label": "Resume",
+      "href": "https://drive.google.com/file/d/14H2BFhM2ZBiDhmSybKOGnKCtviK_xQRc/view"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:jsolaresc@hotmail.com"
+    }
   ],
-  "tabs": { "all": "All", "product": "Product Design", "graphic": "Graphic Design" },
+  "tabs": {
+    "all": "All",
+    "product": "Product Design",
+    "graphic": "Graphic Design"
+  },
   "cards": [
-    { "slug": "banking-platform", "title": "Banking Platform", "subtitle": "Fintech · White-label", "image": "bJuXsGu8ru2AevPbgBxYWa8is.png", "alt": "", "product": true, "graphic": false, "featured": true, "featuredProduct": true, "featuredGraphic": false },
-    { "slug": "jarvis", "title": "Personal AI Assistant", "subtitle": "End-to-end Product Design · AI", "image": "r4r9PHWrSWmBBxAZdbGrNlESoWU.png", "alt": "Jarvis notch panel open on a Windows desktop", "product": true, "graphic": false, "featured": true, "featuredProduct": false, "featuredGraphic": false },
-    { "slug": "artume", "title": "Pet Care Mobile App", "subtitle": "End-to-end Product Design", "image": "oVsIVVKSFz4nK73OBViRzS7wE.png", "alt": "Artume login screen on a phone", "product": true, "graphic": true, "featured": false, "featuredProduct": true, "featuredGraphic": false },
-    { "slug": "up", "title": "From Spreadsheet to App", "subtitle": "Internal Tool", "image": "vgOV1ZAk8QUySYyIVmmgL0QTBk.png", "alt": "", "product": true, "graphic": false, "featured": false, "featuredProduct": false, "featuredGraphic": false },
-    { "slug": "workflow-app-features", "title": "Workflow App Features", "subtitle": "Navigation · What’s New · Design System", "image": "DpjB6sM5heiQmquIcS4Eou3oUWU.png", "alt": "Text Field component from the app’s Design System", "product": true, "graphic": false, "featured": false, "featuredProduct": false, "featuredGraphic": false },
-    { "slug": "yeti", "title": "Yeti Product Page", "subtitle": "E-commerce UI · Social Media", "image": "NMfPYWGlRxmxzRn3QNITrVibJU.png", "alt": "YETI product page on a laptop", "product": true, "graphic": true, "featured": false, "featuredProduct": false, "featuredGraphic": false },
-    { "slug": "cui-cronos", "title": "CUI Cronos", "subtitle": "Brand Identity", "image": "K65RxJEyi12bhSUB7NSSjHeIAWE.png", "alt": "", "product": false, "graphic": true, "featured": false, "featuredProduct": false, "featuredGraphic": true },
-    { "slug": "lineartec", "title": "Lineartec", "subtitle": "Trade Show · Print", "image": "TDprvMkGUwbo91v0e1VbyKeY8iY.jpg", "alt": "Lineartec stand with the HIWIN, Lineartec and THK banners", "product": false, "graphic": true, "featured": false, "featuredProduct": false, "featuredGraphic": false },
-    { "slug": "goicoechea", "title": "Goicoechea", "subtitle": "Social Media · Content", "image": "V0K8RoJKTGAWv9WbhAoshAl34.jpg", "alt": "Goicoechea Instagram posts laid out diagonally", "product": false, "graphic": true, "featured": false, "featuredProduct": false, "featuredGraphic": true },
-    { "slug": "tatuajes-neuron", "title": "Tatuajes Neurón", "subtitle": "Branding · Web", "image": "MvHHukNDxsSiIR35dAxn1NvZJZg.jpg", "alt": "Tatuajes Neurón wordmark", "product": false, "graphic": true, "featured": false, "featuredProduct": false, "featuredGraphic": false }
+    {
+      "slug": "banking-platform",
+      "title": "Banking Platform",
+      "subtitle": "Fintech · White-label",
+      "image": "bJuXsGu8ru2AevPbgBxYWa8is.png",
+      "alt": "",
+      "product": true,
+      "graphic": false,
+      "featured": true,
+      "featuredProduct": true,
+      "featuredGraphic": false
+    },
+    {
+      "slug": "jarvis",
+      "title": "Personal AI Assistant",
+      "subtitle": "End-to-end Product Design · AI",
+      "image": "r4r9PHWrSWmBBxAZdbGrNlESoWU.png",
+      "alt": "Jarvis notch panel open on a Windows desktop",
+      "product": true,
+      "graphic": false,
+      "featured": true,
+      "featuredProduct": false,
+      "featuredGraphic": false
+    },
+    {
+      "slug": "artume",
+      "title": "Pet Care Mobile App",
+      "subtitle": "End-to-end Product Design",
+      "image": "oVsIVVKSFz4nK73OBViRzS7wE.png",
+      "alt": "Artume login screen on a phone",
+      "product": true,
+      "graphic": true,
+      "featured": false,
+      "featuredProduct": true,
+      "featuredGraphic": false
+    },
+    {
+      "slug": "up",
+      "title": "From Spreadsheet to App",
+      "subtitle": "Internal Tool",
+      "image": "vgOV1ZAk8QUySYyIVmmgL0QTBk.png",
+      "alt": "",
+      "product": true,
+      "graphic": false,
+      "featured": false,
+      "featuredProduct": false,
+      "featuredGraphic": false
+    },
+    {
+      "slug": "workflow-app-features",
+      "title": "Workflow App Features",
+      "subtitle": "Navigation · What’s New · Design System",
+      "image": "DpjB6sM5heiQmquIcS4Eou3oUWU.png",
+      "alt": "Text Field component from the app’s Design System",
+      "product": true,
+      "graphic": false,
+      "featured": false,
+      "featuredProduct": false,
+      "featuredGraphic": false
+    },
+    {
+      "slug": "yeti",
+      "title": "Yeti Product Page",
+      "subtitle": "E-commerce UI · Social Media",
+      "image": "NMfPYWGlRxmxzRn3QNITrVibJU.png",
+      "alt": "YETI product page on a laptop",
+      "product": true,
+      "graphic": true,
+      "featured": false,
+      "featuredProduct": false,
+      "featuredGraphic": false
+    },
+    {
+      "slug": "cui-cronos",
+      "title": "CUI Cronos",
+      "subtitle": "Brand Identity",
+      "image": "K65RxJEyi12bhSUB7NSSjHeIAWE.png",
+      "alt": "",
+      "product": false,
+      "graphic": true,
+      "featured": false,
+      "featuredProduct": false,
+      "featuredGraphic": true
+    },
+    {
+      "slug": "lineartec",
+      "title": "Lineartec",
+      "subtitle": "Trade Show · Print",
+      "image": "TDprvMkGUwbo91v0e1VbyKeY8iY.jpg",
+      "alt": "Lineartec stand with the HIWIN, Lineartec and THK banners",
+      "product": false,
+      "graphic": true,
+      "featured": false,
+      "featuredProduct": false,
+      "featuredGraphic": false
+    },
+    {
+      "slug": "goicoechea",
+      "title": "Goicoechea",
+      "subtitle": "Social Media · Content",
+      "image": "V0K8RoJKTGAWv9WbhAoshAl34.jpg",
+      "alt": "Goicoechea Instagram posts laid out diagonally",
+      "product": false,
+      "graphic": true,
+      "featured": false,
+      "featuredProduct": false,
+      "featuredGraphic": true
+    },
+    {
+      "slug": "tatuajes-neuron",
+      "title": "Tatuajes Neurón",
+      "subtitle": "Branding · Web",
+      "image": "MvHHukNDxsSiIR35dAxn1NvZJZg.jpg",
+      "alt": "Tatuajes Neurón wordmark",
+      "product": false,
+      "graphic": true,
+      "featured": false,
+      "featuredProduct": false,
+      "featuredGraphic": false
+    }
   ],
   "experience": [
-    { "org": "Hitachi Digital (GlobalLogic)", "roles": [{ "title": "UX/UI Designer", "dates": "Apr 2022 — now", "short": "2025 - now" }] },
-    { "org": "Universidad de Palermo", "roles": [
-      { "title": "Professor", "dates": "Mar 2025 — Dec 2026", "short": "2025 - 2026" },
-      { "title": "Assistant Professor", "dates": "Jul 2017 — Jun 2024", "short": "2017 - 2024" }
-    ] },
-    { "org": "Solares Consultores", "roles": [{ "title": "Graphic Designer", "dates": "Jan 2015 — Mar 2022", "short": "2015 - 2022" }] }
+    {
+      "org": "Hitachi Digital (GlobalLogic)",
+      "roles": [
+        {
+          "title": "UX/UI Designer",
+          "dates": "Apr 2022 — now",
+          "short": "2025 - now",
+          "start": "2022-04",
+          "end": "now"
+        }
+      ]
+    },
+    {
+      "org": "Universidad de Palermo",
+      "roles": [
+        {
+          "title": "Professor",
+          "dates": "Mar 2025 — Dec 2026",
+          "short": "2025 - 2026",
+          "start": "2025-03",
+          "end": "2026-12"
+        },
+        {
+          "title": "Assistant Professor",
+          "dates": "Jul 2017 — Jun 2024",
+          "short": "2017 - 2024",
+          "start": "2017-07",
+          "end": "2024-06"
+        }
+      ]
+    },
+    {
+      "org": "Solares Consultores",
+      "roles": [
+        {
+          "title": "Graphic Designer",
+          "dates": "Jan 2015 — Mar 2022",
+          "short": "2015 - 2022",
+          "start": "2015-01",
+          "end": "2022-03"
+        }
+      ]
+    }
   ],
   "education": [
-    { "org": "Universidad de Palermo", "roles": [{ "title": "Graphic Design", "dates": "2015 — 2019", "short": "2015 - 2019" }] },
-    { "org": "Buenos Aires Aprende", "roles": [{ "title": "UX/UI Design", "dates": "2024", "short": "2024" }] }
+    {
+      "org": "Universidad de Palermo",
+      "roles": [
+        {
+          "title": "Graphic Design",
+          "dates": "2015 — 2019",
+          "short": "2015 - 2019",
+          "start": "2015-03",
+          "end": "2019-12"
+        }
+      ]
+    },
+    {
+      "org": "Buenos Aires Aprende",
+      "roles": [
+        {
+          "title": "UX/UI Design",
+          "dates": "2024",
+          "short": "2024",
+          "start": "2024-03",
+          "end": "2024-11"
+        }
+      ]
+    }
   ],
   "skills": [
-    { "title": "UX / UI Skills", "items": ["Wireframing", "Prototyping", "User Research", "Responsive Design", "Design Systems", "Accessibility"] },
-    { "title": "Content Skills", "items": ["UX Writing", "Content Strategy", "Social Media Content"] },
-    { "title": "Visual Skills", "items": ["Branding", "Visual Communication", "Print Design", "Social Media Design"] },
-    { "title": "Technical Skills", "items": ["Figma", "Adobe Creative Suite", "HTML / CSS", "UI Animation", "Framer"] },
-    { "title": "AI Skills", "items": ["AI-Assisted Design", "Claude", "Google Gemini", "Prompting", "AI Prototyping"] },
-    { "title": "Soft Skills", "items": ["Design Thinking", "Problem Solving", "Teamwork", "Time Management"] }
+    {
+      "title": "UX / UI Skills",
+      "items": [
+        "Wireframing",
+        "Prototyping",
+        "User Research",
+        "Responsive Design",
+        "Design Systems",
+        "Accessibility"
+      ]
+    },
+    {
+      "title": "Content Skills",
+      "items": [
+        "UX Writing",
+        "Content Strategy",
+        "Social Media Content"
+      ]
+    },
+    {
+      "title": "Visual Skills",
+      "items": [
+        "Branding",
+        "Visual Communication",
+        "Print Design",
+        "Social Media Design"
+      ]
+    },
+    {
+      "title": "Technical Skills",
+      "items": [
+        "Figma",
+        "Adobe Creative Suite",
+        "HTML / CSS",
+        "UI Animation",
+        "Framer"
+      ]
+    },
+    {
+      "title": "AI Skills",
+      "items": [
+        "AI-Assisted Design",
+        "Claude",
+        "Google Gemini",
+        "Prompting",
+        "AI Prototyping"
+      ]
+    },
+    {
+      "title": "Soft Skills",
+      "items": [
+        "Design Thinking",
+        "Problem Solving",
+        "Teamwork",
+        "Time Management"
+      ]
+    }
   ],
-  "quote": { "text": "“A user interface is like a joke. If you have to explain it, it's not that good.”", "author": "Martin LeBlanc" }
+  "quote": {
+    "text": "“A user interface is like a joke. If you have to explain it, it's not that good.”",
+    "author": "Martin LeBlanc"
+  }
 }

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joaquín Solares Costa | UX/UI Designer</title>
 <meta name="description" content="UX/UI Designer with a background in Graphic Design, crafting intuitive and visually engaging digital experiences through creativity and precision.">
@@ -12,7 +13,9 @@
 <meta property="og:url" content="https://jsolaresc.github.io/">
 <meta property="og:image" content="https://jsolaresc.github.io/assets/img/N2QZxFuL4VT6iDEkx553cnkBE3I.webp">
 <meta name="twitter:card" content="summary_large_image">
-
+<link rel="icon" type="image/png" href="/assets/favicon-black.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="/assets/favicon-white.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/assets/favicon-black.png">
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
@@ -30,62 +33,90 @@
 
 <div class="wrap">
   <section class="intro" aria-label="About">
-    <div class="portrait"><img src="/assets/img/o8xVQJioD0MBi8ujQbyyTXihc.webp" alt="Your next designer, Joaquín" width="1108" height="1108"></div>
+    <div class="blob" aria-hidden="true"></div>
+    <div class="portrait-wrap" data-tilt>
+      <svg class="orbit" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="orbit-path" d="M150,150 m-138,0 a138,138 0 1,1 276,0 a138,138 0 1,1 -276,0"/></defs><text><textPath href="#orbit-path" textLength="862" lengthAdjust="spacing">PRODUCT · CONTENT · VISUAL · DESIGNER · PRODUCT · CONTENT · VISUAL · DESIGNER · </textPath></text></svg>
+      <div class="portrait"><img src="/assets/img/o8xVQJioD0MBi8ujQbyyTXihc.webp" alt="Your next designer, Joaquín" width="1108" height="1108"></div>
+    </div>
     <div class="intro-text">
-      <p class="role">Product Designer</p>
-      <h1>Joaquín Solares Costa</h1>
-      <p class="bio">Product Designer with 10+ years in design, including 4+ in UX/UI for fintech and enterprise products for U.S.-based clients. A background in graphic design and branding keeps my work clear, consistent and visually polished.</p>
-      <p class="open">Open to Product, Content and Visual Design roles · Buenos Aires / Remote</p>
-      <p class="more">More about me</p>
-      <div class="pills"><a class="pill" href="https://www.linkedin.com/in/jsolaresc/" target="_blank" rel="noopener">LinkedIn</a><a class="pill" href="https://drive.google.com/file/d/14H2BFhM2ZBiDhmSybKOGnKCtviK_xQRc/view" target="_blank" rel="noopener">Resume</a><a class="pill" href="mailto:jsolaresc@hotmail.com">Email</a></div>
+      <p class="role"><span class="cycle" aria-hidden="true"><span>Product</span><span>Content</span><span>Visual</span><span>Product</span></span><span class="sr-only">Product</span> Designer</p>
+      <h1 aria-label="Joaquín Solares Costa"><span aria-hidden="true"><span class="word"><span class="ch" style="--i:0">J</span><span class="ch" style="--i:1">o</span><span class="ch" style="--i:2">a</span><span class="ch" style="--i:3">q</span><span class="ch" style="--i:4">u</span><span class="ch" style="--i:5">í</span><span class="ch" style="--i:6">n</span></span> <span class="word"><span class="ch" style="--i:7">S</span><span class="ch" style="--i:8">o</span><span class="ch" style="--i:9">l</span><span class="ch" style="--i:10">a</span><span class="ch" style="--i:11">r</span><span class="ch" style="--i:12">e</span><span class="ch" style="--i:13">s</span></span> <span class="word"><span class="ch" style="--i:15">C</span><span class="ch" style="--i:16">o</span><span class="ch" style="--i:17">s</span><span class="ch" style="--i:18">t</span><span class="ch" style="--i:19">a</span></span></span></h1>
+      <p class="bio" data-reveal>Product Designer with 10+ years in design, including 4+ in UX/UI for fintech and enterprise products for U.S.-based clients. A background in graphic design and branding keeps my work clear, consistent and visually polished.</p>
+      <p class="open" data-reveal><span class="dot" aria-hidden="true"></span>Open to Product, Content and Visual Design roles · Buenos Aires / Remote</p>
+      <p class="more" data-reveal>More about me</p>
+      <div class="pills" data-reveal><a class="pill" href="https://www.linkedin.com/in/jsolaresc/" target="_blank" rel="noopener">LinkedIn</a><a class="pill" href="https://drive.google.com/file/d/14H2BFhM2ZBiDhmSybKOGnKCtviK_xQRc/view" target="_blank" rel="noopener">Resume</a><a class="pill" href="mailto:jsolaresc@hotmail.com">Email</a></div>
     </div>
   </section>
 
   <section class="section" id="projects" aria-labelledby="projects-title">
     <h2 class="eyebrow" id="projects-title">Projects</h2>
-    <div class="tabs" role="group" aria-label="Filter projects"><button type="button" class="tab" data-tab="all" aria-pressed="true">All <span>10</span></button><button type="button" class="tab" data-tab="product" aria-pressed="false">Product Design <span>6</span></button><button type="button" class="tab" data-tab="graphic" aria-pressed="false">Graphic Design <span>6</span></button></div>
+    <div class="tabs" role="group" aria-label="Filter projects"><button type="button" class="tab" data-tab="all" aria-pressed="true">All <span>10</span></button><button type="button" class="tab" data-tab="product" aria-pressed="false">Product Design <span>6</span></button><button type="button" class="tab" data-tab="graphic" aria-pressed="false">Graphic Design <span>6</span></button><span class="tab-ink" aria-hidden="true"></span></div>
     <div class="cards" data-cards>
-      <div class="top"><a class="card big" href="/project/banking-platform/" data-product="true" data-graphic="false" data-featured="true" data-featured-product="true" data-featured-graphic="false">
+      <div class="top"><a class="card big" data-reveal href="/project/banking-platform/" data-product="true" data-graphic="false" data-featured="true" data-featured-product="true" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/bJuXsGu8ru2AevPbgBxYWa8is.webp" alt="" width="2400" height="2400" loading="lazy" decoding="async"></div>
-        <h3>Banking Platform</h3><p>Fintech · White-label</p></a><a class="card big" href="/project/jarvis/" data-product="true" data-graphic="false" data-featured="true" data-featured-product="false" data-featured-graphic="false">
+        <h3>Banking Platform</h3><p>Fintech · White-label</p></a><a class="card big" data-reveal href="/project/jarvis/" data-product="true" data-graphic="false" data-featured="true" data-featured-product="false" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/r4r9PHWrSWmBBxAZdbGrNlESoWU.webp" alt="Jarvis notch panel open on a Windows desktop" width="1240" height="720" loading="lazy" decoding="async"></div>
         <h3>Personal AI Assistant</h3><p>End-to-end Product Design · AI</p></a></div>
-      <div class="rest"><a class="card" href="/project/artume/" data-product="true" data-graphic="true" data-featured="false" data-featured-product="true" data-featured-graphic="false">
+      <div class="rest"><a class="card" data-reveal href="/project/artume/" data-product="true" data-graphic="true" data-featured="false" data-featured-product="true" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/oVsIVVKSFz4nK73OBViRzS7wE.webp" alt="Artume login screen on a phone" width="1400" height="889" loading="lazy" decoding="async"></div>
-        <h3>Pet Care Mobile App</h3><p>End-to-end Product Design</p></a><a class="card" href="/project/up/" data-product="true" data-graphic="false" data-featured="false" data-featured-product="false" data-featured-graphic="false">
+        <h3>Pet Care Mobile App</h3><p>End-to-end Product Design</p></a><a class="card" data-reveal href="/project/up/" data-product="true" data-graphic="false" data-featured="false" data-featured-product="false" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/vgOV1ZAk8QUySYyIVmmgL0QTBk.webp" alt="" width="1440" height="1024" loading="lazy" decoding="async"></div>
-        <h3>From Spreadsheet to App</h3><p>Internal Tool</p></a><a class="card" href="/project/workflow-app-features/" data-product="true" data-graphic="false" data-featured="false" data-featured-product="false" data-featured-graphic="false">
+        <h3>From Spreadsheet to App</h3><p>Internal Tool</p></a><a class="card" data-reveal href="/project/workflow-app-features/" data-product="true" data-graphic="false" data-featured="false" data-featured-product="false" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/DpjB6sM5heiQmquIcS4Eou3oUWU.webp" alt="Text Field component from the app’s Design System" width="2375" height="1781" loading="lazy" decoding="async"></div>
-        <h3>Workflow App Features</h3><p>Navigation · What’s New · Design System</p></a><a class="card" href="/project/yeti/" data-product="true" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="false">
+        <h3>Workflow App Features</h3><p>Navigation · What’s New · Design System</p></a><a class="card" data-reveal href="/project/yeti/" data-product="true" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/NMfPYWGlRxmxzRn3QNITrVibJU.webp" alt="YETI product page on a laptop" width="1126" height="792" loading="lazy" decoding="async"></div>
-        <h3>Yeti Product Page</h3><p>E-commerce UI · Social Media</p></a><a class="card" href="/project/cui-cronos/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="true">
+        <h3>Yeti Product Page</h3><p>E-commerce UI · Social Media</p></a><a class="card" data-reveal href="/project/cui-cronos/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="true">
         <div class="pic"><img src="/assets/img/K65RxJEyi12bhSUB7NSSjHeIAWE.webp" alt="" width="1921" height="1080" loading="lazy" decoding="async"></div>
-        <h3>CUI Cronos</h3><p>Brand Identity</p></a><a class="card" href="/project/lineartec/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="false">
+        <h3>CUI Cronos</h3><p>Brand Identity</p></a><a class="card" data-reveal href="/project/lineartec/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/TDprvMkGUwbo91v0e1VbyKeY8iY.webp" alt="Lineartec stand with the HIWIN, Lineartec and THK banners" width="1678" height="937" loading="lazy" decoding="async"></div>
-        <h3>Lineartec</h3><p>Trade Show · Print</p></a><a class="card" href="/project/goicoechea/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="true">
+        <h3>Lineartec</h3><p>Trade Show · Print</p></a><a class="card" data-reveal href="/project/goicoechea/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="true">
         <div class="pic"><img src="/assets/img/V0K8RoJKTGAWv9WbhAoshAl34.webp" alt="Goicoechea Instagram posts laid out diagonally" width="2400" height="1600" loading="lazy" decoding="async"></div>
-        <h3>Goicoechea</h3><p>Social Media · Content</p></a><a class="card" href="/project/tatuajes-neuron/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="false">
+        <h3>Goicoechea</h3><p>Social Media · Content</p></a><a class="card" data-reveal href="/project/tatuajes-neuron/" data-product="false" data-graphic="true" data-featured="false" data-featured-product="false" data-featured-graphic="false">
         <div class="pic"><img src="/assets/img/MvHHukNDxsSiIR35dAxn1NvZJZg.webp" alt="Tatuajes Neurón wordmark" width="2400" height="1600" loading="lazy" decoding="async"></div>
         <h3>Tatuajes Neurón</h3><p>Branding · Web</p></a></div>
     </div>
   </section>
 
   <section class="section" id="experience" aria-labelledby="experience-title">
-    <h2 class="eyebrow" id="experience-title">Experience</h2>
-    <div class="timeline"><div class="entry"><p class="org">Hitachi Digital (GlobalLogic)</p><div class="roles"><div class="role-row"><h3>UX/UI Designer</h3><span class="dates"><span class="long">Apr 2022 — now</span><span class="short">2025 - now</span></span></div></div></div><div class="entry"><p class="org">Universidad de Palermo</p><div class="roles"><div class="role-row"><h3>Professor</h3><span class="dates"><span class="long">Mar 2025 — Dec 2026</span><span class="short">2025 - 2026</span></span></div><div class="role-row"><h3>Assistant Professor</h3><span class="dates"><span class="long">Jul 2017 — Jun 2024</span><span class="short">2017 - 2024</span></span></div></div></div><div class="entry"><p class="org">Solares Consultores</p><div class="roles"><div class="role-row"><h3>Graphic Designer</h3><span class="dates"><span class="long">Jan 2015 — Mar 2022</span><span class="short">2015 - 2022</span></span></div></div></div></div>
-  </section>
-
-  <section class="section" aria-labelledby="education-title">
-    <h2 class="eyebrow" id="education-title">Education</h2>
-    <div class="timeline"><div class="entry"><p class="org">Universidad de Palermo</p><div class="roles"><div class="role-row"><h3>Graphic Design</h3><span class="dates"><span class="long">2015 — 2019</span><span class="short">2015 - 2019</span></span></div></div></div><div class="entry"><p class="org">Buenos Aires Aprende</p><div class="roles"><div class="role-row"><h3>UX/UI Design</h3><span class="dates"><span class="long">2024</span><span class="short">2024</span></span></div></div></div></div>
+    <h2 class="eyebrow" id="experience-title">Experience &amp; Education</h2>
+    <div class="chart">
+      <div class="axis" aria-hidden="true"><div></div><div class="ticks"><span style="--l:0.00%">2015</span><span style="--l:8.33%" class="odd">2016</span><span style="--l:16.67%">2017</span><span style="--l:25.00%" class="odd">2018</span><span style="--l:33.33%">2019</span><span style="--l:41.67%" class="odd">2020</span><span style="--l:50.00%">2021</span><span style="--l:58.33%" class="odd">2022</span><span style="--l:66.67%">2023</span><span style="--l:75.00%" class="odd">2024</span><span style="--l:83.33%">2025</span><span style="--l:91.67%" class="odd">2026</span></div></div>
+      <p class="group">Work</p>
+      <ul><li class="row" data-reveal>
+          <div class="row-label"><h3>UX/UI Designer</h3><p>Hitachi Digital (GlobalLogic)<span class="row-dates"> · Apr 2022 — now</span></p></div>
+          <div class="row-track"><div class="bar now" style="--l:60.42%;--w:39.24%"><span class="bar-dates">Apr 2022 — now</span></div></div>
+        </li><li class="row" data-reveal>
+          <div class="row-label"><h3>Professor</h3><p>Universidad de Palermo<span class="row-dates"> · Mar 2025 — Dec 2026</span></p></div>
+          <div class="row-track"><div class="bar outside before" style="--l:84.72%;--w:15.28%"><span class="bar-dates">Mar 2025 — Dec 2026</span></div></div>
+        </li><li class="row" data-reveal>
+          <div class="row-label"><h3>Assistant Professor</h3><p>Universidad de Palermo<span class="row-dates"> · Jul 2017 — Jun 2024</span></p></div>
+          <div class="row-track"><div class="bar" style="--l:20.83%;--w:58.33%"><span class="bar-dates">Jul 2017 — Jun 2024</span></div></div>
+        </li><li class="row" data-reveal>
+          <div class="row-label"><h3>Graphic Designer</h3><p>Solares Consultores<span class="row-dates"> · Jan 2015 — Mar 2022</span></p></div>
+          <div class="row-track"><div class="bar" style="--l:0.00%;--w:60.42%"><span class="bar-dates">Jan 2015 — Mar 2022</span></div></div>
+        </li></ul>
+      <p class="group" id="education">Education</p>
+      <ul><li class="row" data-reveal>
+          <div class="row-label"><h3>Graphic Design</h3><p>Universidad de Palermo<span class="row-dates"> · 2015 — 2019</span></p></div>
+          <div class="row-track"><div class="bar" style="--l:1.39%;--w:40.28%"><span class="bar-dates">2015 — 2019</span></div></div>
+        </li><li class="row" data-reveal>
+          <div class="row-label"><h3>UX/UI Design</h3><p>Buenos Aires Aprende<span class="row-dates"> · 2024</span></p></div>
+          <div class="row-track"><div class="bar outside before" style="--l:76.39%;--w:6.25%"><span class="bar-dates">2024</span></div></div>
+        </li></ul>
+    </div>
   </section>
 
   <section class="section" aria-labelledby="skills-title">
     <h2 class="eyebrow" id="skills-title">Skills</h2>
-    <div class="skills"><div><h3>UX / UI Skills</h3><ul><li>Wireframing</li><li>Prototyping</li><li>User Research</li><li>Responsive Design</li><li>Design Systems</li><li>Accessibility</li></ul></div><div><h3>Content Skills</h3><ul><li>UX Writing</li><li>Content Strategy</li><li>Social Media Content</li></ul></div><div><h3>Visual Skills</h3><ul><li>Branding</li><li>Visual Communication</li><li>Print Design</li><li>Social Media Design</li></ul></div><div><h3>Technical Skills</h3><ul><li>Figma</li><li>Adobe Creative Suite</li><li>HTML / CSS</li><li>UI Animation</li><li>Framer</li></ul></div><div><h3>AI Skills</h3><ul><li>AI-Assisted Design</li><li>Claude</li><li>Google Gemini</li><li>Prompting</li><li>AI Prototyping</li></ul></div><div><h3>Soft Skills</h3><ul><li>Design Thinking</li><li>Problem Solving</li><li>Teamwork</li><li>Time Management</li></ul></div></div>
+    <ul class="skills"><li class="skill" data-reveal style="--d:0ms"><span class="num">01</span><h3>UX / UI Skills</h3><ul><li>Wireframing</li><li>Prototyping</li><li>User Research</li><li>Responsive Design</li><li>Design Systems</li><li>Accessibility</li></ul></li><li class="skill" data-reveal style="--d:70ms"><span class="num">02</span><h3>Content Skills</h3><ul><li>UX Writing</li><li>Content Strategy</li><li>Social Media Content</li></ul></li><li class="skill" data-reveal style="--d:140ms"><span class="num">03</span><h3>Visual Skills</h3><ul><li>Branding</li><li>Visual Communication</li><li>Print Design</li><li>Social Media Design</li></ul></li><li class="skill" data-reveal style="--d:210ms"><span class="num">04</span><h3>Technical Skills</h3><ul><li>Figma</li><li>Adobe Creative Suite</li><li>HTML / CSS</li><li>UI Animation</li><li>Framer</li></ul></li><li class="skill" data-reveal style="--d:280ms"><span class="num">05</span><h3>AI Skills</h3><ul><li>AI-Assisted Design</li><li>Claude</li><li>Google Gemini</li><li>Prompting</li><li>AI Prototyping</li></ul></li><li class="skill" data-reveal style="--d:350ms"><span class="num">06</span><h3>Soft Skills</h3><ul><li>Design Thinking</li><li>Problem Solving</li><li>Teamwork</li><li>Time Management</li></ul></li></ul>
   </section>
-
-  <figure class="quote">
+</div>
+<div class="marquee" aria-hidden="true">
+    <div class="lane"><div><span>Wireframing</span><span>Prototyping</span><span>User Research</span><span>Responsive Design</span><span>Design Systems</span><span>Accessibility</span><span>UX Writing</span><span>Content Strategy</span><span>Social Media Content</span><span>Branding</span><span>Visual Communication</span><span>Print Design</span><span>Social Media Design</span></div><div><span>Wireframing</span><span>Prototyping</span><span>User Research</span><span>Responsive Design</span><span>Design Systems</span><span>Accessibility</span><span>UX Writing</span><span>Content Strategy</span><span>Social Media Content</span><span>Branding</span><span>Visual Communication</span><span>Print Design</span><span>Social Media Design</span></div></div>
+    <div class="lane rev"><div><span>Figma</span><span>Adobe Creative Suite</span><span>HTML / CSS</span><span>UI Animation</span><span>Framer</span><span>AI-Assisted Design</span><span>Claude</span><span>Google Gemini</span><span>Prompting</span><span>AI Prototyping</span><span>Design Thinking</span><span>Problem Solving</span><span>Teamwork</span><span>Time Management</span></div><div><span>Figma</span><span>Adobe Creative Suite</span><span>HTML / CSS</span><span>UI Animation</span><span>Framer</span><span>AI-Assisted Design</span><span>Claude</span><span>Google Gemini</span><span>Prompting</span><span>AI Prototyping</span><span>Design Thinking</span><span>Problem Solving</span><span>Teamwork</span><span>Time Management</span></div></div>
+  </div>
+<div class="wrap">
+  <figure class="quote" data-reveal>
     <blockquote>“A user interface is like a joke. If you have to explain it, it&#x27;s not that good.”</blockquote>
     <figcaption>Martin LeBlanc</figcaption>
   </figure>

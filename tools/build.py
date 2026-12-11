@@ -88,13 +88,14 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
     og = og_image or site.get("ogImage") or home["portrait"]
     og_url = media(og)[0] if og else ""
     fav = site.get("favicon")
-    fav_tag = f'<link rel="icon" href="{media(fav)[0]}">' if fav else ""
+    fav_tag = '<link rel="icon" type="image/png" href="/assets/favicon-black.png" media="(prefers-color-scheme: light)">\n<link rel="icon" type="image/png" href="/assets/favicon-white.png" media="(prefers-color-scheme: dark)">\n<link rel="apple-touch-icon" href="/assets/favicon-black.png">'
     nav = "".join(f'<a href="/#{k}">{k.title()}</a>' for k in ("projects", "experience", "contact"))
     links = "".join(f'<li><a href="{esc(l["href"])}"{" target=\"_blank\" rel=\"noopener\"" if l["href"].startswith("http") else ""}>{l["label"]}{ARROW_UP}</a></li>' for l in home["links"])
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
@@ -145,7 +146,7 @@ def build_home(home):
     def card(c, big):
         flags = " ".join(f'data-{k.lower() if k in ("product", "graphic") else k}="{str(c[k]).lower()}"' for k in ("product", "graphic", "featured"))
         flags += f' data-featured-product="{str(c["featuredProduct"]).lower()}" data-featured-graphic="{str(c["featuredGraphic"]).lower()}"'
-        return f'''<a class="card{" big" if big else ""}" href="/project/{c["slug"]}/" {flags}>
+        return f'''<a class="card{" big" if big else ""}" data-reveal href="/project/{c["slug"]}/" {flags}>
         <div class="pic">{img_tag("/assets/media/" + c["image"], c["alt"])}</div>
         <h3>{esc(c["title"])}</h3><p>{esc(c["subtitle"])}</p></a>'''
 
@@ -155,31 +156,70 @@ def build_home(home):
     counts = {"all": len(cards), "product": sum(c["product"] for c in cards), "graphic": sum(c["graphic"] for c in cards)}
     tabs = "".join(f'<button type="button" class="tab" data-tab="{k}" aria-pressed="{str(k == "all").lower()}">{esc(v)} <span>{counts[k]}</span></button>' for k, v in home["tabs"].items())
 
-    def timeline(entries):
-        out = []
-        for e in entries:
-            roles = "".join(f'<div class="role-row"><h3>{esc(r["title"])}</h3><span class="dates"><span class="long">{esc(r["dates"])}</span><span class="short">{esc(r["short"])}</span></span></div>' for r in e["roles"])
-            out.append(f'<div class="entry"><p class="org">{esc(e["org"])}</p><div class="roles">{roles}</div></div>')
-        return "".join(out)
+    Y0, Y1 = 2015, 2027
 
-    skills = "".join(f'<div><h3>{esc(s["title"])}</h3><ul>{"".join(f"<li>{esc(i)}</li>" for i in s["items"])}</ul></div>' for s in home["skills"])
+    def year(v):
+        if v == "now":
+            return 2026 + 11.5 / 12
+        y, m = v.split("-")
+        return int(y) + (int(m) - 1) / 12
+
+    def chart_rows(entries):
+        rows = []
+        for e in entries:
+            for r in e["roles"]:
+                a, b = year(r["start"]), year(r["end"]) + (0 if r["end"] == "now" else 1 / 12)
+                left, width = (a - Y0) / (Y1 - Y0) * 100, (b - a) / (Y1 - Y0) * 100
+                now = (" now" if r["end"] == "now" else "") + (" outside" + (" before" if left + width > 75 else "") if width < 16 else "")
+                rows.append(f'''<li class="row" data-reveal>
+          <div class="row-label"><h3>{esc(r["title"])}</h3><p>{esc(e["org"])}<span class="row-dates"> · {esc(r["dates"])}</span></p></div>
+          <div class="row-track"><div class="bar{now}" style="--l:{left:.2f}%;--w:{width:.2f}%"><span class="bar-dates">{esc(r["dates"])}</span></div></div>
+        </li>''')
+        return "".join(rows)
+
+    ticks = "".join(f'<span style="--l:{(y - Y0) / (Y1 - Y0) * 100:.2f}%"{" class=\"odd\"" if (y - Y0) % 2 else ""}>{y}</span>' for y in range(Y0, Y1))
+    chart = f'''<div class="chart">
+      <div class="axis" aria-hidden="true"><div></div><div class="ticks">{ticks}</div></div>
+      <p class="group">Work</p>
+      <ul>{chart_rows(home["experience"])}</ul>
+      <p class="group" id="education">Education</p>
+      <ul>{chart_rows(home["education"])}</ul>
+    </div>'''
+
+    skills = "".join(f'''<li class="skill" data-reveal style="--d:{k * 70}ms"><span class="num">{k + 1:02d}</span><h3>{esc(sk["title"])}</h3><ul>{"".join(f"<li>{esc(i)}</li>" for i in sk["items"])}</ul></li>''' for k, sk in enumerate(home["skills"]))
+    every = [i for sk in home["skills"] for i in sk["items"]]
+    half = len(every) // 2
+    row = lambda items: "".join(f"<span>{esc(i)}</span>" for i in items)
+    marquee = f'''<div class="marquee" aria-hidden="true">
+    <div class="lane"><div>{row(every[:half])}</div><div>{row(every[:half])}</div></div>
+    <div class="lane rev"><div>{row(every[half:])}</div><div>{row(every[half:])}</div></div>
+  </div>'''
+
+    orbit_text = " · ".join(["PRODUCT", "CONTENT", "VISUAL", "DESIGNER"] * 2) + " · "
+    first, last = home["name"].split(" ", 1)
+    split = lambda w, off: "".join(f'<span class="ch" style="--i:{off + k}">{esc(c)}</span>' for k, c in enumerate(w))
+    name_html = f'<span class="word">{split(first, 0)}</span> <span class="word">{split(last.split(" ")[0], len(first))}</span> <span class="word">{split(last.split(" ")[1], len(first) + 8)}</span>'
     body = f"""
 <div class="wrap">
   <section class="intro" aria-label="About">
-    <div class="portrait">{img_tag(home["portrait"], home["portraitAlt"], lazy=False)}</div>
+    <div class="blob" aria-hidden="true"></div>
+    <div class="portrait-wrap" data-tilt>
+      <svg class="orbit" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="orbit-path" d="M150,150 m-138,0 a138,138 0 1,1 276,0 a138,138 0 1,1 -276,0"/></defs><text><textPath href="#orbit-path" textLength="862" lengthAdjust="spacing">{orbit_text}</textPath></text></svg>
+      <div class="portrait">{img_tag(home["portrait"], home["portraitAlt"], lazy=False)}</div>
+    </div>
     <div class="intro-text">
-      <p class="role">{esc(home["role"])}</p>
-      <h1>{esc(home["name"])}</h1>
-      <p class="bio">{esc(home["bio"])}</p>
-      <p class="open">{esc(home["availability"])}</p>
-      <p class="more">More about me</p>
-      <div class="pills">{links}</div>
+      <p class="role"><span class="cycle" aria-hidden="true"><span>Product</span><span>Content</span><span>Visual</span><span>Product</span></span><span class="sr-only">Product</span> Designer</p>
+      <h1 aria-label="{esc(home["name"])}"><span aria-hidden="true">{name_html}</span></h1>
+      <p class="bio" data-reveal>{esc(home["bio"])}</p>
+      <p class="open" data-reveal><span class="dot" aria-hidden="true"></span>{esc(home["availability"])}</p>
+      <p class="more" data-reveal>More about me</p>
+      <div class="pills" data-reveal>{links}</div>
     </div>
   </section>
 
   <section class="section" id="projects" aria-labelledby="projects-title">
     <h2 class="eyebrow" id="projects-title">Projects</h2>
-    <div class="tabs" role="group" aria-label="Filter projects">{tabs}</div>
+    <div class="tabs" role="group" aria-label="Filter projects">{tabs}<span class="tab-ink" aria-hidden="true"></span></div>
     <div class="cards" data-cards>
       <div class="top">{"".join(card(c, True) for c in top)}</div>
       <div class="rest">{"".join(card(c, False) for c in rest)}</div>
@@ -187,21 +227,18 @@ def build_home(home):
   </section>
 
   <section class="section" id="experience" aria-labelledby="experience-title">
-    <h2 class="eyebrow" id="experience-title">Experience</h2>
-    <div class="timeline">{timeline(home["experience"])}</div>
-  </section>
-
-  <section class="section" aria-labelledby="education-title">
-    <h2 class="eyebrow" id="education-title">Education</h2>
-    <div class="timeline">{timeline(home["education"])}</div>
+    <h2 class="eyebrow" id="experience-title">Experience &amp; Education</h2>
+    {chart}
   </section>
 
   <section class="section" aria-labelledby="skills-title">
     <h2 class="eyebrow" id="skills-title">Skills</h2>
-    <div class="skills">{skills}</div>
+    <ul class="skills">{skills}</ul>
   </section>
-
-  <figure class="quote">
+</div>
+{marquee}
+<div class="wrap">
+  <figure class="quote" data-reveal>
     <blockquote>{esc(home["quote"]["text"])}</blockquote>
     <figcaption>{esc(home["quote"]["author"])}</figcaption>
   </figure>
@@ -332,6 +369,7 @@ def build_case(c, home):
         i += 1
 
     body = f"""
+<div class="progress" aria-hidden="true"></div>
 <div class="wrap">
   <a class="back" href="/#projects">{ARROW_LEFT}Back to Projects</a>
   <header class="case-head">
