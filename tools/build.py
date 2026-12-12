@@ -90,7 +90,7 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
     fav = site.get("favicon")
     fav_tag = '<link rel="icon" type="image/png" href="/assets/favicon-black.png" media="(prefers-color-scheme: light)">\n<link rel="icon" type="image/png" href="/assets/favicon-white.png" media="(prefers-color-scheme: dark)">\n<link rel="apple-touch-icon" href="/assets/favicon-black.png">'
     nav = "".join(f'<a href="/#{k}">{k.title()}</a>' for k in ("projects", "experience", "contact"))
-    links = "".join(f'<li><a href="{esc(l["href"])}"{" target=\"_blank\" rel=\"noopener\"" if l["href"].startswith("http") else ""}>{l["label"]}{ARROW_UP}</a></li>' for l in home["links"])
+    links = "".join(f'<li><a href="{esc(l["href"])}"{" target=\"_blank\" rel=\"noopener\"" if l["href"].startswith("http") or l["href"].endswith(".pdf") else ""}>{l["label"]}{ARROW_UP}</a></li>' for l in home["links"])
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -141,7 +141,7 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
 
 # ---------- home ----------
 def build_home(home):
-    links = "".join(f'<a class="pill" href="{esc(l["href"])}"{" target=\"_blank\" rel=\"noopener\"" if l["href"].startswith("http") else ""}>{l["label"]}</a>' for l in home["links"])
+    links = "".join(f'<a class="pill" href="{esc(l["href"])}"{" target=\"_blank\" rel=\"noopener\"" if l["href"].startswith("http") or l["href"].endswith(".pdf") else ""}>{l["label"]}</a>' for l in home["links"])
 
     def card(c, big):
         flags = " ".join(f'data-{k.lower() if k in ("product", "graphic") else k}="{str(c[k]).lower()}"' for k in ("product", "graphic", "featured"))
