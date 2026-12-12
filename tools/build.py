@@ -100,7 +100,7 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{SITE_URL}{path}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="website">\n<meta property="og:site_name" content="Joaquín Solares Costa">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{SITE_URL}{path}">
@@ -268,6 +268,21 @@ def goico_feed(images):
 </div>'''
 
 
+def share_image(slug, src):
+    """1200x630 JPG for link previews (LinkedIn and WhatsApp skip WebP)."""
+    out = ROOT / "assets/og" / f"{slug}.jpg"
+    if not out.exists():
+        out.parent.mkdir(parents=True, exist_ok=True)
+        with Image.open(ROOT / src.lstrip("/")) as im:
+            im = im.convert("RGB")
+            W, H = 1200, 630
+            k = max(W / im.width, H / im.height)
+            im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+            l, t = (im.width - W) // 2, (im.height - H) // 2
+            im.crop((l, t, l + W, t + H)).save(out, "JPEG", quality=85)
+    return f"/assets/og/{slug}.jpg"
+
+
 # ---------- case studies ----------
 def is_empty(b):
     return b["t"] == "p" and not strip(b["html"].replace("<br>", ""))
@@ -413,7 +428,9 @@ def build_case(c, home):
         extra_head += '<link rel="stylesheet" href="/assets/css/interactive.css">'
         extra_js += '<script src="/assets/js/interactive.js" defer></script>'
     desc = c.get("description") or (strip(intro[0]) if intro else "")
-    return page(c.get("title") or title, desc, f'/project/{c["slug"]}/', body, home, c.get("ogImage") or None, extra_head, extra_js)
+    card = next((x for x in home["cards"] if x["slug"] == c["slug"]), None)
+    og = share_image(c["slug"], media("/assets/media/" + card["image"])[0]) if card else None
+    return page(c.get("title") or title, desc, f'/project/{c["slug"]}/', body, home, og, extra_head, extra_js)
 
 
 def main():
