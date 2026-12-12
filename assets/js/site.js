@@ -67,6 +67,20 @@
     }, 3000);
   }
 
+  // Experience: on touch screens, tap a role to open its description (one at a time)
+  document.querySelectorAll(".xp-item.has-desc").forEach((it) => {
+    it.setAttribute("role", "button");
+    it.setAttribute("aria-expanded", "false");
+    const toggle = () => {
+      const open = !it.classList.contains("open");
+      document.querySelectorAll(".xp-item.open").forEach((o) => { o.classList.remove("open"); o.setAttribute("aria-expanded", "false"); });
+      it.classList.toggle("open", open);
+      it.setAttribute("aria-expanded", String(open));
+    };
+    it.addEventListener("click", () => { if (!matchMedia("(hover: hover)").matches) toggle(); });
+    it.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+  });
+
   // Name: each letter jumps and takes a color from the site palette
   const palette = ["#666666", "#9f968d", "#b5afa8", "#847c74", "#c9c3bc", "#7a756f"];
   let pi = 0;
