@@ -161,8 +161,10 @@ header { position: relative; }
 .with-photo { min-height: 37mm; }
 .intro { margin-top: 4mm; text-align: justify; }
 .ach { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
-.job { margin-top: 2mm; }
-.jh { display: flex; align-items: baseline; gap: 4mm; }
+.job { margin-top: 4.5mm; }
+.job:first-of-type { margin-top: 2mm; }
+.jh { display: flex; align-items: baseline; gap: 2.5mm; }
+.jh .dt { width: auto; }
 .dt { flex: none; width: 29mm; font-size: 8.2pt; color: #9f968d; }
 .org { font-weight: 700; color: #666; }
 .role { font-weight: 600; color: #9f968d; margin-top: .8mm; }
