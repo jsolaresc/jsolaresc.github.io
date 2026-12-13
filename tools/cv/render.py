@@ -65,7 +65,7 @@ EN = {
         ("Soft Skills", ["Stakeholder Management", "Cross-functional Collab.", "Leadership", "Mentoring", "Workshop Facilitation"]),
     ],
     "edu": [
-        ("Jul 2026 - Dec 2026", "Basic Programming with Python", "Buenos Aires Aprende - Codo a Codo 4.0"),
+        ("Jul 2026 - Dec 2026", "Programming with Python", "Buenos Aires Aprende - Codo a Codo 4.0"),
         ("Jan 2024 - May 2024", "UX/UI Designer certification", "Buenos Aires Aprende - Codo a Codo 4.0"),
         ("Jul 2015 - Nov 2019", "Graphic Designer degree", "Universidad de Palermo"),
     ],
@@ -120,7 +120,7 @@ ES = {
         ("Habilidades blandas", ["Gestión de stakeholders", "Trabajo interdisciplinario", "Liderazgo", "Mentoría", "Facilitación de talleres"]),
     ],
     "edu": [
-        ("Jul 2026 - Dic 2026", "Programación básica con Python", "Buenos Aires Aprende - Codo a Codo 4.0"),
+        ("Jul 2026 - Dic 2026", "Programación con Python", "Buenos Aires Aprende - Codo a Codo 4.0"),
         ("Ene 2024 - May 2024", "Certificación UX/UI Designer", "Buenos Aires Aprende - Codo a Codo 4.0"),
         ("Jul 2015 - Nov 2019", "Diseñador gráfico (título de grado)", "Universidad de Palermo"),
     ],
