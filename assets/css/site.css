@@ -386,3 +386,11 @@ figure.media:hover img { transform: scale(1.025); }
   .carousel .prev { left: 8px; } .carousel .next { right: 8px; }
   main { padding-top: 96px; }
 }
+
+/* Reels: vertical videos, 4 across (2 on mobile) */
+.case-body .reels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 8px 0 0; }
+.reel { margin: 0; }
+.reel-frame { aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #f2f0ee; }
+.reel-frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.reel figcaption { margin-top: 10px; font-size: 14px; color: var(--accent); }
+@media (max-width: 700px) { .case-body .reels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }

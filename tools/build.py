@@ -402,6 +402,9 @@ def build_case(c, home):
             prev_srcs = {x["src"] for x in blocks[i - 1]["images"]} if i and blocks[i - 1]["t"] == "carousel" else set()
             if b["images"] and not srcs <= prev_srcs:
                 out.append(carousel(b["images"]))
+        elif t == "reels":
+            figs = "".join(f'<figure class="reel"><div class="reel-frame"><video src="/assets/reels/goico-{k}.mp4" poster="/assets/reels/goico-{k}.webp" muted loop playsinline preload="none" aria-label="{esc(cap)} Reel"></video></div><figcaption>{esc(cap)}</figcaption></figure>' for k, cap in b["items"])
+            out.append(f'<div class="reels">{figs}</div>')
         elif t == "iframe":
             src = b.get("src") or ""
             if src:

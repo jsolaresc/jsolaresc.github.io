@@ -1,258 +1,289 @@
 {
-  "slug": "goicoechea",
-  "title": "Goicoechea | Joaquín Solares Costa",
-  "description": "Instagram content for Goicoechea, Argentina’s largest auto parts distributor: brand posts and product category posts.",
-  "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
-  "blocks": [
+ "slug": "goicoechea",
+ "title": "Goicoechea | Joaquín Solares Costa",
+ "description": "Instagram content for Goicoechea, Argentina’s largest auto parts distributor: brand posts and product category posts.",
+ "ogImage": "/assets/media/N2QZxFuL4VT6iDEkx553cnkBE3I.png",
+ "blocks": [
+  {
+   "t": "h",
+   "level": 2,
+   "html": "<span class=\"accent\">Goicoechea</span>"
+  },
+  {
+   "t": "p",
+   "html": "Social Media · Content"
+  },
+  {
+   "t": "p",
+   "html": "Instagram content for Goicoechea, Argentina’s largest auto parts distributor. Between October and November 2026 I designed posts and Reels for the brands it sells and the product categories it carries."
+  },
+  {
+   "t": "img",
+   "src": "/assets/media/V0K8RoJKTGAWv9WbhAoshAl34.jpg",
+   "alt": "Goicoechea Instagram posts laid out diagonally"
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "html": "Project summary"
+  },
+  {
+   "t": "p",
+   "html": "October – November 2026"
+  },
+  {
+   "t": "p",
+   "html": "<span class=\"accent\"><strong>My contribution:</strong></span>"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Designed Instagram posts for product categories and partner brands.",
+    "Adapted each manufacturer’s visual style to Goicoechea’s feed.",
+    "Animated 13-second Reels for four brands: Cobreq, Mahle, NGK and Osram."
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "html": "The Challenge"
+  },
+  {
+   "t": "p",
+   "html": "As Argentina’s largest auto parts distributor, Goicoechea sells many brands, not one. The feed had to promote each brand and the product categories it carries, and still look like Goicoechea."
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "html": "The Design Process"
+  },
+  {
+   "t": "p",
+   "html": "<span class=\"accent\"><strong>Brand posts: </strong></span>Each brand post borrows the manufacturer’s own look (NGK, Moog, Varta, Mahle, Osram, Dolz) and ends with the same orange Goicoechea footer: “Conseguilas en Goicoechea”. The brand speaks in its own voice, and the footer reminds people where to buy it."
+  },
+  {
+   "t": "p",
+   "html": "<span class=\"accent\"><strong>Category posts: </strong></span>The November series groups products by need: brakes, ignition, front suspension, tools and Chevrolet parts. Every post uses the same layout (product photo in a dark circle, a short headline and the brand logos below), so the grid looks consistent and each post is quick to read."
+  },
+  {
+   "t": "img",
+   "src": "/assets/media/H0HDBh4zAT8lMhTdO8rLQm7UnMU.jpg",
+   "alt": "All Goicoechea posts in a grid"
+  },
+  {
+   "t": "carousel",
+   "images": [
     {
-      "t": "h",
-      "level": 2,
-      "html": "<span class=\"accent\">Goicoechea</span>"
+     "t": "img",
+     "src": "/assets/media/zjszlX1ZtnVe38vN9R50hou4cbE.jpg",
+     "alt": "Champion glow plugs post"
     },
     {
-      "t": "p",
-      "html": "Social Media · Content"
+     "t": "img",
+     "src": "/assets/media/YYiNc3bcEEfUkUPOKJzGoOvvpY.jpg",
+     "alt": "Batteries post"
     },
     {
-      "t": "p",
-      "html": "Instagram content for Goicoechea, Argentina’s largest auto parts distributor. Between October and November 2026 I designed posts for the brands it sells and the product categories it carries."
+     "t": "img",
+     "src": "/assets/media/FAtG5wKICCaN3fSRKhaXlDN6XY.jpg",
+     "alt": "Dolz post"
     },
     {
-      "t": "img",
-      "src": "/assets/media/V0K8RoJKTGAWv9WbhAoshAl34.jpg",
-      "alt": "Goicoechea Instagram posts laid out diagonally"
+     "t": "img",
+     "src": "/assets/media/5kKCK6yHgtWmEJRzo4YaqyDRQ.jpg",
+     "alt": "Osram post"
     },
     {
-      "t": "h",
-      "level": 3,
-      "html": "Project summary"
+     "t": "img",
+     "src": "/assets/media/GipT5sbQJKuLnx868kYQX8Tzkkc.jpg",
+     "alt": "Mahle filters post"
     },
     {
-      "t": "p",
-      "html": "October – November 2026"
+     "t": "img",
+     "src": "/assets/media/YDy6kZH34WbtdSXbSWGnExrnRs.jpg",
+     "alt": "NGK post"
     },
     {
-      "t": "p",
-      "html": "<span class=\"accent\"><strong>My contribution:</strong></span>"
+     "t": "img",
+     "src": "/assets/media/kNWxYMBkXKMtnrBYvtF8LhIGdyM.jpg",
+     "alt": "Moog post"
     },
     {
-      "t": "list",
-      "items": [
-        "Designed Instagram posts for product categories and partner brands.",
-        "Adapted each manufacturer’s visual style to Goicoechea’s feed."
-      ]
+     "t": "img",
+     "src": "/assets/media/lCMH9t64AodpMiSacAJuOSh7Ws.jpg",
+     "alt": "Varta post"
     },
     {
-      "t": "h",
-      "level": 3,
-      "html": "The Challenge"
+     "t": "img",
+     "src": "/assets/media/wSOEReKjVrFzFeQHpXmDUouvQA.jpg",
+     "alt": "Murray post"
     },
     {
-      "t": "p",
-      "html": "As Argentina’s largest auto parts distributor, Goicoechea sells many brands, not one. The feed had to promote each brand and the product categories it carries, and still look like Goicoechea."
+     "t": "img",
+     "src": "/assets/media/QKfzxdNLDaO1uJkiyuOBLVvTig.jpg",
+     "alt": "ACDelco batteries for Chevrolet post"
     },
     {
-      "t": "h",
-      "level": 3,
-      "html": "The Design Process"
+     "t": "img",
+     "src": "/assets/media/X89fHDGw64fqMRMYKsh7bKmrs.jpg",
+     "alt": "Chevrolet parts post"
     },
     {
-      "t": "p",
-      "html": "<span class=\"accent\"><strong>Brand posts: </strong></span>Each brand post borrows the manufacturer’s own look (NGK, Moog, Varta, Mahle, Osram, Dolz) and ends with the same orange Goicoechea footer: “Conseguilas en Goicoechea”. The brand speaks in its own voice, and the footer reminds people where to buy it."
+     "t": "img",
+     "src": "/assets/media/84FpjfRDeh0fmK34nxLDJVsR30.jpg",
+     "alt": "Brakes post"
     },
     {
-      "t": "p",
-      "html": "<span class=\"accent\"><strong>Category posts: </strong></span>The November series groups products by need: brakes, ignition, front suspension, tools and Chevrolet parts. Every post uses the same layout (product photo in a dark circle, a short headline and the brand logos below), so the grid looks consistent and each post is quick to read."
+     "t": "img",
+     "src": "/assets/media/BF0OmkCjg0I6S4bSrLoCl9gWp30.jpg",
+     "alt": "Ignition post"
     },
     {
-      "t": "img",
-      "src": "/assets/media/H0HDBh4zAT8lMhTdO8rLQm7UnMU.jpg",
-      "alt": "All Goicoechea posts in a grid"
+     "t": "img",
+     "src": "/assets/media/N1QS7OYzRQsjBVhSiXQhhxGHolw.jpg",
+     "alt": "German engineering post"
     },
     {
-      "t": "carousel",
-      "images": [
-        {
-          "t": "img",
-          "src": "/assets/media/zjszlX1ZtnVe38vN9R50hou4cbE.jpg",
-          "alt": "Champion glow plugs post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/YYiNc3bcEEfUkUPOKJzGoOvvpY.jpg",
-          "alt": "Batteries post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/FAtG5wKICCaN3fSRKhaXlDN6XY.jpg",
-          "alt": "Dolz post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/5kKCK6yHgtWmEJRzo4YaqyDRQ.jpg",
-          "alt": "Osram post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/GipT5sbQJKuLnx868kYQX8Tzkkc.jpg",
-          "alt": "Mahle filters post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/YDy6kZH34WbtdSXbSWGnExrnRs.jpg",
-          "alt": "NGK post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/kNWxYMBkXKMtnrBYvtF8LhIGdyM.jpg",
-          "alt": "Moog post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/lCMH9t64AodpMiSacAJuOSh7Ws.jpg",
-          "alt": "Varta post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/wSOEReKjVrFzFeQHpXmDUouvQA.jpg",
-          "alt": "Murray post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/QKfzxdNLDaO1uJkiyuOBLVvTig.jpg",
-          "alt": "ACDelco batteries for Chevrolet post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/X89fHDGw64fqMRMYKsh7bKmrs.jpg",
-          "alt": "Chevrolet parts post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/84FpjfRDeh0fmK34nxLDJVsR30.jpg",
-          "alt": "Brakes post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/BF0OmkCjg0I6S4bSrLoCl9gWp30.jpg",
-          "alt": "Ignition post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/N1QS7OYzRQsjBVhSiXQhhxGHolw.jpg",
-          "alt": "German engineering post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/gzrizS3231naYkDckmo4leeJg.jpg",
-          "alt": "Front suspension post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/7v7gvfGuM765EiocKInoE7pOMss.jpg",
-          "alt": "Workshop tools post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/ny2UUKLVeYYd319g9CERtOhRYMU.jpg",
-          "alt": "Brands post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/F08o1sUcHpU266FNIhHyeoKFHw.jpg",
-          "alt": "Goicoechea logo"
-        }
-      ]
+     "t": "img",
+     "src": "/assets/media/gzrizS3231naYkDckmo4leeJg.jpg",
+     "alt": "Front suspension post"
     },
     {
-      "t": "carousel",
-      "images": [
-        {
-          "t": "img",
-          "src": "/assets/media/zjszlX1ZtnVe38vN9R50hou4cbE.jpg",
-          "alt": "Champion glow plugs post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/YYiNc3bcEEfUkUPOKJzGoOvvpY.jpg",
-          "alt": "Batteries post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/FAtG5wKICCaN3fSRKhaXlDN6XY.jpg",
-          "alt": "Dolz post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/5kKCK6yHgtWmEJRzo4YaqyDRQ.jpg",
-          "alt": "Osram post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/GipT5sbQJKuLnx868kYQX8Tzkkc.jpg",
-          "alt": "Mahle filters post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/YDy6kZH34WbtdSXbSWGnExrnRs.jpg",
-          "alt": "NGK post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/kNWxYMBkXKMtnrBYvtF8LhIGdyM.jpg",
-          "alt": "Moog post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/lCMH9t64AodpMiSacAJuOSh7Ws.jpg",
-          "alt": "Varta post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/wSOEReKjVrFzFeQHpXmDUouvQA.jpg",
-          "alt": "Murray post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/QKfzxdNLDaO1uJkiyuOBLVvTig.jpg",
-          "alt": "ACDelco batteries for Chevrolet post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/X89fHDGw64fqMRMYKsh7bKmrs.jpg",
-          "alt": "Chevrolet parts post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/84FpjfRDeh0fmK34nxLDJVsR30.jpg",
-          "alt": "Brakes post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/BF0OmkCjg0I6S4bSrLoCl9gWp30.jpg",
-          "alt": "Ignition post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/N1QS7OYzRQsjBVhSiXQhhxGHolw.jpg",
-          "alt": "German engineering post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/gzrizS3231naYkDckmo4leeJg.jpg",
-          "alt": "Front suspension post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/7v7gvfGuM765EiocKInoE7pOMss.jpg",
-          "alt": "Workshop tools post"
-        },
-        {
-          "t": "img",
-          "src": "/assets/media/ny2UUKLVeYYd319g9CERtOhRYMU.jpg",
-          "alt": "Brands post"
-        }
-      ]
+     "t": "img",
+     "src": "/assets/media/7v7gvfGuM765EiocKInoE7pOMss.jpg",
+     "alt": "Workshop tools post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/ny2UUKLVeYYd319g9CERtOhRYMU.jpg",
+     "alt": "Brands post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/F08o1sUcHpU266FNIhHyeoKFHw.jpg",
+     "alt": "Goicoechea logo"
     }
-  ]
+   ]
+  },
+  {
+   "t": "carousel",
+   "images": [
+    {
+     "t": "img",
+     "src": "/assets/media/zjszlX1ZtnVe38vN9R50hou4cbE.jpg",
+     "alt": "Champion glow plugs post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/YYiNc3bcEEfUkUPOKJzGoOvvpY.jpg",
+     "alt": "Batteries post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/FAtG5wKICCaN3fSRKhaXlDN6XY.jpg",
+     "alt": "Dolz post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/5kKCK6yHgtWmEJRzo4YaqyDRQ.jpg",
+     "alt": "Osram post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/GipT5sbQJKuLnx868kYQX8Tzkkc.jpg",
+     "alt": "Mahle filters post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/YDy6kZH34WbtdSXbSWGnExrnRs.jpg",
+     "alt": "NGK post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/kNWxYMBkXKMtnrBYvtF8LhIGdyM.jpg",
+     "alt": "Moog post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/lCMH9t64AodpMiSacAJuOSh7Ws.jpg",
+     "alt": "Varta post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/wSOEReKjVrFzFeQHpXmDUouvQA.jpg",
+     "alt": "Murray post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/QKfzxdNLDaO1uJkiyuOBLVvTig.jpg",
+     "alt": "ACDelco batteries for Chevrolet post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/X89fHDGw64fqMRMYKsh7bKmrs.jpg",
+     "alt": "Chevrolet parts post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/84FpjfRDeh0fmK34nxLDJVsR30.jpg",
+     "alt": "Brakes post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/BF0OmkCjg0I6S4bSrLoCl9gWp30.jpg",
+     "alt": "Ignition post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/N1QS7OYzRQsjBVhSiXQhhxGHolw.jpg",
+     "alt": "German engineering post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/gzrizS3231naYkDckmo4leeJg.jpg",
+     "alt": "Front suspension post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/7v7gvfGuM765EiocKInoE7pOMss.jpg",
+     "alt": "Workshop tools post"
+    },
+    {
+     "t": "img",
+     "src": "/assets/media/ny2UUKLVeYYd319g9CERtOhRYMU.jpg",
+     "alt": "Brands post"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "level": 3,
+   "html": "Reels"
+  },
+  {
+   "t": "p",
+   "html": "Each Reel keeps the brand post’s layout and cycles through several of the brand’s products, plus one slide for the full range. The orange Goicoechea footer stays on screen the whole time, so the shop is visible even if someone scrolls past early."
+  },
+  {
+   "t": "reels",
+   "items": [
+    [
+     "cobreq",
+     "Cobreq · Brake pads"
+    ],
+    [
+     "mahle",
+     "Mahle · Filters"
+    ],
+    [
+     "ngk",
+     "NGK · Spark plugs"
+    ],
+    [
+     "osram",
+     "Osram · Bulbs"
+    ]
+   ]
+  }
+ ]
 }

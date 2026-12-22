@@ -232,3 +232,12 @@
     set(input.value);
   });
 })();
+
+// Reels: play only while on screen
+(() => {
+  const vids = document.querySelectorAll(".reels video");
+  if (!vids.length) return;
+  if (!("IntersectionObserver" in window)) { vids.forEach((v) => { v.preload = "auto"; v.play().catch(() => {}); }); return; }
+  const io = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target; if (e.isIntersecting) { v.play().catch(() => {}); } else { v.pause(); } }), { threshold: 0.35 });
+  vids.forEach((v) => io.observe(v));
+})();
