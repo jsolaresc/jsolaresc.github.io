@@ -140,6 +140,45 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
 
 
 # ---------- home ----------
+GREETINGS = [("lineartec", "Lineartec"), ("quiscayo", "Estancia Alto de Quiscayo"), ("goicoechea", "Goicoechea"), ("solares", "Solares Consultores")]
+
+
+def greetings_html():
+    vid = lambda k, extra="": f'<video src="/assets/greetings/{k}.mp4" poster="/assets/greetings/{k}.webp" muted playsinline preload="none" {extra}></video>'
+    bars = lambda *ws: "".join(f'<i style="width:{w}%"></i>' for w in ws)
+    order = ",".join(k for k, _ in GREETINGS)
+    mail = f"""<figure class="gm gm-mail" data-reveal>
+      <div class="gm-window" aria-hidden="true">
+        <div class="gm-chrome"><span></span><span></span><span></span></div>
+        <div class="gm-head"><b class="gm-avatar"></b><div class="gm-lines">{bars(38, 24)}</div></div>
+        <div class="gm-subject">{bars(62)}</div>
+        <div class="gm-body">{bars(92, 84, 88, 46)}<span class="gm-gap"></span>{bars(90, 72)}<span class="gm-gap"></span>{bars(22, 30)}</div>
+        <div class="gm-sign">{vid("lineartec", f'data-cycle="{order}" data-start="0"')}</div>
+        <div class="gm-foot">{bars(70, 55)}</div>
+      </div>
+      <figcaption>In an email signature</figcaption>
+    </figure>"""
+    phone = f"""<figure class="gm gm-wa" data-reveal>
+      <div class="gm-phone" aria-hidden="true">
+        <div class="wa-top"><span class="wa-back"></span><b class="gm-avatar"></b><div class="gm-lines">{bars(55, 32)}</div></div>
+        <div class="wa-chat">
+          <div class="wa-in">{bars(80, 52)}<em>16:12</em></div>
+          <div class="wa-out wa-media">{vid("goicoechea", 'loop data-follow')}<div class="wa-cap">{bars(86, 40)}</div><em>16:20 <s>✓✓</s></em></div>
+          <div class="wa-in">{bars(64)}<em>16:21</em></div>
+        </div>
+        <div class="wa-input"><span>{bars(40)}</span><b></b></div>
+      </div>
+      <figcaption>On WhatsApp</figcaption>
+    </figure>"""
+    tiles = "".join(f'<figure class="gt"><div class="gt-frame">{vid(k, "loop data-autoplay")}</div><figcaption>{esc(n)}</figcaption></figure>' for k, n in GREETINGS)
+    return f"""<section class="section greetings" aria-labelledby="greetings-title">
+    <h2 class="eyebrow" id="greetings-title">Holiday email animations</h2>
+    <p class="greet-lead" data-reveal>Animated holiday greetings for diverse clients, each in its own brand style, made to close emails and to share on WhatsApp. Designed and animated in After Effects, using Claude to write expressions and speed up iterations.</p>
+    <div class="greet-context">{mail}{phone}</div>
+    <div class="greet-grid">{tiles}</div>
+  </section>"""
+
+
 def build_home(home):
     links = "".join(f'<a class="pill" href="{esc(l["href"])}"{" target=\"_blank\" rel=\"noopener\"" if l["href"].startswith("http") or l["href"].endswith(".pdf") else ""}>{l["label"]}</a>' for l in home["links"])
 
@@ -207,6 +246,8 @@ def build_home(home):
       <div class="pills" data-reveal>{links}</div>
     </div>
   </section>
+
+  {greetings_html()}
 
   <section class="section" id="projects" aria-labelledby="projects-title">
     <h2 class="eyebrow" id="projects-title">Projects</h2>

@@ -233,11 +233,30 @@
   });
 })();
 
-// Reels: play only while on screen
+// Videos that play only while on screen (Reels, holiday animations).
+// data-cycle videos move to the next animation each time one ends.
 (() => {
-  const vids = document.querySelectorAll(".reels video");
+  const vids = document.querySelectorAll(".reels video, video[data-autoplay], video[data-cycle], video[data-follow]");
   if (!vids.length) return;
-  if (!("IntersectionObserver" in window)) { vids.forEach((v) => { v.preload = "auto"; v.play().catch(() => {}); }); return; }
-  const io = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target; if (e.isIntersecting) { v.play().catch(() => {}); } else { v.pause(); } }), { threshold: 0.35 });
+  vids.forEach((v) => {
+    if (!v.dataset.cycle) return;
+    const list = v.dataset.cycle.split(",");
+    let at = +(v.dataset.start || 0);
+    v.addEventListener("ended", () => {
+      at = (at + 1) % list.length;
+      v.poster = `/assets/greetings/${list[at]}.webp`;
+      v.src = `/assets/greetings/${list[at]}.mp4`;
+      v.play().catch(() => {});
+      // the WhatsApp mockup follows the email one, two animations ahead
+      document.querySelectorAll("video[data-follow]").forEach((f) => {
+        const k = list[(at + 2) % list.length];
+        f.poster = `/assets/greetings/${k}.webp`;
+        f.src = `/assets/greetings/${k}.mp4`;
+        if (!f.dataset.off) f.play().catch(() => {});
+      });
+    });
+  });
+  if (!("IntersectionObserver" in window)) { vids.forEach((v) => v.play().catch(() => {})); return; }
+  const io = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target; if (e.isIntersecting) { delete v.dataset.off; v.play().catch(() => {}); } else { v.dataset.off = "1"; v.pause(); } }), { threshold: 0.35 });
   vids.forEach((v) => io.observe(v));
 })();
