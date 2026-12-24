@@ -1,7 +1,7 @@
 {
  "slug": "holiday-animations",
  "title": "Holiday Animations | Joaquín Solares Costa",
- "description": "Animated holiday greetings for diverse clients, each in its own brand style, made to close emails and to share on WhatsApp.",
+ "description": "Animated holiday greetings for diverse clients and teams, each in its own brand style, made to close emails and to share on WhatsApp.",
  "blocks": [
   {
    "t": "h",
@@ -14,7 +14,7 @@
   },
   {
    "t": "p",
-   "html": "Animated holiday greetings for diverse clients, each in its own brand style, made to close emails and to share on WhatsApp. Designed and animated in After Effects, using Claude to write expressions and speed up iterations."
+   "html": "Animated holiday greetings for diverse clients and teams, each in its own brand style, made to close emails and to share on WhatsApp. Designed and animated in After Effects, using Claude to write expressions and speed up iterations."
   },
   {
    "t": "greet-context"
@@ -35,7 +35,7 @@
   {
    "t": "list",
    "items": [
-    "Designed and animated a holiday greeting for each client, in its own brand style.",
+    "Designed and animated a holiday greeting for each client or team, in its own brand style.",
     "Exported each piece as a looping GIF that works in email signatures and on WhatsApp."
    ]
   },
@@ -46,7 +46,7 @@
   },
   {
    "t": "p",
-   "html": "Every client needed the same message, happy holidays and a good 2027, but in its own voice: from an industrial distributor to a cattle ranch. The pieces also had to work where people would see them: small, inside an email signature or a chat, and without sound."
+   "html": "Every client and team needed the same message, happy holidays and a good 2027, but in its own voice: from an industrial distributor to a cattle ranch, or my own UX team in the middle of a rebrand. The pieces also had to work where people would see them: small, inside an email signature or a chat, and without sound."
   },
   {
    "t": "h",
@@ -55,11 +55,11 @@
   },
   {
    "t": "p",
-   "html": "Each animation takes something from the client’s world and puts it in motion: a bearing that becomes a Christmas ornament for Lineartec, a sunrise over the field for Estancia Alto de Quiscayo, a tree drawn with brushstrokes for Goicoechea and fireworks for Solares Consultores."
+   "html": "Each animation takes something from each one’s world and puts it in motion: a bearing that becomes a Christmas ornament for Lineartec, a sunrise over the field for Estancia Alto de Quiscayo, a tree drawn with brushstrokes for Goicoechea, fireworks for Solares Consultores and, for my UX team, a mock design-tool edit where “glux” gets selected, crossed out and retyped as “Hitachux”, a nod to the company’s rebrand to Hitachi Digital."
   },
   {
    "t": "p",
-   "html": "Every piece lasts 4 to 6 seconds and loops. The message is readable from the first second, and the loop is short enough not to feel repetitive at the end of an email."
+   "html": "Every piece lasts 4 to 7 seconds and loops. The message is readable from the first second, and the loop is short enough not to feel repetitive at the end of an email."
   },
   {
    "t": "greet-grid"

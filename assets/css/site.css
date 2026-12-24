@@ -434,7 +434,7 @@ figure.media:hover img { transform: scale(1.025); }
 .wa-input span { flex: 1; padding: 6px 14px; border-radius: 20px; background: #fff; }
 .wa-input span i { height: 7px; margin: 4px 0; background: #e3dfda; }
 .wa-input b { width: 34px; height: 34px; border-radius: 50%; background: #9f968d; }
-.greet-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+.greet-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
 .gt { margin: 0; }
 .gt-frame { aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #f4f2f0; }
 .gt-frame video { width: 100%; height: 100%; display: block; object-fit: cover; }
