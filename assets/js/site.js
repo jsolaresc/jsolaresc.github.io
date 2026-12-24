@@ -236,30 +236,47 @@
   });
 })();
 
-// Videos that play only while on screen (Reels, holiday animations).
-// data-cycle videos move to the next animation each time one ends.
+// Videos that play only while on screen (Reels, card covers, holiday grid)
 (() => {
-  const vids = document.querySelectorAll(".reels video, video[data-autoplay], video[data-cycle], video[data-follow]");
+  const vids = document.querySelectorAll(".reels video, video[data-autoplay]");
   if (!vids.length) return;
-  vids.forEach((v) => {
-    if (!v.dataset.cycle) return;
-    const list = v.dataset.cycle.split(",");
-    let at = +(v.dataset.start || 0);
-    v.addEventListener("ended", () => {
-      at = (at + 1) % list.length;
-      v.poster = `/assets/greetings/${list[at]}.webp`;
-      v.src = `/assets/greetings/${list[at]}.mp4`;
-      v.play().catch(() => {});
-      // the WhatsApp mockup follows the email one, two animations ahead
-      document.querySelectorAll("video[data-follow]").forEach((f) => {
-        const k = list[(at + 2) % list.length];
-        f.poster = `/assets/greetings/${k}.webp`;
-        f.src = `/assets/greetings/${k}.mp4`;
-        if (!f.dataset.off) f.play().catch(() => {});
-      });
-    });
-  });
   if (!("IntersectionObserver" in window)) { vids.forEach((v) => v.play().catch(() => {})); return; }
-  const io = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target; if (e.isIntersecting) { delete v.dataset.off; v.play().catch(() => {}); } else { v.dataset.off = "1"; v.pause(); } }), { threshold: 0.35 });
+  const io = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target; if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: 0.35 });
   vids.forEach((v) => io.observe(v));
+})();
+
+// Holiday Animations: the desktop mockup switches channel (email, Slack, Google Chat)
+// to match where each animation was shared; the phone shows the WhatsApp ones.
+(() => {
+  const box = document.querySelector("[data-greet]");
+  if (!box) return;
+  const desk = box.querySelector(".gm-desk");
+  const slots = Object.fromEntries([...box.querySelectorAll(".g-slot")].map((v) => [v.dataset.ch, v]));
+  const wa = box.querySelector(".wa-vid");
+  const seq = [["lineartec", "mail"], ["snap", "slack"], ["quiscayo", "mail"], ["glux", "gchat"], ["goicoechea", "mail"], ["solares", "mail"]];
+  const phone = ["goicoechea", "solares", "lineartec", "quiscayo"];
+  const src = (k) => `/assets/greetings/${k}`;
+  let i = 0, p = 0, on = false;
+  const set = (v, k) => { v.poster = src(k) + ".webp"; v.src = src(k) + ".mp4"; };
+  const showDesk = () => {
+    const [k, ch] = seq[i];
+    Object.values(slots).forEach((v) => { if (v.dataset.ch !== ch) v.pause(); });
+    set(slots[ch], k);
+    desk.dataset.channel = ch;
+    if (on) slots[ch].play().catch(() => {});
+  };
+  const showPhone = () => {
+    if (phone[p] === seq[i][0]) p = (p + 1) % phone.length;
+    set(wa, phone[p]);
+    if (on) wa.play().catch(() => {});
+  };
+  Object.values(slots).forEach((v) => v.addEventListener("ended", () => {
+    i = (i + 1) % seq.length;
+    p = (p + 1) % phone.length;
+    showDesk(); showPhone();
+  }));
+  showDesk(); showPhone();
+  const run = (yes) => { on = yes; const v = slots[seq[i][1]]; if (yes) { v.play().catch(() => {}); wa.play().catch(() => {}); } else { v.pause(); wa.pause(); } };
+  if (!("IntersectionObserver" in window)) return run(true);
+  new IntersectionObserver((es) => run(es[0].isIntersecting), { threshold: 0.3 }).observe(box);
 })();

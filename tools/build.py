@@ -163,32 +163,54 @@ def card_pic(c):
 
 
 def greet_context():
-    order = ",".join(k for k, _ in GREETINGS)
+    """Desktop mockup that changes channel with each animation (email, Slack, Google Chat) and a WhatsApp phone."""
     bars = _gbars
-    mail = f"""<figure class="gm gm-mail">
+    slot = lambda ch: f'<video class="g-slot" data-ch="{ch}" muted playsinline preload="none"></video>'
+    mail = f"""<div class="skin skin-mail" data-skin="mail">
+          <div class="gm-head"><b class="gm-avatar"></b><div class="gm-lines">{bars(38, 24)}</div></div>
+          <div class="gm-subject">{bars(62)}</div>
+          <div class="gm-body">{bars(92, 84, 88, 46)}<span class="gm-gap"></span>{bars(90, 72)}<span class="gm-gap"></span>{bars(22, 30)}</div>
+          <div class="gm-sign">{slot("mail")}</div>
+          <div class="gm-foot">{bars(70, 55)}</div>
+        </div>"""
+    slack = f"""<div class="skin skin-slack" data-skin="slack">
+          <aside class="sl-side"><b></b>{bars(70, 55, 62, 48, 66)}</aside>
+          <div class="sl-main">
+            <div class="sl-head"><span>#</span>{bars(28)}</div>
+            <div class="sl-msg"><b></b><div>{bars(22)}{bars(80, 46)}</div></div>
+            <div class="sl-msg"><b></b><div>{bars(18)}{bars(36)}<div class="sl-media">{slot("slack")}</div></div></div>
+            <div class="sl-input">{bars(30)}</div>
+          </div>
+        </div>"""
+    gchat = f"""<div class="skin skin-gchat" data-skin="gchat">
+          <div class="gc-head"><b class="gm-avatar"></b><div class="gm-lines">{bars(30, 18)}</div></div>
+          <div class="gc-chat">
+            <div class="gc-in">{bars(84, 50)}</div>
+            <div class="gc-out"><div class="gc-media">{slot("gchat")}</div></div>
+            <div class="gc-in">{bars(60)}</div>
+          </div>
+          <div class="gc-input">{bars(34)}</div>
+        </div>"""
+    desk = f"""<figure class="gm gm-desk" data-channel="mail">
       <div class="gm-window" aria-hidden="true">
         <div class="gm-chrome"><span></span><span></span><span></span></div>
-        <div class="gm-head"><b class="gm-avatar"></b><div class="gm-lines">{bars(38, 24)}</div></div>
-        <div class="gm-subject">{bars(62)}</div>
-        <div class="gm-body">{bars(92, 84, 88, 46)}<span class="gm-gap"></span>{bars(90, 72)}<span class="gm-gap"></span>{bars(22, 30)}</div>
-        <div class="gm-sign">{_gvid("lineartec", f'data-cycle="{order}" data-start="0"')}</div>
-        <div class="gm-foot">{bars(70, 55)}</div>
+        <div class="skins">{mail}{slack}{gchat}</div>
       </div>
-      <figcaption>In an email signature</figcaption>
+      <figcaption><span data-cap="mail">In an email signature</span><span data-cap="slack">On Slack</span><span data-cap="gchat">On Google Chat</span></figcaption>
     </figure>"""
     phone = f"""<figure class="gm gm-wa">
       <div class="gm-phone" aria-hidden="true">
         <div class="wa-top"><span class="wa-back"></span><b class="gm-avatar"></b><div class="gm-lines">{bars(55, 32)}</div></div>
         <div class="wa-chat">
           <div class="wa-in">{bars(80, 52)}<em>16:12</em></div>
-          <div class="wa-out wa-media">{_gvid("goicoechea", 'loop data-follow')}<div class="wa-cap">{bars(86, 40)}</div><em>16:20 <s>✓✓</s></em></div>
+          <div class="wa-out wa-media"><video class="wa-vid" muted playsinline loop preload="none"></video><div class="wa-cap">{bars(86, 40)}</div><em>16:20 <s>✓✓</s></em></div>
           <div class="wa-in">{bars(64)}<em>16:21</em></div>
         </div>
         <div class="wa-input"><span>{bars(40)}</span><b></b></div>
       </div>
       <figcaption>On WhatsApp</figcaption>
     </figure>"""
-    return f'<div class="greet-context">{mail}{phone}</div>'
+    return f'<div class="greet-context" data-greet>{desk}{phone}</div>'
 
 
 def greet_grid():

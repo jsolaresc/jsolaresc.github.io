@@ -448,3 +448,48 @@ figure.media:hover img { transform: scale(1.025); }
 .card .pic video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease); }
 .card:hover .pic video { transform: scale(1.09); }
 @media (prefers-reduced-motion: reduce) { .card .pic video { transition: none; } }
+
+/* Holiday Animations: desktop mockup changes channel */
+.skins { display: grid; }
+.skin { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .45s var(--ease), visibility 0s linear .45s; }
+.gm-desk[data-channel="mail"] .skin-mail, .gm-desk[data-channel="slack"] .skin-slack, .gm-desk[data-channel="gchat"] .skin-gchat { opacity: 1; visibility: visible; transition: opacity .45s var(--ease); }
+.gm-desk figcaption span { display: none; }
+.gm-desk[data-channel="mail"] [data-cap="mail"], .gm-desk[data-channel="slack"] [data-cap="slack"], .gm-desk[data-channel="gchat"] [data-cap="gchat"] { display: inline; }
+.skin-mail { align-self: start; }
+/* Slack */
+.skin-slack { display: grid; grid-template-columns: 26% 1fr; min-height: 100%; }
+.sl-side { background: #4a154b; padding: 16px 14px; }
+.sl-side b { display: block; width: 28px; height: 28px; border-radius: 8px; background: rgba(255,255,255,.35); margin-bottom: 18px; }
+.sl-side i { background: rgba(255,255,255,.28) !important; height: 7px !important; margin: 12px 0 !important; }
+.sl-main { display: flex; flex-direction: column; padding: 0 0 14px; }
+.sl-head { display: flex; align-items: center; gap: 6px; padding: 12px 20px; border-bottom: 1px solid var(--line-strong); }
+.sl-head span { font: 700 15px var(--body); color: #9f968d; }
+.sl-head i { flex: 1; max-width: 120px; height: 9px !important; background: #c9c3bc !important; margin: 0 !important; }
+.sl-msg { display: flex; gap: 10px; padding: 14px 20px 0; }
+.sl-msg > b { flex: none; width: 32px; height: 32px; border-radius: 6px; background: #d8d3ce; }
+.sl-msg > div { flex: 1; min-width: 0; }
+.sl-msg > div > i:first-child { background: #b5afa8; height: 8px; }
+.sl-media { margin-top: 8px; }
+.sl-media video { display: block; width: min(100%, 380px); aspect-ratio: 16 / 9; border-radius: 6px; background: #f4f2f0; }
+.sl-input { margin: auto 20px 0; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 8px; }
+.sl-input i { height: 7px; margin: 3px 0; background: #e3dfda; }
+/* Google Chat */
+.skin-gchat { display: flex; flex-direction: column; min-height: 100%; }
+.gc-head { display: flex; align-items: center; gap: 12px; padding: 14px 22px; border-bottom: 1px solid var(--line-strong); }
+.gc-chat { display: flex; flex-direction: column; gap: 10px; padding: 18px 22px; }
+.gc-in { align-self: flex-start; width: 55%; padding: 8px 14px; border-radius: 16px 16px 16px 4px; background: #f1f3f4; }
+.gc-in i { height: 7px; background: #d0ccc8; }
+.gc-out { align-self: flex-end; width: min(78%, 400px); padding: 6px; border-radius: 16px 16px 4px 16px; background: #d3e3fd; }
+.gc-media video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; background: #f4f2f0; }
+.gc-input { margin: auto 22px 18px; padding: 10px 16px; border-radius: 24px; background: #f1f3f4; }
+.gc-input i { height: 7px; margin: 2px 0; background: #dcd8d4; }
+@media (max-width: 700px) {
+  .skin-slack { grid-template-columns: 16% 1fr; }
+  .sl-side { padding: 14px 8px; }
+  .sl-side i { display: none !important; }
+  .sl-side b { width: 22px; height: 22px; margin: 0 auto; }
+  .sl-msg, .sl-head { padding-left: 14px; padding-right: 14px; }
+  .sl-input { margin-left: 14px; margin-right: 14px; }
+  .gc-head, .gc-chat { padding-left: 16px; padding-right: 16px; }
+  .gc-input { margin-left: 16px; margin-right: 16px; }
+}

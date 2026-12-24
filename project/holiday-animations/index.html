@@ -5,12 +5,12 @@
 <script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Holiday Animations | Joaquín Solares Costa</title>
-<meta name="description" content="Animated holiday greetings for diverse clients and teams, each in its own brand style, made to close emails and to share on WhatsApp.">
+<meta name="description" content="Animated holiday greetings for diverse clients and teams, each in its own brand style, shared by email, WhatsApp, Slack and Google Chat.">
 <link rel="canonical" href="https://jsolaresc.github.io/project/holiday-animations/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Joaquín Solares Costa">
 <meta property="og:title" content="Holiday Animations | Joaquín Solares Costa">
-<meta property="og:description" content="Animated holiday greetings for diverse clients and teams, each in its own brand style, made to close emails and to share on WhatsApp.">
+<meta property="og:description" content="Animated holiday greetings for diverse clients and teams, each in its own brand style, shared by email, WhatsApp, Slack and Google Chat.">
 <meta property="og:url" content="https://jsolaresc.github.io/project/holiday-animations/">
 <meta property="og:image" content="https://jsolaresc.github.io/assets/og/holiday-animations.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/assets/favicon-black.png">
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=1d2f79e3">
+<link rel="stylesheet" href="/assets/css/site.css?v=cb231e27">
 
 </head>
 <body>
@@ -39,24 +39,42 @@
     <h1>Holiday Animations</h1>
     <p class="tags">Motion · Email · Branding</p>
   </header>
-  <div class="case-intro"><p>Animated holiday greetings for diverse clients and teams, each in its own brand style, made to close emails and to share on WhatsApp. Designed and animated in After Effects, using Claude to write expressions and speed up iterations.</p></div>
+  <div class="case-intro"><p>Animated holiday greetings for diverse clients and teams, each in its own brand style, shared by email, WhatsApp, Slack and Google Chat. Designed and animated in After Effects, using Claude to write expressions and speed up iterations.</p></div>
   <article class="case-body">
-<div class="greet-context"><figure class="gm gm-mail">
+<div class="greet-context" data-greet><figure class="gm gm-desk" data-channel="mail">
       <div class="gm-window" aria-hidden="true">
         <div class="gm-chrome"><span></span><span></span><span></span></div>
-        <div class="gm-head"><b class="gm-avatar"></b><div class="gm-lines"><i style="width:38%"></i><i style="width:24%"></i></div></div>
-        <div class="gm-subject"><i style="width:62%"></i></div>
-        <div class="gm-body"><i style="width:92%"></i><i style="width:84%"></i><i style="width:88%"></i><i style="width:46%"></i><span class="gm-gap"></span><i style="width:90%"></i><i style="width:72%"></i><span class="gm-gap"></span><i style="width:22%"></i><i style="width:30%"></i></div>
-        <div class="gm-sign"><video src="/assets/greetings/lineartec.mp4" poster="/assets/greetings/lineartec.webp" muted playsinline preload="none" data-cycle="lineartec,quiscayo,goicoechea,solares,glux,snap" data-start="0"></video></div>
-        <div class="gm-foot"><i style="width:70%"></i><i style="width:55%"></i></div>
+        <div class="skins"><div class="skin skin-mail" data-skin="mail">
+          <div class="gm-head"><b class="gm-avatar"></b><div class="gm-lines"><i style="width:38%"></i><i style="width:24%"></i></div></div>
+          <div class="gm-subject"><i style="width:62%"></i></div>
+          <div class="gm-body"><i style="width:92%"></i><i style="width:84%"></i><i style="width:88%"></i><i style="width:46%"></i><span class="gm-gap"></span><i style="width:90%"></i><i style="width:72%"></i><span class="gm-gap"></span><i style="width:22%"></i><i style="width:30%"></i></div>
+          <div class="gm-sign"><video class="g-slot" data-ch="mail" muted playsinline preload="none"></video></div>
+          <div class="gm-foot"><i style="width:70%"></i><i style="width:55%"></i></div>
+        </div><div class="skin skin-slack" data-skin="slack">
+          <aside class="sl-side"><b></b><i style="width:70%"></i><i style="width:55%"></i><i style="width:62%"></i><i style="width:48%"></i><i style="width:66%"></i></aside>
+          <div class="sl-main">
+            <div class="sl-head"><span>#</span><i style="width:28%"></i></div>
+            <div class="sl-msg"><b></b><div><i style="width:22%"></i><i style="width:80%"></i><i style="width:46%"></i></div></div>
+            <div class="sl-msg"><b></b><div><i style="width:18%"></i><i style="width:36%"></i><div class="sl-media"><video class="g-slot" data-ch="slack" muted playsinline preload="none"></video></div></div></div>
+            <div class="sl-input"><i style="width:30%"></i></div>
+          </div>
+        </div><div class="skin skin-gchat" data-skin="gchat">
+          <div class="gc-head"><b class="gm-avatar"></b><div class="gm-lines"><i style="width:30%"></i><i style="width:18%"></i></div></div>
+          <div class="gc-chat">
+            <div class="gc-in"><i style="width:84%"></i><i style="width:50%"></i></div>
+            <div class="gc-out"><div class="gc-media"><video class="g-slot" data-ch="gchat" muted playsinline preload="none"></video></div></div>
+            <div class="gc-in"><i style="width:60%"></i></div>
+          </div>
+          <div class="gc-input"><i style="width:34%"></i></div>
+        </div></div>
       </div>
-      <figcaption>In an email signature</figcaption>
+      <figcaption><span data-cap="mail">In an email signature</span><span data-cap="slack">On Slack</span><span data-cap="gchat">On Google Chat</span></figcaption>
     </figure><figure class="gm gm-wa">
       <div class="gm-phone" aria-hidden="true">
         <div class="wa-top"><span class="wa-back"></span><b class="gm-avatar"></b><div class="gm-lines"><i style="width:55%"></i><i style="width:32%"></i></div></div>
         <div class="wa-chat">
           <div class="wa-in"><i style="width:80%"></i><i style="width:52%"></i><em>16:12</em></div>
-          <div class="wa-out wa-media"><video src="/assets/greetings/goicoechea.mp4" poster="/assets/greetings/goicoechea.webp" muted playsinline preload="none" loop data-follow></video><div class="wa-cap"><i style="width:86%"></i><i style="width:40%"></i></div><em>16:20 <s>✓✓</s></em></div>
+          <div class="wa-out wa-media"><video class="wa-vid" muted playsinline loop preload="none"></video><div class="wa-cap"><i style="width:86%"></i><i style="width:40%"></i></div><em>16:20 <s>✓✓</s></em></div>
           <div class="wa-in"><i style="width:64%"></i><em>16:21</em></div>
         </div>
         <div class="wa-input"><span><i style="width:40%"></i></span><b></b></div>
@@ -65,7 +83,7 @@
     </figure></div>
 <h3>Project summary</h3>
 <p class="summary-date">December 2026</p>
-<div class="summary-cols"><div class="col wide"><p>My contribution:</p><ul><li>Designed and animated a holiday greeting for each client or team, in its own brand style.</li><li>Exported each piece as a looping GIF that works in email signatures and on WhatsApp.</li></ul></div></div>
+<div class="summary-cols"><div class="col wide"><p>My contribution:</p><ul><li>Designed and animated a holiday greeting for each client or team, in its own brand style.</li><li>Exported each piece as a looping GIF for the channel where it was shared: email signatures, WhatsApp, Slack or Google Chat.</li></ul></div></div>
 <h3>The Challenge</h3>
 <p>Every client and team needed the same message, happy holidays and a good 2027, but in its own voice: from an industrial distributor to a cattle ranch, or my own UX team in the middle of a rebrand. The pieces also had to work where people would see them: small, inside an email signature or a chat, and without sound.</p>
 <h3>The Design Process</h3>
@@ -85,7 +103,7 @@
     <ul><li><a href="https://www.linkedin.com/in/jsolaresc/" target="_blank" rel="noopener">LinkedIn<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li><li><a href="/cv/Joaquin-Solares-Costa-CV-EN.pdf" target="_blank" rel="noopener">Resume<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li><li><a href="mailto:jsolaresc@hotmail.com">Email<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li></ul>
   </div>
 </footer>
-<script src="/assets/js/site.js?v=547fe9b3" defer></script>
+<script src="/assets/js/site.js?v=744f9066" defer></script>
 
 </body>
 </html>

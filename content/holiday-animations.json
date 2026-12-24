@@ -1,7 +1,7 @@
 {
  "slug": "holiday-animations",
  "title": "Holiday Animations | Joaquín Solares Costa",
- "description": "Animated holiday greetings for diverse clients and teams, each in its own brand style, made to close emails and to share on WhatsApp.",
+ "description": "Animated holiday greetings for diverse clients and teams, each in its own brand style, shared by email, WhatsApp, Slack and Google Chat.",
  "blocks": [
   {
    "t": "h",
@@ -14,7 +14,7 @@
   },
   {
    "t": "p",
-   "html": "Animated holiday greetings for diverse clients and teams, each in its own brand style, made to close emails and to share on WhatsApp. Designed and animated in After Effects, using Claude to write expressions and speed up iterations."
+   "html": "Animated holiday greetings for diverse clients and teams, each in its own brand style, shared by email, WhatsApp, Slack and Google Chat. Designed and animated in After Effects, using Claude to write expressions and speed up iterations."
   },
   {
    "t": "greet-context"
@@ -36,7 +36,7 @@
    "t": "list",
    "items": [
     "Designed and animated a holiday greeting for each client or team, in its own brand style.",
-    "Exported each piece as a looping GIF that works in email signatures and on WhatsApp."
+    "Exported each piece as a looping GIF for the channel where it was shared: email signatures, WhatsApp, Slack or Google Chat."
    ]
   },
   {
