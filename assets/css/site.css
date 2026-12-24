@@ -395,8 +395,8 @@ figure.media:hover img { transform: scale(1.025); }
 .reel figcaption { margin-top: 10px; font-size: 14px; color: var(--accent); }
 @media (max-width: 700px) { .case-body .reels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
 
-/* Holiday email animations (home, between intro and projects) */
-.greet-lead { max-width: 760px; font-size: 17px; line-height: 1.6; color: var(--text); margin: 0 0 32px; }
+/* Holiday Animations case: email + WhatsApp mockups and grid */
+.case-body .greet-context { margin: 8px 0 0; }
 .greet-context { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 24px; align-items: end; }
 .gm { margin: 0; }
 .gm figcaption, .gt figcaption { margin-top: 12px; font-size: 14px; color: var(--accent); }
@@ -441,7 +441,10 @@ figure.media:hover img { transform: scale(1.025); }
 @media (max-width: 860px) { .greet-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) {
   .greet-context { grid-template-columns: 1fr; gap: 40px; }
-  .greet-lead { font-size: 16px; margin-bottom: 24px; }
   .gm-head, .gm-subject, .gm-body, .gm-sign, .gm-foot { padding-left: 16px; padding-right: 16px; }
   .greet-grid { gap: 12px; margin-top: 32px; }
 }
+
+.card .pic video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease); }
+.card:hover .pic video { transform: scale(1.09); }
+@media (prefers-reduced-motion: reduce) { .card .pic video { transition: none; } }

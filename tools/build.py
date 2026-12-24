@@ -18,7 +18,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://jsolaresc.github.io"
-ORDER = ["banking-platform", "jarvis", "artume", "up", "workflow-app-features", "yeti", "cui-cronos", "lineartec", "goicoechea", "tatuajes-neuron"]
+ORDER = ["banking-platform", "jarvis", "artume", "up", "workflow-app-features", "yeti", "cui-cronos", "lineartec", "holiday-animations", "goicoechea", "tatuajes-neuron"]
 MAX_W = 2400
 
 esc = lambda s: html.escape(s or "", quote=True)
@@ -141,42 +141,50 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
 
 # ---------- home ----------
 GREETINGS = [("lineartec", "Lineartec"), ("quiscayo", "Estancia Alto de Quiscayo"), ("goicoechea", "Goicoechea"), ("solares", "Solares Consultores")]
+_gvid = lambda k, extra="": f'<video src="/assets/greetings/{k}.mp4" poster="/assets/greetings/{k}.webp" muted playsinline preload="none" {extra}></video>'
+_gbars = lambda *ws: "".join(f'<i style="width:{w}%"></i>' for w in ws)
 
 
-def greetings_html():
-    vid = lambda k, extra="": f'<video src="/assets/greetings/{k}.mp4" poster="/assets/greetings/{k}.webp" muted playsinline preload="none" {extra}></video>'
-    bars = lambda *ws: "".join(f'<i style="width:{w}%"></i>' for w in ws)
+def card_pic(c):
+    """Card cover: a looping video when the card has one, otherwise the image."""
+    if c.get("video"):
+        url, w, h, _ = media("/assets/media/" + c["image"])
+        return f'<video src="{c["video"]}" poster="{url}" muted loop playsinline preload="none" data-autoplay aria-label="{esc(c["alt"])}"></video>'
+    return img_tag("/assets/media/" + c["image"], c["alt"])
+
+
+def greet_context():
     order = ",".join(k for k, _ in GREETINGS)
-    mail = f"""<figure class="gm gm-mail" data-reveal>
+    bars = _gbars
+    mail = f"""<figure class="gm gm-mail">
       <div class="gm-window" aria-hidden="true">
         <div class="gm-chrome"><span></span><span></span><span></span></div>
         <div class="gm-head"><b class="gm-avatar"></b><div class="gm-lines">{bars(38, 24)}</div></div>
         <div class="gm-subject">{bars(62)}</div>
         <div class="gm-body">{bars(92, 84, 88, 46)}<span class="gm-gap"></span>{bars(90, 72)}<span class="gm-gap"></span>{bars(22, 30)}</div>
-        <div class="gm-sign">{vid("lineartec", f'data-cycle="{order}" data-start="0"')}</div>
+        <div class="gm-sign">{_gvid("lineartec", f'data-cycle="{order}" data-start="0"')}</div>
         <div class="gm-foot">{bars(70, 55)}</div>
       </div>
       <figcaption>In an email signature</figcaption>
     </figure>"""
-    phone = f"""<figure class="gm gm-wa" data-reveal>
+    phone = f"""<figure class="gm gm-wa">
       <div class="gm-phone" aria-hidden="true">
         <div class="wa-top"><span class="wa-back"></span><b class="gm-avatar"></b><div class="gm-lines">{bars(55, 32)}</div></div>
         <div class="wa-chat">
           <div class="wa-in">{bars(80, 52)}<em>16:12</em></div>
-          <div class="wa-out wa-media">{vid("goicoechea", 'loop data-follow')}<div class="wa-cap">{bars(86, 40)}</div><em>16:20 <s>✓✓</s></em></div>
+          <div class="wa-out wa-media">{_gvid("goicoechea", 'loop data-follow')}<div class="wa-cap">{bars(86, 40)}</div><em>16:20 <s>✓✓</s></em></div>
           <div class="wa-in">{bars(64)}<em>16:21</em></div>
         </div>
         <div class="wa-input"><span>{bars(40)}</span><b></b></div>
       </div>
       <figcaption>On WhatsApp</figcaption>
     </figure>"""
-    tiles = "".join(f'<figure class="gt"><div class="gt-frame">{vid(k, "loop data-autoplay")}</div><figcaption>{esc(n)}</figcaption></figure>' for k, n in GREETINGS)
-    return f"""<section class="section greetings" aria-labelledby="greetings-title">
-    <h2 class="eyebrow" id="greetings-title">Holiday email animations</h2>
-    <p class="greet-lead" data-reveal>Animated holiday greetings for diverse clients, each in its own brand style, made to close emails and to share on WhatsApp. Designed and animated in After Effects, using Claude to write expressions and speed up iterations.</p>
-    <div class="greet-context">{mail}{phone}</div>
-    <div class="greet-grid">{tiles}</div>
-  </section>"""
+    return f'<div class="greet-context">{mail}{phone}</div>'
+
+
+def greet_grid():
+    tiles = "".join(f'<figure class="gt"><div class="gt-frame">{_gvid(k, "loop data-autoplay")}</div><figcaption>{esc(n)}</figcaption></figure>' for k, n in GREETINGS)
+    return f'<div class="greet-grid">{tiles}</div>'
 
 
 def build_home(home):
@@ -186,7 +194,7 @@ def build_home(home):
         flags = " ".join(f'data-{k.lower() if k in ("product", "graphic") else k}="{str(c[k]).lower()}"' for k in ("product", "graphic", "featured"))
         flags += f' data-featured-product="{str(c["featuredProduct"]).lower()}" data-featured-graphic="{str(c["featuredGraphic"]).lower()}"'
         return f'''<a class="card{" big" if big else ""}" data-reveal href="/project/{c["slug"]}/" {flags}>
-        <div class="pic">{img_tag("/assets/media/" + c["image"], c["alt"])}</div>
+        <div class="pic">{card_pic(c)}</div>
         <h3>{esc(c["title"])}</h3><p>{esc(c["subtitle"])}</p></a>'''
 
     cards = home["cards"]
@@ -246,8 +254,6 @@ def build_home(home):
       <div class="pills" data-reveal>{links}</div>
     </div>
   </section>
-
-  {greetings_html()}
 
   <section class="section" id="projects" aria-labelledby="projects-title">
     <h2 class="eyebrow" id="projects-title">Projects</h2>
@@ -443,6 +449,10 @@ def build_case(c, home):
             prev_srcs = {x["src"] for x in blocks[i - 1]["images"]} if i and blocks[i - 1]["t"] == "carousel" else set()
             if b["images"] and not srcs <= prev_srcs:
                 out.append(carousel(b["images"]))
+        elif t == "greet-context":
+            out.append(greet_context())
+        elif t == "greet-grid":
+            out.append(greet_grid())
         elif t == "reels":
             figs = "".join(f'<figure class="reel"><div class="reel-frame"><video src="/assets/reels/goico-{k}.mp4" poster="/assets/reels/goico-{k}.webp" muted loop playsinline preload="none" aria-label="{esc(cap)} Reel"></video></div><figcaption>{esc(cap)}</figcaption></figure>' for k, cap in b["items"])
             out.append(f'<div class="reels">{figs}</div>')
