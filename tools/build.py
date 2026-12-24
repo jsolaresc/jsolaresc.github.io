@@ -214,7 +214,8 @@ def greet_context():
 
 
 def greet_grid():
-    tiles = "".join(f'<figure class="gt"><div class="gt-frame">{_gvid(k, "loop data-autoplay")}</div><figcaption>{esc(n)}</figcaption></figure>' for k, n in GREETINGS)
+    native = {"glux": 800, "rona-v2": 960}  # GIF widths; the rest are 640 px
+    tiles = "".join(f'<figure class="gt"><div class="gt-frame">{_gvid(k, f"loop data-autoplay data-w={native.get(k, 640)} aria-label=\"{esc(n)}\"")}</div><figcaption>{esc(n)}</figcaption></figure>' for k, n in GREETINGS)
     return f'<div class="greet-grid">{tiles}</div>'
 
 

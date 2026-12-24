@@ -193,24 +193,34 @@
   });
 
   // Image viewer: click any image in a case study to see it large
-  const zoomables = [...document.querySelectorAll(".case-body figure.media img, .case-body .grid .media img, .case-body .carousel .slide img")];
+  const zoomables = [...document.querySelectorAll(".case-body figure.media img, .case-body .grid .media img, .case-body .carousel .slide img, .greet-grid video")];
   if (zoomables.length) {
     const chev = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
     const dlg = document.createElement("dialog");
     dlg.className = "viewer";
     dlg.setAttribute("aria-label", "Image viewer");
-    dlg.innerHTML = `<span class="v-count"></span><button type="button" class="v-close" aria-label="Close">×</button><button type="button" class="v-prev" aria-label="Previous">${chev("M15 18l-6-6 6-6")}</button><img alt=""><button type="button" class="v-next" aria-label="Next">${chev("M9 18l6-6-6-6")}</button><p class="v-cap"></p>`;
+    dlg.innerHTML = `<span class="v-count"></span><button type="button" class="v-close" aria-label="Close">×</button><button type="button" class="v-prev" aria-label="Previous">${chev("M15 18l-6-6 6-6")}</button><img alt=""><video muted loop playsinline hidden></video><button type="button" class="v-next" aria-label="Next">${chev("M9 18l6-6-6-6")}</button><p class="v-cap"></p>`;
     document.body.append(dlg);
-    const big = dlg.querySelector("img"), cap = dlg.querySelector(".v-cap"), count = dlg.querySelector(".v-count");
+    const big = dlg.querySelector("img"), vid = dlg.querySelector("video"), cap = dlg.querySelector(".v-cap"), count = dlg.querySelector(".v-count");
     const one = zoomables.length === 1;
     dlg.querySelector(".v-prev").hidden = dlg.querySelector(".v-next").hidden = one;
     let at = 0;
     const open = (i) => {
       at = (i + zoomables.length) % zoomables.length;
       const im = zoomables[at];
-      big.src = im.currentSrc || im.src;
-      big.alt = im.alt;
-      cap.textContent = im.alt;
+      const isVid = im.tagName === "VIDEO";
+      big.hidden = isVid; vid.hidden = !isVid;
+      if (isVid) {
+        // never wider than ~1.3x the original, so it doesn't pixelate
+        vid.style.maxWidth = `min(${Math.round(+im.dataset.w * 1.3)}px, calc(100vw - 150px))`;
+        vid.poster = im.poster; vid.src = im.currentSrc || im.src; vid.play().catch(() => {});
+        cap.textContent = im.getAttribute("aria-label") || "";
+      } else {
+        vid.pause();
+        big.src = im.currentSrc || im.src;
+        big.alt = im.alt;
+        cap.textContent = im.alt;
+      }
       count.textContent = one ? "" : `${at + 1} / ${zoomables.length}`;
       if (!dlg.open) dlg.showModal();
     };
@@ -221,6 +231,7 @@
       im.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(i); } });
     });
     dlg.querySelector(".v-close").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("close", () => vid.pause());
     dlg.querySelector(".v-prev").addEventListener("click", () => open(at - 1));
     dlg.querySelector(".v-next").addEventListener("click", () => open(at + 1));
     dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
