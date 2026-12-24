@@ -149,7 +149,7 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
 
 
 # ---------- home ----------
-GREETINGS = [("lineartec", "Lineartec"), ("quiscayo", "Estancia Alto de Quiscayo"), ("goicoechea", "Goicoechea"), ("solares", "Solares Consultores"), ("glux", "My UX team · GlobalLogic → Hitachi Digital")]
+GREETINGS = [("lineartec", "Lineartec"), ("quiscayo", "Estancia Alto de Quiscayo"), ("goicoechea", "Goicoechea"), ("solares", "Solares Consultores"), ("glux", "My UX team · GlobalLogic → Hitachi Digital"), ("snap", "IAE team · Snap Inc.")]
 _gvid = lambda k, extra="": f'<video src="/assets/greetings/{k}.mp4" poster="/assets/greetings/{k}.webp" muted playsinline preload="none" {extra}></video>'
 _gbars = lambda *ws: "".join(f'<i style="width:{w}%"></i>' for w in ws)
 
