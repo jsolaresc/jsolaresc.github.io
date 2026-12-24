@@ -73,7 +73,7 @@ main { padding-top: 136px; }
 .tab[aria-pressed="true"] { font-weight: 700; color: var(--accent); }
 .tab span { font-size: .85em; opacity: .8; }
 .cards { display: flex; flex-direction: column; gap: 28px; margin-top: 28px; }
-.cards .top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.cards .top { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); gap: 24px; }
 .cards .rest { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 20px; }
 .cards .top:empty, .cards .rest:empty { display: none; }
 .card { display: block; min-width: 0; text-decoration: none; }

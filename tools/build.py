@@ -192,13 +192,13 @@ def build_home(home):
 
     def card(c, big):
         flags = " ".join(f'data-{k.lower() if k in ("product", "graphic") else k}="{str(c[k]).lower()}"' for k in ("product", "graphic", "featured"))
-        flags += f' data-featured-product="{str(c["featuredProduct"]).lower()}" data-featured-graphic="{str(c["featuredGraphic"]).lower()}"'
+        flags += f' data-featured-product="{str(c["featuredProduct"]).lower()}" data-featured-graphic="{str(c["featuredGraphic"]).lower()}" data-graphic-order="{c.get("graphicOrder", 9)}"'
         return f'''<a class="card{" big" if big else ""}" data-reveal href="/project/{c["slug"]}/" {flags}>
         <div class="pic">{card_pic(c)}</div>
         <h3>{esc(c["title"])}</h3><p>{esc(c["subtitle"])}</p></a>'''
 
     cards = home["cards"]
-    top = [c for c in cards if c["featured"]][:2]
+    top = [c for c in cards if c["featured"]][:3]
     rest = [c for c in cards if c not in top]
     counts = {"all": len(cards), "product": sum(c["product"] for c in cards), "graphic": sum(c["graphic"] for c in cards)}
     tabs = "".join(f'<button type="button" class="tab" data-tab="{k}" aria-pressed="{str(k == "all").lower()}">{esc(v)} <span>{counts[k]}</span></button>' for k, v in home["tabs"].items())
@@ -259,7 +259,7 @@ def build_home(home):
     <h2 class="eyebrow" id="projects-title">Projects</h2>
     <div class="tabs" role="group" aria-label="Filter projects">{tabs}<span class="tab-ink" aria-hidden="true"></span></div>
     <div class="cards" data-cards>
-      <div class="top">{"".join(card(c, True) for c in top)}</div>
+      <div class="top" style="--n:{len(top)}">{"".join(card(c, True) for c in top)}</div>
       <div class="rest">{"".join(card(c, False) for c in rest)}</div>
     </div>
   </section>

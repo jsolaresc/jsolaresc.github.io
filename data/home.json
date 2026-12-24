@@ -82,7 +82,7 @@
       "alt": "Text Field component from the app’s Design System",
       "product": true,
       "graphic": false,
-      "featured": false,
+      "featured": true,
       "featuredProduct": false,
       "featuredGraphic": false
     },
@@ -108,7 +108,8 @@
       "graphic": true,
       "featured": false,
       "featuredProduct": false,
-      "featuredGraphic": false
+      "featuredGraphic": true,
+      "graphicOrder": 3
     },
     {
       "slug": "lineartec",
@@ -132,7 +133,8 @@
       "graphic": true,
       "featured": false,
       "featuredProduct": false,
-      "featuredGraphic": true
+      "featuredGraphic": true,
+      "graphicOrder": 1
     },
     {
       "slug": "goicoechea",
@@ -144,7 +146,8 @@
       "graphic": true,
       "featured": false,
       "featuredProduct": false,
-      "featuredGraphic": true
+      "featuredGraphic": true,
+      "graphicOrder": 2
     },
     {
       "slug": "tatuajes-neuron",

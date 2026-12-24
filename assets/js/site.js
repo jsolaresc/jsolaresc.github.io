@@ -109,7 +109,7 @@
     });
   });
 
-  // Project tabs: the two featured projects of each tab show larger
+  // Project tabs: the featured projects of each tab (up to three) show larger
   const box = document.querySelector("[data-cards]");
   if (box) {
     const cards = [...box.querySelectorAll(".card")];
@@ -125,10 +125,13 @@
     };
     const show = (key) => {
       const list = cards.filter((c) => key === "all" || c.dataset[key] === "true");
-      const big = list.filter((c) => c.dataset[flags[key]] === "true").slice(0, 2);
+      const big = list.filter((c) => c.dataset[flags[key]] === "true");
+      if (key === "graphic") big.sort((a, b) => a.dataset.graphicOrder - b.dataset.graphicOrder);
+      big.splice(3);
       const apply = () => {
         for (const c of cards) c.hidden = !list.includes(c);
         top.replaceChildren(...big);
+        top.style.setProperty("--n", big.length);
         rest.replaceChildren(...list.filter((c) => !big.includes(c)), ...cards.filter((c) => !list.includes(c)));
         cards.forEach((c, i) => {
           c.classList.toggle("big", big.includes(c));
