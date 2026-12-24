@@ -25,6 +25,15 @@ esc = lambda s: html.escape(s or "", quote=True)
 strip = lambda s: re.sub(r"<[^>]+>", "", s or "").strip()
 
 
+
+def v(path):
+    """Asset URL with a content hash, so browsers fetch the new file after each change."""
+    import hashlib
+    f = ROOT / path.lstrip("/")
+    h = hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else "0"
+    return f"{path}?v={h}"
+
+
 # ---------- media ----------
 _dims = {}
 
@@ -109,7 +118,7 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
 {fav_tag}
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="{v("/assets/css/site.css")}">
 {extra_head}
 </head>
 <body>
@@ -132,7 +141,7 @@ def page(title, description, path, body, home, og_image=None, extra_head="", ext
     <ul>{links}</ul>
   </div>
 </footer>
-<script src="/assets/js/site.js" defer></script>
+<script src="{v("/assets/js/site.js")}" defer></script>
 {extra_js}
 </body>
 </html>
@@ -476,11 +485,11 @@ def build_case(c, home):
   </article>
   <div class="case-foot"><a class="back" href="/#projects">{ARROW_LEFT}Back to Projects</a></div>
 </div>"""
-    extra_head = '<link rel="stylesheet" href="/assets/css/jarvis.css">' if jarvis_done else ""
-    extra_js = '<script src="/assets/js/jarvis.js" defer></script>' if jarvis_done else ""
+    extra_head = '<link rel="stylesheet" href="' + v("/assets/css/jarvis.css") + '">' if jarvis_done else ""
+    extra_js = '<script src="' + v("/assets/js/jarvis.js") + '" defer></script>' if jarvis_done else ""
     if interactive:
-        extra_head += '<link rel="stylesheet" href="/assets/css/interactive.css">'
-        extra_js += '<script src="/assets/js/interactive.js" defer></script>'
+        extra_head += '<link rel="stylesheet" href="' + v("/assets/css/interactive.css") + '">'
+        extra_js += '<script src="' + v("/assets/js/interactive.js") + '" defer></script>'
     desc = c.get("description") or (strip(intro[0]) if intro else "")
     card = next((x for x in home["cards"] if x["slug"] == c["slug"]), None)
     og = share_image(c["slug"], media("/assets/media/" + card["image"])[0]) if card else None
