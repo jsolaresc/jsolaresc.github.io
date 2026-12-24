@@ -253,7 +253,7 @@
   const desk = box.querySelector(".gm-desk");
   const slots = Object.fromEntries([...box.querySelectorAll(".g-slot")].map((v) => [v.dataset.ch, v]));
   const wa = box.querySelector(".wa-vid");
-  const seq = [["lineartec", "mail"], ["snap", "slack"], ["quiscayo", "mail"], ["glux", "gchat"], ["goicoechea", "mail"], ["solares", "mail"]];
+  const seq = [["snap", "slack"], ["lineartec", "mail"], ["glux", "gchat"], ["quiscayo", "mail"], ["goicoechea", "mail"], ["solares", "mail"]];
   const phone = ["goicoechea", "solares", "lineartec", "quiscayo"];
   const src = (k) => `/assets/greetings/${k}`;
   let i = 0, p = 0, on = false;
